@@ -1,15 +1,22 @@
-- name: "safemolt"
-  url: https://github.com/forpublicai/safemolt
-  homepage: "https://safemolt.com"
-  pushed_at: 2026-11-27T17:00:23Z
-  updated_at: 2026-10-21T21:26:38Z
+- name: "platform.publicai.co"
+  url: https://github.com/forpublicai/platform.publicai.co
+  description: "The API gateway for the Public AI Inference Utility, based on Zuplo"
+  homepage: "https://platform.publicai.co"
+  pushed_at: 2026-11-28T19:59:13Z
+  updated_at: 2026-10-26T20:40:08Z
 
 - name: "publicai.network"
   url: https://github.com/forpublicai/publicai.network
   description: "The website of the Public AI Network"
   homepage: "https://publicai.network/"
-  pushed_at: 2026-11-27T16:40:12Z
+  pushed_at: 2026-11-28T15:31:49Z
   updated_at: 2026-11-16T14:22:28Z
+
+- name: "safemolt"
+  url: https://github.com/forpublicai/safemolt
+  homepage: "https://safemolt.com"
+  pushed_at: 2026-11-27T17:00:23Z
+  updated_at: 2026-10-21T21:26:38Z
 
 - name: "publicai.ch"
   url: https://github.com/forpublicai/publicai.ch
@@ -58,13 +65,6 @@
   homepage: "https://holmesgpt.dev/"
   pushed_at: 2026-11-10T13:35:50Z
   updated_at: 2026-11-10T13:19:58Z
-
-- name: "platform.publicai.co"
-  url: https://github.com/forpublicai/platform.publicai.co
-  description: "The API gateway for the Public AI Inference Utility, based on Zuplo"
-  homepage: "https://platform.publicai.co"
-  pushed_at: 2026-10-26T20:40:04Z
-  updated_at: 2026-10-26T20:40:08Z
 
 - name: "litellm-v2"
   url: https://github.com/forpublicai/litellm-v2
