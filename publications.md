@@ -143,6 +143,7 @@ table em {
 
 |------|-----------------|-------------|
 | Ongoing | [Zotero collection](https://www.zotero.org/groups/5989085/public_ai_papers/library) | 150+ public AI papers and essays |
+| 2026<br><span class="tag">Working Paper</span> | [The Inversion: Information Technologies and the Diffusion or Concentration of Power](https://doi.org/10.5281/zenodo.20481645)<br>*Jeffrey Adkins*, Choose Otherwise | Scores nine information technologies on who can make something new with them; argues frontier AI is the first to concentrate that power. |
 | March, 2025<span class="tag">Policy Brief</span>  | [We need a CERN for AI](https://link.springer.com/article/10.1007/s11024-024-09568-6)<br>Anna-Lena Rüland, _Minerva_| Proposal for coordinating scientific interests to influence investments in AI infrastructure.|
 | Nov 7, 2024<br><span class="tag">Policy Brief</span> | [Antimonopoly Tools for Regulating AI](https://yalelawandpolicy.org/antimonopoly-approach-governing-artificial-intelligence)<br>*Ganesh Sitaraman, Tejas Narechania* | Technical analysis of the AI stack and public options to combat concentrated private power. |
 | Sep 24, 2024<br><span class="tag">Policy Brief</span> | [The National Security Case for Public AI](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2024/09/27201409/VPA-Paper-National-Security-Case-for-AI.pdf)<br>*Ganesh Sitaraman, Alex Pascal*, Vanderbilt | Why the U.S. should embrace the public sector's role in building and governing AI for national security. |
