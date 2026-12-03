@@ -5,6 +5,11 @@
 
 The movement for public AI is a political movement and open-source community working to foster public AI. As part of our work, we offer some roles which are traditionally funded and others of which are more informal and independent but no less important, as is typical in an open-source community.
 
+<div style="background: #f8f9fa; border-left: 4px solid #007bff; padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem;">
+  <strong>New: Public AI Congressional Fellowship Program</strong>
+  <p style="margin: 0.5rem 0 0;">We're recruiting 5 fellows for a training program designed for aspiring and current Congressional hill staffers. The program combines seminar participation with a technical bootcamp to build capacity in public AI policy and technology. <a href="/fellowship/">Learn more →</a></p>
+</div>
+
 Also take a look at the [“help wanted” issues on our GitHub](https://github.com/forpublicai/publicai.network/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). Rule of thumb for people posting jobs: if your job is or could be titled "Public AI (Role)", then post it here.
 
 <style>

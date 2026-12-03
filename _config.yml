@@ -18,6 +18,7 @@ minima:
   nav_pages:
   - libraries.md
   - seminar.md
+  - fellowship.md
   - contributing.md
   - publications.md
   - news.md
