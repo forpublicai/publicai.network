@@ -2,15 +2,36 @@
   url: https://github.com/forpublicai/chat.publicai.co
   description: "The main chat app for the Public AI Inference Utility, based on OpenWebUI"
   homepage: "https://chat.publicai.co"
-  pushed_at: 2026-12-02T19:17:03Z
+  pushed_at: 2026-12-04T14:36:45Z
   updated_at: 2026-12-02T20:50:27Z
 
 - name: "publicai.network"
   url: https://github.com/forpublicai/publicai.network
   description: "The website of the Public AI Network"
   homepage: "https://publicai.network/"
-  pushed_at: 2026-12-02T02:29:54Z
+  pushed_at: 2026-12-04T13:39:25Z
   updated_at: 2026-11-16T14:22:28Z
+
+- name: "platform.publicai.co"
+  url: https://github.com/forpublicai/platform.publicai.co
+  description: "The API gateway for the Public AI Inference Utility, based on Zuplo"
+  homepage: "https://platform.publicai.co"
+  pushed_at: 2026-12-04T11:42:20Z
+  updated_at: 2026-10-26T20:40:08Z
+
+- name: "publicai.ch"
+  url: https://github.com/forpublicai/publicai.ch
+  description: "Public AI Switzerland"
+  homepage: "http://publicai.ch/"
+  pushed_at: 2026-12-03T16:46:25Z
+  updated_at: 2026-11-12T00:56:33Z
+
+- name: "lago-api"
+  url: https://github.com/forpublicai/lago-api
+  description: "Open Source Metering and Usage Based Billing"
+  homepage: "https://www.getlago.com/"
+  pushed_at: 2026-12-03T11:31:03Z
+  updated_at: 2026-10-20T13:04:21Z
 
 - name: "publicai.us"
   url: https://github.com/forpublicai/publicai.us
@@ -19,25 +40,11 @@
   pushed_at: 2026-12-01T13:14:28Z
   updated_at: 2026-11-07T07:51:52Z
 
-- name: "platform.publicai.co"
-  url: https://github.com/forpublicai/platform.publicai.co
-  description: "The API gateway for the Public AI Inference Utility, based on Zuplo"
-  homepage: "https://platform.publicai.co"
-  pushed_at: 2026-11-30T11:55:58Z
-  updated_at: 2026-10-26T20:40:08Z
-
 - name: "safemolt"
   url: https://github.com/forpublicai/safemolt
   homepage: "https://safemolt.com"
   pushed_at: 2026-11-27T17:00:23Z
   updated_at: 2026-10-21T21:26:38Z
-
-- name: "publicai.ch"
-  url: https://github.com/forpublicai/publicai.ch
-  description: "Public AI Switzerland"
-  homepage: "http://publicai.ch/"
-  pushed_at: 2026-11-27T15:34:22Z
-  updated_at: 2026-11-12T00:56:33Z
 
 - name: "publicai.co"
   url: https://github.com/forpublicai/publicai.co
@@ -72,13 +79,6 @@
   homepage: "https://forpublicai.github.io/libraries-kiosk/"
   pushed_at: 2026-10-20T15:02:34Z
   updated_at: 2026-10-20T15:02:39Z
-
-- name: "lago-api"
-  url: https://github.com/forpublicai/lago-api
-  description: "Open Source Metering and Usage Based Billing"
-  homepage: "https://www.getlago.com/"
-  pushed_at: 2026-10-20T13:04:57Z
-  updated_at: 2026-10-20T13:04:21Z
 
 - name: "swiss-national-ai-dialogue"
   url: https://github.com/forpublicai/swiss-national-ai-dialogue
