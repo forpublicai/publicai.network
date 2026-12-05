@@ -2,14 +2,14 @@
   url: https://github.com/forpublicai/chat.publicai.co
   description: "The main chat app for the Public AI Inference Utility, based on OpenWebUI"
   homepage: "https://chat.publicai.co"
-  pushed_at: 2026-12-04T14:36:45Z
-  updated_at: 2026-12-02T20:50:27Z
+  pushed_at: 2026-12-04T16:05:05Z
+  updated_at: 2026-12-05T06:31:03Z
 
 - name: "publicai.network"
   url: https://github.com/forpublicai/publicai.network
   description: "The website of the Public AI Network"
   homepage: "https://publicai.network/"
-  pushed_at: 2026-12-04T13:39:25Z
+  pushed_at: 2026-12-04T14:51:43Z
   updated_at: 2026-11-16T14:22:28Z
 
 - name: "platform.publicai.co"
