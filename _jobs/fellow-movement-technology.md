@@ -2,7 +2,7 @@
 title: Public AI Fellow, Movement Technology
 host: London College of Political Technology
 category: funded
-status: open
+status: filled
 location: London preferred; remote okay
 commitment: 4 months, extendable
 compensation: £1,000/month stipend

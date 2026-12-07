@@ -2,7 +2,7 @@
 title: Open Source Engineer
 host: 
 category: funded
-status: open
+status: filled
 location: Fully remote, needs to be able to travel to US or Europe for workshops
 commitment: 
 compensation: 

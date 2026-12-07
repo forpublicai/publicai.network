@@ -2,7 +2,7 @@
 title: Technology Fellow for Compute (TBC)
 host:
 category: volunteer
-status: open
+status: filled
 location: Remote
 commitment: Part-time, volunteer
 compensation: Unpaid
