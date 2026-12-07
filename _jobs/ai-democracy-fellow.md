@@ -4,21 +4,21 @@ host: Public AI Network
 program: congressional-fellowship
 category: funded
 status: open
-location: Washington, DC and host Member's district
-commitment: Part-time (10–15 hours/week), January–June 2027
-compensation: Stipend provided
+location: Hybrid (Washington, DC sessions + remote)
+commitment: 3–5 hours/week, February–May 2027
+compensation: $1,000 honorarium
 order: 3
 date_posted: 2026-12-03
-summary: "Anchor the democratic participation, transparency, and accountability strand of the Public AI Study Group, a cross-partisan briefing series for congressional staff, from a placement in a Member office."
+summary: "Anchor the democratic participation, transparency, and accountability strand of the Public AI Study Group, a cross-partisan briefing series for congressional staff."
 ---
 
-**Host:** [Public AI Network](/) with a host Member office  
-**Location:** Washington, DC and the host Member's district  
-**Commitment:** Part-time (10–15 hours/week), January–June 2027  
-**Compensation:** Stipend provided  
+**Host:** [Public AI Network](/)  
+**Location:** Hybrid (Washington, DC sessions + remote)  
+**Commitment:** 3–5 hours/week, February–May 2027 (spring pilot)  
+**Compensation:** $1,000 honorarium  
 **Application deadline:** January 15, 2027
 
-This placement is part of the [Public AI Congressional Fellowship](/opportunities/fellowship/), which helps the new Congress build the staff capacity, expert networks, and district connections it needs to legislate well on AI.
+This role is part of the [Public AI Congressional Fellowship](/opportunities/fellowship/), a spring 2027 pilot that helps the new Congress build the staff capacity, expert networks, and district connections it needs to legislate well on AI.
 
 **Study group strand:** Democratic participation, transparency, and accountability
 

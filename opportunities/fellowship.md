@@ -2,7 +2,7 @@
 title: Public AI Congressional Fellowship
 layout: page
 permalink: /opportunities/fellowship/
-description: A fellowship that builds congressional capacity on AI by placing fellows in Member offices, convening a cross-partisan study group for staff, and connecting Washington with the districts.
+description: A spring 2027 pilot fellowship that builds congressional capacity on AI by convening a cross-partisan study group for Hill staff and connecting Washington with the districts.
 ---
 
 <style>
@@ -35,12 +35,12 @@ description: A fellowship that builds congressional capacity on AI by placing fe
 @media (max-width: 600px) { .fw-facts div { border-right: 0; border-bottom: 1px solid #dee2e6; } .fw-facts div:last-child { border-bottom: 0; } }
 </style>
 
-<p class="fw-lede">Congress will make decisions about AI with less capacity than it had in the 1980s. The Public AI Congressional Fellowship helps rebuild the missing layer: fellows placed in Member offices who convene a cross-partisan study group for staff, bring in outside expertise, and connect Washington with what people in the districts actually need from AI.</p>
+<p class="fw-lede">Congress will make decisions about AI with less capacity than it had in the 1980s. The Public AI Congressional Fellowship is a spring 2027 pilot to start rebuilding the missing layer: a small cohort of fellows who convene a cross-partisan study group for Hill staff, bring in outside expertise, and connect Washington with what people in the districts actually need from AI.</p>
 
 <dl class="fw-facts">
-  <div><dt>Cohort</dt><dd>January–June 2027</dd></div>
-  <div><dt>Where</dt><dd>Washington, DC + districts</dd></div>
-  <div><dt>Placements</dt><dd>5 fellows</dd></div>
+  <div><dt>Pilot</dt><dd>February–May 2027</dd></div>
+  <div><dt>Commitment</dt><dd>3–5 hours/week</dd></div>
+  <div><dt>Honorarium</dt><dd>$1,000</dd></div>
   <div><dt>Apply by</dt><dd>January 15, 2027</dd></div>
 </dl>
 
@@ -54,36 +54,37 @@ description: A fellowship that builds congressional capacity on AI by placing fe
 
 ## How it works: a study group, not a shadow committee
 
-The fellowship follows a model with a long track record on the Hill. From 1998 to 2014, the *Security for a New Century* study group brought House and Senate staff together with outside experts for regular, off-the-record briefings on emerging security issues. Its institutional footprint was small: a few host offices and a full-time fellow in each chamber. Its intellectual network was large. TechCongress later adapted its fellowship model, without the convening.
+The fellowship follows a model with a long track record on the Hill. From 1998 to 2014, the *Security for a New Century* study group brought House and Senate staff together with outside experts for regular, off-the-record briefings on emerging security issues. Its institutional footprint was small and its intellectual network was large. TechCongress later adapted its fellowship model, without the convening.
 
 We use the same division of labor:
 
 <div class="fw-cols">
   <div class="fw-card">
-    <h3>Host Member offices</h3>
+    <h3>Partner Member offices</h3>
     <p class="fw-who">The inside platform</p>
-    <p>Host and supervise fellows, sponsor study group sessions, send the invitations, and keep full control of their official work.</p>
+    <p>Co-host study group sessions, reserve rooms, send the invitations, and keep full control of their official work.</p>
   </div>
   <div class="fw-card">
     <h3>Public AI Network and partners</h3>
     <p class="fw-who">The outside expertise</p>
-    <p>Run the fellowship, the technical bootcamp, and the <a href="/seminar/">Public AI Seminar</a>, and bring in researchers, practitioners, and public AI builders as speakers.</p>
+    <p>Run the fellowship, the technical primer, and the <a href="/seminar/">Public AI Seminar</a>, and bring in researchers, practitioners, and public AI builders as speakers.</p>
   </div>
   <div class="fw-card fw-card--accent">
     <h3>Fellows</h3>
     <p class="fw-who">The connective tissue</p>
-    <p>Organize briefings, build expert relationships, translate research into usable notes, and carry what they learn between DC and the district.</p>
+    <p>Organize briefings, build expert relationships, translate research into usable notes, and carry what they learn between DC and the districts.</p>
   </div>
 </div>
 
 ## What fellows do
 
+Each fellow anchors one strand of the study group. Over the four-month pilot, a fellow:
+
 <ol class="fw-steps">
-  <li><strong>Run the Public AI Study Group.</strong> A regular, cross-partisan, bicameral briefing series for congressional staff. The invitation list is deliberately broad across committees and parties, and the group can convene quickly when an AI issue moves fast. Each fellow anchors one strand.</li>
-  <li><strong>Learn the technology.</strong> A technical bootcamp at the start of the cohort covers how AI models are built, trained, evaluated, and deployed, and what public compute, data, and open-source AI look like in practice. No prior technical background is needed.</li>
-  <li><strong>Listen in the districts.</strong> Fellows spend part of their time in their host Member's district, helping run community conversations and local listening sessions on AI. The district becomes a lab for civic listening. Report-outs go back to staff in Washington, and Members can choose to enter them into the record.</li>
-  <li><strong>Translate.</strong> Fellows turn research and briefings into short, plain-language notes, and answer just-in-time questions from staff who need to understand an issue this week, not next year.</li>
-  <li><strong>Build institutional memory.</strong> Fellows maintain a shared library of briefing notes, sources, and expert contacts, so the knowledge outlasts any one cohort or Congress.</li>
+  <li><strong>Organizes two study group briefings.</strong> Sessions for congressional staff in their issue area, run with a partner office: finding speakers, preparing a short background note, and keeping the invitation list broad across committees, parties, and both chambers.</li>
+  <li><strong>Learns the technology.</strong> A short technical primer at the start of the pilot covers how AI models are built, trained, evaluated, and deployed, and what public compute, data, and open-source AI look like in practice. No prior technical background is needed.</li>
+  <li><strong>Helps run one listening session.</strong> A community conversation on AI in a district the fellow knows, with a one-page report-out shared back with staff in Washington.</li>
+  <li><strong>Writes it down.</strong> Briefing notes, sources, and expert contacts go into a shared library, so what the cohort learns outlasts the pilot.</li>
 </ol>
 
 ## Two ways to take part
@@ -93,33 +94,34 @@ We use the same division of labor:
     <h3>Fellow track</h3>
     <p class="fw-who">For aspiring and transitioning congressional staff</p>
     <ul>
-      <li>Placement with a host Member office in DC, with time in the district</li>
       <li>Anchor one strand of the study group</li>
-      <li>Bootcamp, seminar, and district listening</li>
-      <li>Part-time (10–15 hours/week), stipend provided</li>
+      <li>Technical primer, seminar, and one listening session</li>
+      <li>3–5 hours/week, February–May 2027</li>
+      <li>Hybrid: DC sessions plus remote work</li>
+      <li>$1,000 honorarium</li>
     </ul>
-    <p><a href="#placements">See the five placements ↓</a></p>
+    <p><a href="#roles">See the five roles ↓</a></p>
   </div>
   <div class="fw-card">
     <h3>Staff track</h3>
     <p class="fw-who">For current House and Senate staff</p>
     <ul>
-      <li>Attend study group briefings and the technical bootcamp</li>
+      <li>Attend study group briefings and the technical primer</li>
       <li>Bring questions from your office and committee work</li>
       <li>Shape the agenda: staff with specialized expertise are encouraged to lead sessions</li>
-      <li>No placement; participation is free</li>
+      <li>Participation is free</li>
     </ul>
     <p><a href="mailto:hello+fellowship@publicai.network?subject=Staff%20track">Join the staff track →</a></p>
   </div>
 </div>
 
-## Placements {#placements}
+## Fellow roles {#roles}
 
 Each of the five fellows anchors one strand of the study group.
 
 <ul class="fw-placements">
-{% assign placements = site.jobs | where: "program", "congressional-fellowship" | sort: "order" %}
-{% for job in placements %}
+{% assign roles = site.jobs | where: "program", "congressional-fellowship" | sort: "order" %}
+{% for job in roles %}
   <li>
     <a href="{{ job.url | relative_url }}">{{ job.title }}</a>
     <p>{{ job.summary }}</p>
@@ -130,34 +132,38 @@ Each of the five fellows anchors one strand of the study group.
 ## Timeline
 
 <table class="fw-timeline">
-  <tr><td>Now</td><td>Applications open for fellows; host offices and staff-track participants welcome</td></tr>
+  <tr><td>Now</td><td>Applications open for fellows; partner offices and staff-track participants welcome</td></tr>
   <tr><td>Jan 15, 2027</td><td>Fellow applications due</td></tr>
-  <tr><td>Late January</td><td>Cohort announced; placements confirmed with host offices</td></tr>
-  <tr><td>February</td><td>Technical bootcamp</td></tr>
-  <tr><td>March–May</td><td>Study group briefings in DC; district listening sessions</td></tr>
-  <tr><td>June</td><td>District report-outs and a shared briefing library handed off to participating offices</td></tr>
+  <tr><td>Late January</td><td>Cohort announced</td></tr>
+  <tr><td>February</td><td>Technical primer; first briefings scheduled with partner offices</td></tr>
+  <tr><td>March–April</td><td>Study group briefings; listening sessions</td></tr>
+  <tr><td>May</td><td>Report-outs and the shared briefing library handed off to participating offices</td></tr>
 </table>
+
+## Where this is headed
+
+The pilot is deliberately small. If it shows that staff will show up and that offices want this support, we plan to grow it into a full fellowship: fellows placed with host Member offices part-time, splitting their time between DC and the district, with a stipend that reflects the work. Getting there takes funding and host offices. If you can help with either, [get in touch](mailto:hello+fellowship@publicai.network?subject=Supporting%20the%20fellowship).
 
 ## Ground rules
 
 <div class="fw-note">
 <p>Inside-outside work only works if the lines stay clear. We keep identities, money, personnel, supervision, and authority separate.</p>
 <ul>
-  <li><strong>Offices are in charge of official work.</strong> Fellows are hosted and supervised by their Member office. The Public AI Network does not direct any office's legislative activity.</li>
+  <li><strong>Offices are in charge of official work.</strong> Partner offices decide whether and how they take part. The Public AI Network does not direct any office's legislative activity.</li>
   <li><strong>Independent, disclosed sponsorship.</strong> The Public AI Network runs the fellowship independently of any office and states its sponsorship in writing.</li>
-  <li><strong>Education, not lobbying.</strong> The study group exists to share information. Fellows and speakers do not lobby, and fellows do not advocate for the Public AI Network inside their host office.</li>
+  <li><strong>Education, not lobbying.</strong> The study group exists to share information. Fellows and speakers do not lobby.</li>
   <li><strong>Open across parties and chambers.</strong> Briefings are open to staff from both parties and both chambers.</li>
-  <li><strong>Checked with the institutions.</strong> Placement, staffing, and convening arrangements are reviewed with the Committee on House Administration, the House Committee on Ethics, and the Senate Select Committee on Ethics before fellows start. Their guidance controls.</li>
+  <li><strong>Checked with the institutions.</strong> Convening arrangements, and any future placements, are reviewed with the Committee on House Administration, the House Committee on Ethics, and the Senate Select Committee on Ethics. Their guidance controls.</li>
 </ul>
 </div>
 
 ## For Member offices
 
-Interested in hosting a fellow, co-hosting a study group session, or bringing a district listening session to your community? Members have to ask for this kind of support; it doesn't arrive on its own. Write to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network?subject=Host%20office) and we'll set up a conversation.
+Interested in co-hosting a study group session, or bringing a listening session to your district? Members have to ask for this kind of support; it doesn't arrive on its own. Write to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network?subject=Partner%20office) and we'll set up a conversation.
 
 ## Apply
 
-**Fellows:** choose a [placement](#placements) and send a resume and a one-to-two page statement to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network) by **January 15, 2027**.
+**Fellows:** choose a [role](#roles) and send a resume and a one-page statement to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network) by **January 15, 2027**.
 
 **Current staff:** email [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network?subject=Staff%20track) with your office and the AI issues on your desk.
 
