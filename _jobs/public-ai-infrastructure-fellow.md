@@ -18,7 +18,7 @@ summary: "Anchor the public compute, data, and research infrastructure strand of
 **Compensation:** Stipend provided  
 **Application deadline:** January 15, 2027
 
-This placement is part of the [Public AI Congressional Fellowship](/fellowship/), which helps the new Congress build the staff capacity, expert networks, and district connections it needs to legislate well on AI.
+This placement is part of the [Public AI Congressional Fellowship](/opportunities/fellowship/), which helps the new Congress build the staff capacity, expert networks, and district connections it needs to legislate well on AI.
 
 **Study group strand:** Public compute, data, and research infrastructure
 
