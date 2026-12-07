@@ -1,8 +1,7 @@
 ---
 title: Public AI Congressional Fellowship
 layout: page
-nav_title: Fellowship
-permalink: /fellowship/
+permalink: /opportunities/fellowship/
 description: A fellowship that builds congressional capacity on AI by placing fellows in Member offices, convening a cross-partisan study group for staff, and connecting Washington with the districts.
 ---
 
@@ -110,7 +109,7 @@ We use the same division of labor:
       <li>Shape the agenda: staff with specialized expertise are encouraged to lead sessions</li>
       <li>No placement; participation is free</li>
     </ul>
-    <p><a href="mailto:fellowship@publicai.network?subject=Staff%20track">Join the staff track →</a></p>
+    <p><a href="mailto:hello+fellowship@publicai.network?subject=Staff%20track">Join the staff track →</a></p>
   </div>
 </div>
 
@@ -154,13 +153,13 @@ Each of the five fellows anchors one strand of the study group.
 
 ## For Member offices
 
-Interested in hosting a fellow, co-hosting a study group session, or bringing a district listening session to your community? Members have to ask for this kind of support; it doesn't arrive on its own. Write to [fellowship@publicai.network](mailto:fellowship@publicai.network?subject=Host%20office) and we'll set up a conversation.
+Interested in hosting a fellow, co-hosting a study group session, or bringing a district listening session to your community? Members have to ask for this kind of support; it doesn't arrive on its own. Write to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network?subject=Host%20office) and we'll set up a conversation.
 
 ## Apply
 
-**Fellows:** choose a [placement](#placements) and send a resume and a one-to-two page statement to [fellowship@publicai.network](mailto:fellowship@publicai.network) by **January 15, 2027**.
+**Fellows:** choose a [placement](#placements) and send a resume and a one-to-two page statement to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network) by **January 15, 2027**.
 
-**Current staff:** email [fellowship@publicai.network](mailto:fellowship@publicai.network?subject=Staff%20track) with your office and the AI issues on your desk.
+**Current staff:** email [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network?subject=Staff%20track) with your office and the AI issues on your desk.
 
 ---
 

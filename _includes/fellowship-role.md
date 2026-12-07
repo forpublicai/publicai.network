@@ -21,7 +21,7 @@ Alongside that work you complete the program's **technical bootcamp** and join t
 - People who can explain hard things plainly and who like bringing others together.
 - People who can work across party lines. The study group is open to staff from both parties and both chambers, and fellows serve whichever office hosts them.
 
-Already work on the Hill? You don't need a placement: join the [staff track](/fellowship/#two-ways-to-take-part) instead.
+Already work on the Hill? You don't need a placement: join the [staff track](/opportunities/fellowship/#two-ways-to-take-part) instead.
 
 ## How placements work
 
@@ -29,10 +29,10 @@ Fellows are placed with a host Member office, which supervises their day-to-day 
 
 ## Apply
 
-Send a resume and a one-to-two page statement to [fellowship@publicai.network](mailto:fellowship@publicai.network) by **January 15, 2027**. In the statement, tell us why this issue area matters to you, and describe a time you brought people with different views together around a hard question.
+Send a resume and a one-to-two page statement to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network) by **January 15, 2027**. In the statement, tell us why this issue area matters to you, and describe a time you brought people with different views together around a hard question.
 
 ---
 
-This is one of five placements in the [Public AI Congressional Fellowship](/fellowship/).
+This is one of five placements in the [Public AI Congressional Fellowship](/opportunities/fellowship/).
 
 [← Back to all opportunities](/opportunities/)
