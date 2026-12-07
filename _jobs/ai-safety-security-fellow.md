@@ -4,6 +4,7 @@ host: Public AI Network
 program: congressional-fellowship
 category: funded
 status: open
+listed: false
 location: Hybrid (Washington, DC sessions + remote)
 commitment: 3–5 hours/week, February–May 2027
 compensation: $1,000 honorarium
