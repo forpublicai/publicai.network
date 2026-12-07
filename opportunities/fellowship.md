@@ -54,7 +54,7 @@ description: A spring 2027 pilot fellowship that builds congressional capacity o
 
 ## How it works: a study group, not a shadow committee
 
-The fellowship follows a model with a long track record on the Hill. From 1998 to 2014, the *Security for a New Century* study group brought House and Senate staff together with outside experts for regular, off-the-record briefings on emerging security issues. Its institutional footprint was small and its intellectual network was large. TechCongress later adapted its fellowship model, without the convening.
+The fellowship follows a model with a long track record on the Hill. From 1998 to 2014, the *Security for a New Century* study group brought House and Senate staff together with outside experts for regular, off-the-record briefings on emerging security issues. Its institutional footprint was small and its intellectual network was large. Our fellows convene and connect; they are not placed in congressional offices.
 
 We use the same division of labor:
 
@@ -67,7 +67,7 @@ We use the same division of labor:
   <div class="fw-card">
     <h3>Public AI Network and partners</h3>
     <p class="fw-who">The outside expertise</p>
-    <p>Run the fellowship, the technical primer, and the <a href="/seminar/">Public AI Seminar</a>, and bring in researchers, practitioners, and public AI builders as speakers.</p>
+    <p>Run the fellowship, the technical primer, and the <a href="/seminar/">Public AI Seminar</a>, and bring in researchers, practitioners, and public AI builders as speakers. Offices already get a lot of inbound, so we work through partner organizations that have established relationships on the Hill rather than adding to the noise.</p>
   </div>
   <div class="fw-card fw-card--accent">
     <h3>Fellows</h3>
@@ -85,6 +85,7 @@ Each fellow anchors one strand of the study group. Over the four-month pilot, a 
   <li><strong>Learns the technology.</strong> A short technical primer at the start of the pilot covers how AI models are built, trained, evaluated, and deployed, and what public compute, data, and open-source AI look like in practice. No prior technical background is needed.</li>
   <li><strong>Helps run one listening session.</strong> A community conversation on AI in a district the fellow knows, with a one-page report-out shared back with staff in Washington.</li>
   <li><strong>Writes it down.</strong> Briefing notes, sources, and expert contacts go into a shared library, so what the cohort learns outlasts the pilot.</li>
+  <li><strong>Maps the gaps.</strong> Fellows join the Public AI Network's policy gap map work stream, recording where AI policy is missing or thin in their issue area.</li>
 </ol>
 
 ## Two ways to take part
@@ -92,7 +93,7 @@ Each fellow anchors one strand of the study group. Over the four-month pilot, a 
 <div class="fw-cols">
   <div class="fw-card fw-card--accent">
     <h3>Fellow track</h3>
-    <p class="fw-who">For aspiring and transitioning congressional staff</p>
+    <p class="fw-who">For policy-focused people who want to work with Congress</p>
     <ul>
       <li>Anchor one strand of the study group</li>
       <li>Technical primer, seminar, and one listening session</li>
@@ -142,7 +143,7 @@ Each of the five fellows anchors one strand of the study group.
 
 ## Where this is headed
 
-The pilot is deliberately small. If it shows that staff will show up and that offices want this support, we plan to grow it into a full fellowship: fellows placed with host Member offices part-time, splitting their time between DC and the district, with a stipend that reflects the work. Getting there takes funding and host offices. If you can help with either, [get in touch](mailto:hello+fellowship@publicai.network?subject=Supporting%20the%20fellowship).
+The pilot is deliberately small. If it shows that staff will show up and find the briefings useful, we plan to grow the cohort, the number of issue strands, and the stipend. Fellows will stay outside congressional offices: this is a convening and research fellowship, not a placement program. Growing it takes funding and partners. If you can help with either, [get in touch](mailto:hello+fellowship@publicai.network?subject=Supporting%20the%20fellowship).
 
 ## Ground rules
 
@@ -151,9 +152,9 @@ The pilot is deliberately small. If it shows that staff will show up and that of
 <ul>
   <li><strong>Offices are in charge of official work.</strong> Partner offices decide whether and how they take part. The Public AI Network does not direct any office's legislative activity.</li>
   <li><strong>Independent, disclosed sponsorship.</strong> The Public AI Network runs the fellowship independently of any office and states its sponsorship in writing.</li>
-  <li><strong>Education, not lobbying.</strong> The study group exists to share information. Fellows and speakers do not lobby.</li>
+  <li><strong>Education, not lobbying.</strong> The study group exists to share information. Fellows and speakers do not lobby. The Public AI Network and its partners are subject to US lobbying laws, so fellows get guidance on those rules at the start of the pilot, and we review briefing plans and materials with care.</li>
   <li><strong>Open across parties and chambers.</strong> Briefings are open to staff from both parties and both chambers.</li>
-  <li><strong>Checked with the institutions.</strong> Convening arrangements, and any future placements, are reviewed with the Committee on House Administration, the House Committee on Ethics, and the Senate Select Committee on Ethics. Their guidance controls.</li>
+  <li><strong>Checked with the institutions.</strong> Convening arrangements are reviewed with the Committee on House Administration, the House Committee on Ethics, and the Senate Select Committee on Ethics. Their guidance controls.</li>
 </ul>
 </div>
 

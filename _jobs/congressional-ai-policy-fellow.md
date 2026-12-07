@@ -25,7 +25,7 @@ This role is part of the [Public AI Congressional Fellowship](/opportunities/fel
 
 ## Overview
 
-The Congressional AI Policy Fellow will develop deep expertise in AI governance frameworks, regulatory approaches, and policy mechanisms for ensuring AI serves the public interest. This position is designed for staffers who are or will be working on AI policy, oversight, and legislation.
+The Congressional AI Policy Fellow will develop deep expertise in AI governance frameworks, regulatory approaches, and policy mechanisms for ensuring AI serves the public interest. This position is designed for people who want to work with congressional staff on AI policy, oversight, and legislation.
 
 ## Focus areas
 
