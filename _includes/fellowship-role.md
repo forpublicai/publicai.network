@@ -1,38 +1,37 @@
 {% comment %}
-  Shared body of the five Congressional Fellowship placements in _jobs/.
+  Shared body of the five Congressional Fellowship roles in _jobs/.
   Each post supplies its own overview and focus areas; edit the program
-  details here so all five stay in step with /fellowship/.
+  details here so all five stay in step with /opportunities/fellowship/.
 {% endcomment %}
 
-## Your role in the program
+## Your role in the pilot
 
-Each fellow anchors one strand of the **Public AI Study Group**, a cross-partisan, bicameral briefing series for congressional staff. You are the connective tissue between your host office, the staff who attend, and the outside experts who brief them. In practice that means:
+Each fellow anchors one strand of the **Public AI Study Group**, a cross-partisan, bicameral briefing series for congressional staff. You are the connective tissue between partner offices, the staff who attend, and the outside experts who brief them. Over February–May 2027, at about 3–5 hours a week, you will:
 
-- **Convening:** working with your host office to plan study group sessions in your issue area, recruit speakers, and keep the invitation list broad across committees, parties, and both chambers.
-- **Policy translation:** turning research and technical briefings into short, usable notes for staff, and answering just-in-time questions when an issue moves fast.
-- **District listening:** spending part of your time in your host Member's district, helping run community conversations and local listening sessions on AI, and bringing what you hear back to Washington.
-- **Institutional memory:** adding briefing notes, sources, and contacts to a shared library that outlasts the cohort.
+- **Organize two study group briefings** in your issue area with a partner office: find speakers, prepare a short background note, and keep the invitation list broad across committees, parties, and both chambers.
+- **Help run one listening session:** a community conversation on AI in a district you know, with a one-page report-out shared back with staff in Washington.
+- **Add to the shared library:** briefing notes, sources, and expert contacts that outlast the pilot.
 
-Alongside that work you complete the program's **technical bootcamp** and join the **[Public AI Seminar](/seminar/)**. No prior technical background is required.
+You also join a short **technical primer** at the start of the pilot and the **[Public AI Seminar](/seminar/)**. No prior technical background is required.
 
 ## Who should apply
 
 - Aspiring congressional staff, and mid-career professionals moving into congressional work, with a background in policy, technology, research, organizing, or law.
 - People who can explain hard things plainly and who like bringing others together.
-- People who can work across party lines. The study group is open to staff from both parties and both chambers, and fellows serve whichever office hosts them.
+- People who can work across party lines. The study group is open to staff from both parties and both chambers.
 
-Already work on the Hill? You don't need a placement: join the [staff track](/opportunities/fellowship/#two-ways-to-take-part) instead.
+Already work on the Hill? Join the [staff track](/opportunities/fellowship/#two-ways-to-take-part) instead.
 
-## How placements work
+## About the pilot
 
-Fellows are placed with a host Member office, which supervises their day-to-day work. The Public AI Network runs the fellowship independently of any office and discloses its sponsorship in writing. The fellowship is educational: fellows do not lobby or advocate for the Public AI Network inside their host office. Placement terms are confirmed with the relevant House or Senate offices before a fellow starts.
+This is a small first cohort. Fellows are not placed in Member offices; they work with partner offices to convene sessions. The Public AI Network runs the fellowship independently of any office and discloses its sponsorship in writing. The study group is educational: fellows and speakers do not lobby. If the pilot works, we plan to grow it into a fuller fellowship with office placements and a larger stipend.
 
 ## Apply
 
-Send a resume and a one-to-two page statement to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network) by **January 15, 2027**. In the statement, tell us why this issue area matters to you, and describe a time you brought people with different views together around a hard question.
+Send a resume and a one-page statement to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network) by **January 15, 2027**. In the statement, tell us why this issue area matters to you, and describe a time you brought people with different views together around a hard question.
 
 ---
 
-This is one of five placements in the [Public AI Congressional Fellowship](/opportunities/fellowship/).
+This is one of five roles in the [Public AI Congressional Fellowship](/opportunities/fellowship/).
 
 [← Back to all opportunities](/opportunities/)
