@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Democracy: stack or function? · Public AI</title>
+<meta name="description" content="Two ways to plan democratic renovation: design it layer by layer, or learn it by searching over mechanisms. An interactive sketch from Public AI.">
+<link rel="canonical" href="https://publicai.network/democracy/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:title" content="Democracy: stack or function?">
+<meta property="og:description" content="Design democracy layer by layer, or learn it? An interactive sketch from Public AI.">
+<meta property="og:url" content="https://publicai.network/democracy/">
+<meta property="og:image" content="https://publicai.network/assets/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;600&family=Inter:wght@500;600&family=Overpass:wght@700&family=Overpass+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plainspoken Public AI explainer, a working sketch rather than a report.
+   IDEA: a transit map of democracy: boxes are stations, projects are cars you couple on, and two maps of the same city (stack, function) side by side.
+   PICTURE: the diagram itself, with draggable project cards; details live in tooltips and an About dialog.
+   COLOUR and TYPE: Public AI tokens: black and white, Flame Red #EF3C24 only for the logo and Public AI markers, oak for "attempted", parchment canvas; Public Sans, Overpass, Inter, Overpass Mono.
+   LAYOUT: compact header, tabs, then diagram + narrow tray; one column below 980px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#000);--ink:light-dark(#000,#fff);
+--canvas:light-dark(#f6f2ea,#15130f);--zone:light-dark(#fff,#0b0b0b);
+--fill:light-dark(rgba(0,0,0,.05),rgba(255,255,255,.08));
+--hair:light-dark(#e6e0d4,#2b2824);--line:light-dark(rgba(0,0,0,.24),rgba(255,255,255,.3));
+--chrome:light-dark(#8a8a8a,#6f6f6f);--oak:light-dark(#a97954,#c99a74);--red:#EF3C24;
+--f:'Public Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+--fh:'Overpass',-apple-system,'Segoe UI',Arial,sans-serif;--fu:'Inter',-apple-system,'Segoe UI',Arial,sans-serif;
+--fm:'Overpass Mono',ui-monospace,Menlo,Consolas,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--f);overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.mono,.mt,.zh{font-family:var(--fm);font-size:12px}
+.tipped{text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:3px;cursor:help}
+.top{max-width:1440px;margin:0 auto;padding:20px max(4vw,16px) 8px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand a{display:block}.brand svg{height:24px;width:auto;display:block}
+h1{font:300 clamp(30px,4.2vw,46px)/1.02 var(--f);letter-spacing:-.03em;margin:22px 0 8px;text-wrap:balance}
+.lede{margin:0;max-width:66ch;font-size:15px}
+.ctrls{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.seg{display:inline-flex;background:var(--fill);border-radius:1000px;padding:3px}
+.seg button,.btn,.mini{border:0;border-radius:1000px;cursor:pointer;font:600 13px var(--f);text-transform:uppercase;letter-spacing:.01em}
+.seg button{height:38px;padding:0 14px;background:transparent}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg.big button{height:42px;padding:0 18px;font-size:14px}
+.seg.sm button{height:30px;padding:0 11px;font-size:11.5px}
+.btn{height:44px;padding:0 18px;background:var(--ink);color:var(--bg);transition:background .12s}
+.btn:hover{background:#929292}.btn.lt{background:var(--fill);color:var(--ink)}.btn.lt:hover{background:var(--line)}
+.btn.s{height:38px;padding:0 14px}
+.mini{height:30px;padding:0 12px;background:transparent;border:1px solid currentColor;font-size:11px;margin-top:10px}
+.wrap{max-width:1440px;margin:0 auto;padding:0 max(4vw,16px) 28px;display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:20px}
+.board{background:var(--canvas);border-radius:30px;padding:clamp(14px,2.2vw,28px)}
+.bh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.jur{margin:0}
+h3{font:700 clamp(19px,1.8vw,22px)/1.05 var(--fh);margin:4px 0 6px;letter-spacing:-.01em;overflow-wrap:break-word;hyphens:auto}
+.ls{font-size:13px;margin:0}.prog>.lab .ls,.tag.prog{color:var(--oak)}
+/* spine layout */
+.lay{display:grid;grid-template-columns:minmax(0,176px) minmax(0,1fr);gap:16px;padding:10px 0}
+.rows{border-left:2px solid var(--ink);padding-left:14px;display:grid;gap:8px}
+.lay.prog .rows{border-left:2px dashed var(--oak)}.lay.none .rows{border-left:2px dashed var(--chrome)}
+.vrow{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;border-radius:20px}
+.pill{border-radius:20px;min-height:72px;padding:8px;font:600 13px/1.2 var(--fu);text-align:center;cursor:pointer;border:1.5px dashed var(--chrome);background:transparent;transition:background .16s,color .16s}
+.pill.up{background:var(--ink);color:var(--bg);border:1.5px solid var(--ink)}.pill.prog{border-color:var(--oak)}
+.zone{border-radius:14px;padding:10px;background:var(--zone);border:1px solid var(--hair)}
+.zone.none{background:transparent;border:1.5px dashed var(--chrome)}.zone.prog{background:transparent;border:1.5px dashed var(--oak)}
+.cards{display:flex;flex-wrap:wrap;gap:8px}
+.emp{font-size:13px;padding:2px 0}
+/* bands layout */
+.band2{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:16px;padding:16px;border-radius:20px;border:1.5px dashed var(--chrome);margin-bottom:10px}
+.band2.prog{border-color:var(--oak)}.band2.up{background:var(--ink);color:var(--bg);border:1.5px solid var(--ink)}
+.tag{display:inline-block;border:1px solid currentColor;border-radius:1000px;padding:2px 10px;font-size:12px;margin-top:8px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px}
+.col{border-radius:14px;padding:12px;min-height:120px;border:1.5px dashed var(--chrome);color:var(--ink)}
+.col.prog{border-color:var(--oak)}.col.up,.band2.up .col{background:var(--zone);border:1px solid var(--hair)}
+.vh{all:unset;box-sizing:border-box;display:block;width:100%;font:700 16px/1.2 var(--fh);padding-bottom:6px;margin-bottom:10px;border-bottom:1.5px solid currentColor;cursor:pointer}
+.col .card{flex-basis:100%}
+/* cards */
+.card{position:relative;flex:1 1 170px;background:var(--fill);border-radius:12px;padding:8px 10px 9px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;color:var(--ink)}
+.card.s-idea{background:transparent;border:1.5px dashed var(--chrome)}
+.card.sel{outline:2px solid var(--ink);outline-offset:2px}
+.card.src{opacity:.3}
+.nm{font:600 13.5px/1.25 var(--fu);overflow-wrap:break-word}
+.mt{margin-top:5px;display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:11px}.mt b{font-weight:400}
+.s-tried .mt b{color:var(--oak)}
+.mk{width:9px;height:9px;display:inline-block;border:1.5px solid var(--ink);flex:none}
+.pai .mk{background:var(--red);border-color:var(--red)}.custom .mk{background:var(--ink)}
+.lk{text-decoration:none;font:600 13px var(--fu);padding:2px 5px;border-radius:6px;margin:-2px 0}
+.lk:hover{background:var(--fill)}
+.ed{position:absolute;top:5px;right:5px;font:600 10.5px var(--f);text-transform:uppercase;padding:5px 8px;border-radius:1000px;cursor:pointer;background:var(--bg);box-shadow:0 0 0 1px var(--hair);opacity:0;transition:opacity .12s}
+.card:hover .ed,.card:focus-within .ed{opacity:1}.ed:hover{background:var(--canvas)}
+@media(hover:none){.ed{position:static;opacity:1;margin:-5px -6px -5px auto;box-shadow:none;background:transparent}}
+.ghost{position:fixed;left:0;top:0;z-index:50;pointer-events:none;background:var(--bg);box-shadow:0 14px 34px rgba(0,0,0,.2);rotate:-1.5deg}
+.over{outline:2px solid var(--red)!important;outline-offset:3px}
+body.picking [data-drop]{cursor:copy}body.picking [data-drop]:hover{outline:2px dashed var(--ink);outline-offset:3px}
+/* meter */
+.meter{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:16px;align-items:end;margin-top:20px;padding-top:16px;border-top:1px solid var(--hair)}
+.meter h4{font:700 19px/1.1 var(--fh);margin:0}.meter p{font-size:13px;margin:4px 0 0}
+.segs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}
+.sg i{display:block;height:14px;border-radius:4px;border:1.5px dashed var(--chrome)}
+.sg.up i{background:var(--ink);border:1.5px solid var(--ink)}.sg.prog i{border-color:var(--oak)}
+.sg span{display:block;margin-top:5px;font:500 11.5px/1.2 var(--fu);overflow-wrap:break-word}.sg .sh{display:none}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:12px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:20px;height:11px;border-radius:4px;border:1.5px dashed var(--chrome)}
+.legend .up{background:var(--ink);border:1.5px solid var(--ink)}.legend .prog{border-color:var(--oak)}
+.legend .mk{width:9px;height:9px;border-radius:0;background:var(--red);border-color:var(--red)}
+/* function view */
+.fhead p{font-size:14px;margin:0;max-width:74ch}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr);grid-template-areas:"x a1 m a2 y a3 z" ". . u . . . d" "e e e a4 l l l";gap:4px;margin-top:16px}
+.slot{border-radius:14px;padding:12px;border:1.5px dashed var(--chrome);min-height:150px;display:flex;flex-direction:column;color:var(--ink)}
+.slot.up{background:var(--zone);border:1px solid var(--hair)}.slot.prog{border-color:var(--oak)}
+.slot.k-obj{border:2px solid var(--ink)}
+.slot h4{font:700 17px/1.15 var(--fh);margin:2px 0 4px}
+.slot p{font-size:12.5px;line-height:1.4;margin:0 0 8px}
+.slot .cards .card{flex-basis:100%}
+.spt{display:inline-block;font:500 11px/1.3 var(--fu);border:1px solid var(--oak);color:var(--oak);border-radius:1000px;padding:1px 8px;margin:0 0 6px;align-self:flex-start}
+.spt.no{border-style:dashed;border-color:var(--chrome);color:var(--ink)}
+.lps{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}
+.lps span{font:12px var(--fu);padding:3px 9px;border-radius:1000px;background:var(--fill)}
+.ar{display:grid;place-items:center;color:var(--ink)}
+.ar svg{width:20px;height:12px;display:block}
+.ar.d svg{rotate:90deg}.ar.l svg{rotate:180deg}.ar.u svg{rotate:-90deg}
+.ar em{display:none;font:11px var(--fm);font-style:normal}
+.engw{margin-top:22px;padding-top:18px;border-top:1px solid var(--hair)}
+.eng{display:grid;gap:16px}
+.eng .hd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:end}
+.rate{font:300 clamp(28px,3.4vw,40px)/1 var(--f);letter-spacing:-.03em}
+.rate small{font-size:.45em;letter-spacing:0;margin-left:6px}
+.eng label{font-size:13px}
+input[type=range]{width:100%;accent-color:var(--ink);min-height:40px;padding:0;border:0;background:transparent}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:10px;align-items:center;font-size:13px}
+.bar .tr{position:relative;height:24px;border-radius:7px;background:var(--fill);overflow:hidden}
+.bar .fl{position:absolute;inset:0 auto 0 0;background:var(--ink);border-radius:7px;transition:width .25s}
+.bar .fl.o{background:var(--oak)}
+.bar .vl{position:absolute;right:8px;top:50%;translate:0 -50%;font:11.5px var(--fm);white-space:nowrap;background:var(--bg);padding:1px 6px;border-radius:5px}
+.bn h4{font:700 clamp(19px,2vw,23px)/1.1 var(--fh);margin:3px 0 4px}
+.bn p{margin:0;max-width:72ch;font-size:14px}
+.loops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.lp{border-radius:12px;padding:11px 12px;border:1px solid var(--hair);background:var(--zone);font-size:13px;line-height:1.4}
+.lp h5{font:600 14px/1.25 var(--fu);margin:0}
+.lp .st{display:inline-block;font:11.5px var(--fm);margin:5px 0 6px;padding:1px 8px;border-radius:1000px;border:1px solid currentColor}
+.lp.on .st{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lp p{margin:0}
+/* tray */
+.tray{position:sticky;top:14px;align-self:start;max-height:calc(100vh - 28px);overflow:auto;background:var(--fill);border-radius:20px;padding:16px}
+h2{font:700 19px/1.1 var(--fh);margin:0}
+.sm{font-size:13px;margin:4px 0 0}
+.trayz{display:grid;gap:8px;min-height:70px;border-radius:12px;padding:6px;margin:10px -6px}
+.trayz .card{background:var(--bg)}.trayz .card.s-idea{background:transparent}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.add{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.add summary{cursor:pointer;font:600 13px var(--f);text-transform:uppercase;list-style:none;padding:6px 0}
+.add summary::-webkit-details-marker{display:none}
+.add form{display:grid;gap:8px;margin-top:8px}
+label{font-size:12.5px;display:grid;gap:3px}
+input,select,textarea{font-size:16px;min-height:42px;padding:8px 11px;border-radius:10px;border:1px solid var(--line);background:var(--bg);width:100%}
+textarea{min-height:70px;resize:vertical}
+.foot{max-width:1440px;margin:0 auto;padding:0 max(4vw,16px) 32px;font-size:12.5px}
+.foot button{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.foot button:focus-visible{outline:2px solid var(--ink)}
+/* dialog, tooltip, pick bar, toast */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.45);display:grid;place-items:center;z-index:60;padding:16px}
+.ov[hidden],.pick[hidden],.tip[hidden],.seg[hidden]{display:none}
+.dlg{background:var(--bg);color:var(--ink);border-radius:20px;padding:22px;width:min(520px,100%);max-height:90vh;overflow:auto;display:grid;gap:12px}
+.dlg h2{margin-bottom:0}.dlg h3{font-size:16px;margin:6px 0 0}.dlg p{margin:0;font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{border:1px solid var(--line);background:transparent;border-radius:1000px;padding:5px 11px;min-height:34px;cursor:pointer;font-size:13px}
+.tip{position:fixed;z-index:80;max-width:300px;background:var(--ink);color:var(--bg);font-size:12.5px;line-height:1.4;padding:7px 11px;border-radius:10px;pointer-events:none}
+.pick{position:fixed;left:50%;bottom:14px;translate:-50% 0;background:var(--ink);color:var(--bg);border-radius:1000px;padding:6px 6px 6px 18px;display:flex;gap:10px;align-items:center;z-index:40;width:max-content;max-width:calc(100% - 28px);font-size:13px}
+.pick .btn{height:34px;background:var(--bg);color:var(--ink);padding:0 14px}
+.toast{position:fixed;top:14px;left:50%;translate:-50% -160%;opacity:0;background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:1000px;z-index:70;font-size:13px;transition:translate .2s,opacity .2s}
+.toast.on{translate:-50% 0;opacity:1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:980px){.wrap{grid-template-columns:minmax(0,1fr)}.tray{position:static;max-height:none}}
+@media(max-width:760px){.lay,.band2,.meter,.eng .hd,.loops{grid-template-columns:minmax(0,1fr)}.lay{gap:8px}
+ .fgrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"x" "a1" "m" "a2" "y" "a3" "z" "d" "l" "a4" "e" "u"}.ar{height:22px;grid-auto-flow:column;gap:8px}.ar.r svg,.ar.l svg{rotate:90deg}.ar em{display:inline}.slot{min-height:0}.bar{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.vrow{grid-template-columns:minmax(0,1fr);gap:5px}.pill{min-height:42px}.rows{padding-left:10px}.segs{gap:4px}.sg .lg{display:none}.sg .sh{display:block}.seg button{padding:0 11px}.seg.big button{padding:0 14px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <a href="/" aria-label="Public AI Network home"><svg viewBox="0 0 510 110" role="img" aria-label="Public AI"><rect width="120" height="110" fill="#EF3C24"/>
+<path d="M199.03 43.17C199.03 54.24 190.21 62.7 180.04 62.7H164.38C164.11 62.7 164.02 62.79 164.02 63.06V86.55C164.02 86.82 163.84 87 163.57 87H153.67C153.4 87 153.22 86.82 153.22 86.55V24.09C153.22 23.82 153.4 23.64 153.67 23.64H180.04C190.21 23.64 199.03 32.19 199.03 43.17ZM164.47 52.8H179.14C183.91 52.8 188.32 48.48 188.32 43.17C188.32 37.86 183.91 33.54 179.14 33.54H164.38C164.11 33.54 164.02 33.72 164.02 33.9V52.35C164.02 52.62 164.2 52.8 164.47 52.8ZM235.162 83.67C233.272 85.65 229.132 87.9 225.352 87.9C210.322 87.9 205.462 77.82 205.462 66.48V41.91C205.462 41.64 205.642 41.46 205.912 41.46H215.812C216.082 41.46 216.262 41.64 216.262 41.91V66.48C216.262 71.88 219.142 78 226.252 78C233.272 78 236.152 72.78 236.152 67.38V41.91C236.152 41.64 236.332 41.46 236.602 41.46H246.592C246.772 41.46 246.952 41.64 246.952 41.91V86.55C246.952 86.82 246.772 87 246.502 87H237.952C237.412 87 237.232 86.82 237.052 86.46L236.152 83.76C235.972 83.4 235.522 83.22 235.162 83.67ZM271.456 83.67C271.096 83.31 270.646 83.31 270.466 83.67L269.566 86.55C269.386 86.91 269.206 87 268.666 87H260.116C259.846 87 259.666 86.82 259.666 86.55V24.09C259.666 23.82 259.846 23.64 260.116 23.64H270.016C270.286 23.64 270.466 23.82 270.466 24.09V44.61C270.466 45.06 270.916 45.24 271.276 44.88C273.076 43.08 277.216 40.56 282.976 40.56C294.856 40.56 303.586 50.19 303.586 64.23C303.586 78.27 295.666 87.9 282.976 87.9C278.386 87.9 273.616 85.83 271.456 83.67ZM292.786 64.23C292.786 56.13 288.826 50.46 281.176 50.46C273.976 50.46 270.466 55.23 270.466 64.23C270.466 72.33 273.976 78 281.176 78C288.826 78 292.786 72.33 292.786 64.23ZM323.081 87H313.181C312.911 87 312.731 86.82 312.731 86.55V24.09C312.731 23.82 312.911 23.64 313.181 23.64H323.081C323.351 23.64 323.531 23.82 323.531 24.09V86.55C323.531 86.82 323.351 87 323.081 87ZM347.825 35.52H337.025C336.755 35.52 336.575 35.34 336.575 35.07V24.09C336.575 23.82 336.755 23.64 337.025 23.64H347.825C348.095 23.64 348.275 23.82 348.275 24.09V35.07C348.275 35.34 348.095 35.52 347.825 35.52ZM347.375 87H337.475C337.205 87 337.025 86.82 337.025 86.55V41.91C337.025 41.64 337.205 41.46 337.475 41.46H347.375C347.645 41.46 347.825 41.64 347.825 41.91V86.55C347.825 86.82 347.645 87 347.375 87ZM378.245 40.56C389.675 40.56 397.685 46.77 399.215 56.4C399.305 56.76 399.035 56.85 398.765 56.85H388.595C388.325 56.85 388.055 56.67 387.965 56.4C386.435 52.44 383.465 50.1 378.245 50.1C370.685 50.1 367.085 56.22 367.085 64.23C367.085 72.24 370.685 78.36 378.245 78.36C384.275 78.36 386.615 76.02 388.145 72.06C388.235 71.79 388.505 71.61 388.775 71.61H398.945C399.215 71.61 399.485 71.7 399.395 72.06C397.505 82.32 389.585 87.9 378.245 87.9C364.205 87.9 356.195 78.27 356.195 64.23C356.195 50.1 364.205 40.56 378.245 40.56ZM465.622 73.95H440.152C439.882 73.95 439.612 74.13 439.522 74.4L438.982 76.11L435.652 86.55C435.562 86.91 435.292 87 435.112 87H424.762C424.402 87 424.222 86.64 424.312 86.37L444.292 24.09C444.382 23.82 444.652 23.64 444.832 23.64H461.032C461.212 23.64 461.482 23.82 461.572 24.09L481.462 86.37C481.552 86.64 481.372 87 481.012 87H470.662C470.482 87 470.212 86.82 470.122 86.55L467.152 77.1L466.252 74.4C466.162 74.13 465.892 73.95 465.622 73.95ZM452.482 33.9L442.942 63.6C442.852 63.87 443.032 64.05 443.302 64.05H462.562C462.832 64.05 462.922 63.87 462.832 63.6L453.382 33.9C453.202 33.45 452.662 33.45 452.482 33.9ZM502.941 87H493.041C492.771 87 492.591 86.82 492.591 86.55V24.09C492.591 23.82 492.771 23.64 493.041 23.64H502.941C503.211 23.64 503.391 23.82 503.391 24.09V86.55C503.391 86.82 503.211 87 502.941 87Z" fill="#EF3C24"/>
+<path d="M28 70.6977V58.907L77.7485 44.8992L28 30.6899V19L92 38.5504V51.2481L28 70.6977ZM28 87V76.4186H92V87H28Z" fill="white"/></svg></a>
+    <button class="btn lt s" data-act="about">About</button>
+  </div>
+  <h1>Is democracy a stack or a function?</h1>
+  <p class="lede">Two ways to plan democratic renovation. Design it layer by layer, or learn it: propose mechanisms, score them, keep what works. Drag projects between boxes. Hover for details, double-click a card to edit, click a box to rename it.</p>
+  <div class="ctrls">
+    <div class="seg big" role="group" aria-label="View"><button data-view="stack" data-tip="Democracy as layers of institutions to design and upgrade">Stack</button><button data-view="func" data-tip="Democracy as a function to learn by searching over mechanisms">Function</button></div>
+    <div class="seg" role="group" aria-label="Projects shown"><button data-show="both">All</button><button data-show="ma" data-tip="Projects from the Massachusetts drafts">Massachusetts</button><button data-show="pai" data-tip="Public AI projects">Public AI</button></div>
+    <button class="btn lt s" data-act="undo" data-tip="Undo the last change (Ctrl or ⌘ Z)">Undo</button>
+    <button class="btn lt s" data-act="copy" data-tip="Copy the current diagram as text">Copy</button>
+    <button class="btn lt s" data-act="reset" data-tip="Restore the starting diagrams">Reset</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="board">
+    <div class="bh"><p class="jur mono" id="jur"></p><div class="seg sm" id="layout" role="group" aria-label="Stack layout"><button data-layout="bands" data-tip="Layers as horizontal bands">Bands</button><button data-layout="spine" data-tip="The same layers drawn as a spine of vertebrae">Spine</button></div></div>
+    <div id="diagram"></div>
+    <div id="meter"></div>
+    <div class="legend"><span><i class="up"></i>Upgraded</span><span><i class="prog"></i>Attempted or piloting</span><span><i></i>Not yet addressed</span><span><i class="mk"></i>Public AI project</span></div>
+  </div>
+  <aside class="tray">
+    <h2>Not on the diagram</h2>
+    <p class="sm">Drag cards here to take them off, or back onto a box.</p>
+    <div class="trayz" id="tray" data-drop="tray" tabindex="0"></div>
+    <div class="acts"><button class="btn s" data-act="place" data-tip="Put every Public AI project in its suggested box">Place all</button><button class="btn lt s" data-act="clear" data-tip="Take Public AI and added projects off this diagram">Clear mine</button></div>
+    <details class="add"><summary>+ Add a project</summary>
+      <form id="addf">
+        <label>Name<input id="an" required maxlength="80" placeholder="e.g. Assembly Light"></label>
+        <label>Note<input id="ao" maxlength="160" placeholder="One line on what it does"></label>
+        <label>Link<input id="au" type="url" maxlength="300" placeholder="https://"></label>
+        <label>Status<select id="as"><option value="live">Live</option><option value="pilot">Pilot</option><option value="tried">Attempted</option><option value="idea" selected>Idea</option></select></label>
+        <button class="btn s" type="submit">Add</button>
+      </form>
+    </details>
+  </aside>
+</main>
+<p class="foot">Stack adapted from draft diagrams by Danielle Allen, Allen Lab for Democracy Renovation. Function view by Public AI. <button data-act="about">About this page</button> · <a href="https://github.com/forpublicai/publicai.network/tree/main/democracy">Source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+
+<div class="ov" id="ov" hidden><div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgt"></div></div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<div class="pick" id="pick" hidden><span id="pickt"></span><button class="btn" data-act="unpick">Cancel</button></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const KEY='pai-democracy-v1';
+const ALLEN='https://ash.harvard.edu/allen-lab-democracy-renovation',REPORT='https://ash.harvard.edu/wp-content/uploads/2026/08/Harvard-Allen-Lab-The-Landscape-of-Digital-Civic-Infrastructure-in-Massachusetts.pdf';
+const LAYERS=[{id:'impl',n:3,name:'Implementation',d:'How services are delivered and rules are enforced.'},{id:'dec',n:2,name:'Decision-making',d:'How public input becomes law and policy.'},{id:'voice',n:1,name:'Citizen voice',d:'How people prepare for civic life, find out what government is doing, and take part. The base of the stack.'}];
+const SLOTS=[
+ {id:'f:in',k:'in',area:'x',sym:'X',name:'Inputs',s:'What people want, know and need.',d:'Everything the process takes in: preferences, knowledge, needs, testimony, votes, encoded so a mechanism can use them.',sp:'Citizen voice'},
+ {id:'f:mech',k:'mech',area:'m',sym:'f(θ)',name:'Mechanism',s:'Rules that turn inputs into decisions.',d:'Who is asked, how views are combined, who sets the agenda, how disagreement resolves. θ is the set of design choices an engine could search over.',sp:'Decision-making'},
+ {id:'f:act',k:'act',area:'y',sym:'Y',name:'Actions',s:'Laws, budgets, services, enforcement.',d:'What government and public institutions actually do as a result.',sp:'Implementation'},
+ {id:'f:out',k:'out',area:'z',sym:'Z',name:'Outcomes',s:'What changed, measured in public.',d:'Sensing: what actually changed in people’s lives and what government did, measured where people can see it. The stack has no layer for this.',sp:null},
+ {id:'f:obj',k:'obj',area:'l',sym:'L',name:'Objective',s:'What counts as better.',d:'The score the engine optimizes. This is the contested part and it has to be set democratically, which makes it an output of the very process it judges.',sp:null},
+ {id:'f:eng',k:'eng',area:'e',sym:'∇',name:'Experiment engine',s:'Proposes variants of θ, scores them against L, keeps what works.',d:'Runs experiments at three speeds: simulated publics (seconds), live trials with real people (days), and the institutional cycle (years).',sp:null}];
+const P=(id,name,note,status,src,sug,fs,url)=>({id,name,note,status,src,url:url||'',sug:sug||null,fs:fs||null,v:sug||null,fv:fs||null});
+const SEED=()=>({view:'stack',layout:'bands',show:'both',rate:5.5,spineOn:true,
+ verts:[{id:'svc',L:'impl',name:'Service delivery',d:'How services are delivered'},{id:'enf',L:'impl',name:'Enforcement',d:'How rules are enforced'},
+  {id:'leg',L:'dec',name:'Legislature',d:'How public input becomes law'},
+  {id:'prep',L:'voice',name:'Civic preparation',d:'How people prepare for civic life'},{id:'info',L:'voice',name:'Information ecosystem',d:'How people find out what government is doing'},{id:'part',L:'voice',name:'Participation',d:'How people take part'}],
+ projects:[
+  P('dkp','Democratic Knowledge Project',"Massachusetts's largest civic education provider: grades 3–8 in about 100 districts.",'live','ma','prep','f:in'),
+  P('genu','GenUnity','Civic leadership programs that bring cohorts of residents together around local issues.','live','ma','prep','f:in'),
+  P('maple','MAPLE','Free platform for submitting and reading testimony on Massachusetts bills.','live','ma','info','f:in','https://www.mapletestimony.org'),
+  P('mcc','MAPLE conference committee tool','Light on the least visible step in lawmaking.','live','ma','info','f:out','https://www.mapletestimony.org'),
+  P('ob','Open Book','Municipal budgets that residents can explore.','live','ma','info','f:out'),
+  P('prl','Public records law','Now covers the Legislature and the Governor. Question 1, 86% yes.','live','ma','info','f:out'),
+  P('edr','Election Day registration','Register at the polls starting in 2028. Question 4, 56.9% yes.','live','ma','part','f:in'),
+  P('cca','Cambridge Civic Assembly',"Forty residents chosen by lottery to weigh ShotSpotter and surveillance technology; Massachusetts's first municipal assembly.",'live','ma','part','f:obj','https://www.cambridgema.gov/civicassembly'),
+  P('apo','All-party primaries','Question 3, defeated at the ballot in November 2026.','tried','ma','leg','f:mech'),
+  P('lsr','Legislative stipend reform','Initiative petition did not reach the 2026 ballot.','tried','ma','leg','f:mech'),
+  P('snad','Swiss National AI Dialogue','About 1,600 people in 25 of 26 cantons, heard in their own language. Phase 1 stopped at aggregation.','pilot','pai','part','f:in','https://dialogue.publicai.ch'),
+  P('ip','Interpretation protocol','How a synthesized public position becomes a change to a live AI system. Not yet written.','idea','pai','leg','f:mech'),
+  P('coop','Public AI Switzerland','Customer-owned cooperative founded in Bern in August 2026, serving the Swiss model Apertus.','live','pai','svc','f:act','https://publicai.ch'),
+  P('util','Public AI Inference Utility','Nonprofit, open-source access to public models like Apertus.','live','pai','svc','f:act','https://publicai.co'),
+  P('lib','Public AI Libraries Project','AI access through public libraries.','pilot','pai','prep','f:in','https://libraries.publicai.co'),
+  P('sem','Public AI Seminar','Seminar series on AI as public infrastructure.','live','pai','prep','f:in','https://publicai.network/seminar.html'),
+  P('gap','Gap Map','Maps the open-source AI stack and its gaps, at Current AI.','pilot','pai','info','f:out','https://currentai.org'),
+  P('srcf','Sourceful','Tooling for sourced public knowledge, to be piloted with Public AI.','idea','pai','info','f:out','https://sourceful.org'),
+  P('airbus','Airbus for AI','A proposal for public institutions to pool sovereign AI capacity.','idea','pai','leg','f:act','https://airbusforai.org'),
+  P('dc','Public AI Data Center','Publicly governed compute.','idea','pai','svc','f:act'),
+  P('molt','SafeMolt','Evaluation platform for AI agents.','pilot','pai','enf','f:eng','https://safemolt.com'),
+  P('mg','Metagov','Research lab for engineering institutions.','live','pai',null,'f:eng','https://metagov.org'),
+  P('sao','Stanford AO','Incubator and lab for autonomous organizations.','pilot','pai',null,'f:eng','https://stanfordao.org')]});
+const load=()=>{try{const j=localStorage.getItem(KEY);return j?JSON.parse(j):null}catch(e){return null}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+let S=load()||SEED(),sel=null,D=null,suppress=false,dlgSave=null,dlgDel=null;
+const hist=[];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'';
+const W=['no','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'];
+const num=n=>W[n]||String(n),cap=s=>s[0].toUpperCase()+s.slice(1);
+const SL={live:'Live',pilot:'Pilot',tried:'Attempted',idea:'Idea'},SRC={ma:'Massachusetts',pai:'Public AI',custom:'Added'};
+const isF=()=>S.view==='func';
+const vis=p=>S.show==='both'||(S.show==='ma'?p.src==='ma':p.src!=='ma');
+const at=(p,id)=>id.startsWith('f:')?p.fv===id:p.v===id;
+const inV=id=>S.projects.filter(p=>at(p,id)&&vis(p));
+const vertsOf=L=>S.verts.filter(v=>v.L===L);
+const vstate=id=>{const ps=inV(id);return ps.some(p=>p.status==='live')?'up':ps.some(p=>p.status==='pilot'||p.status==='tried')?'prog':'none'};
+function lstate(L){const vs=vertsOf(L),u=vs.filter(v=>vstate(v.id)==='up').length,a=vs.reduce((n,v)=>n+inV(v.id).filter(p=>p.status==='pilot'||p.status==='tried').length,0);
+ if(!vs.length)return{t:'No boxes yet',c:'none'};
+ if(u===vs.length)return{t:vs.length===1?'Upgraded':`Upgraded on all ${num(vs.length)}`,c:'up'};
+ if(u)return{t:`${cap(num(u))} of ${num(vs.length)} upgraded`,c:'prog'};
+ if(a)return{t:`${cap(num(a))} ${a===1?'attempt':'attempts'}, no renovation yet`,c:'prog'};
+ return{t:'Not yet addressed',c:'none'}}
+function commit(fn){hist.push(JSON.stringify(S));if(hist.length>80)hist.shift();fn();save();render()}
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1800)}
+const card=p=>{const u=safeUrl(p.url);return `<div class="card s-${p.status} ${p.src}${sel===p.id?' sel':''}" data-id="${esc(p.id)}" tabindex="0" role="button" aria-pressed="${sel===p.id}"${p.note?` data-tip="${esc(p.note)}"`:''}><div class="nm">${esc(p.name)}</div><div class="mt"><i class="mk"></i>${SRC[p.src]} · <b>${SL[p.status]}</b>${u?`<a class="lk" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Open ${esc(p.name)}">↗</a>`:''}<span class="ed" role="button" tabindex="0" data-ed="${esc(p.id)}">Edit</span></div></div>`};
+const cardsIn=id=>{const ps=inV(id);return ps.length?ps.map(card).join(''):'<div class="emp">Not yet addressed.</div>'};
+const spine=()=>LAYERS.map(L=>{const ls=lstate(L.id),vs=vertsOf(L.id).slice().reverse();
+ return `<section class="lay ${ls.c}"><div class="lab"><div class="mono">Layer ${L.n}</div><h3><span class="tipped" tabindex="0" data-tip="${esc(L.d)}">${L.name}</span></h3><p class="ls">${ls.t}</p><button class="mini" data-add="${L.id}">Add box</button></div><div class="rows">${vs.map(v=>{const st=vstate(v.id);
+ return `<div class="vrow" data-drop="${esc(v.id)}" tabindex="0"><button class="pill ${st}" data-v="${esc(v.id)}"${v.d?` data-tip="${esc(v.d)}. Click to rename."`:''}>${esc(v.name)}</button><div class="zone ${st}"><div class="cards">${cardsIn(v.id)}</div></div></div>`}).join('')||'<div class="emp">No boxes in this layer.</div>'}</div></section>`}).join('');
+const bands=()=>LAYERS.map(L=>{const ls=lstate(L.id),vs=vertsOf(L.id);
+ return `<section class="band2 ${ls.c}"><div class="lab"><div class="mono">Layer ${L.n}</div><h3><span class="tipped" tabindex="0" data-tip="${esc(L.d)}">${L.name}</span></h3><span class="tag ${ls.c}">${ls.t}</span><br><button class="mini" data-add="${L.id}">Add box</button></div><div class="cols">${vs.map(v=>`<div class="col ${vstate(v.id)}" data-drop="${esc(v.id)}" tabindex="0"><button class="vh" data-v="${esc(v.id)}"${v.d?` data-tip="${esc(v.d)}. Click to rename."`:''}>${esc(v.name)}</button><div class="cards">${cardsIn(v.id)}</div></div>`).join('')||'<div class="emp">No boxes in this layer.</div>'}</div></section>`}).join('');
+const ARW='<svg viewBox="0 0 24 14" aria-hidden="true"><path d="M1 7H21M15 1.5L21.5 7L15 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+const arrow=(area,dir,txt)=>`<div class="ar ${dir}" style="grid-area:${area}">${ARW}${txt?`<em>${txt}</em>`:''}</div>`;
+const LOOPS=[['Simulated publics','seconds','Synthetic citizens answer in place of real ones'],['Live trials','days','Real people, low stakes: wording, formats, drafting'],['Institutions','years','Elections, laws, budgets']];
+function funcView(){const slot=s=>{const st=vstate(s.id),ps=inV(s.id);
+ const tag=S.spineOn?(s.sp?`<span class="spt" data-tip="The stack covers this box with its ${s.sp} layer">Stack: ${s.sp}</span>`:'<span class="spt no" data-tip="No layer of the stack covers this box">Not in the stack</span>'):'';
+ return `<div class="slot k-${s.k} ${st}" style="grid-area:${s.area}" data-drop="${s.id}" tabindex="0"><div class="mono">${s.sym} · ${ps.length}</div><h4><span class="tipped" tabindex="0" data-tip="${esc(s.d)}">${s.name}</span></h4>${tag}<p>${s.s}</p>${s.k==='eng'?`<div class="lps">${LOOPS.map(l=>`<span data-tip="${l[2]}">${l[0]} · ${l[1]}</span>`).join('')}</div>`:''}<div class="cards">${cardsIn(s.id)}</div></div>`};
+ return `<div class="fhead"><h3>The stack is the forward pass. Learning needs a score and an engine.</h3><p>Read democracy as a function from what people want, know and need (X) to what government does (Y) and what changes (Z). The stack is a hand-built architecture for that function. The <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html" data-tip="Rich Sutton, 2019: general methods that scale with computation beat hand-built knowledge">bitter-lesson</a> move is to search instead: propose mechanisms, score them, keep what works. That needs two boxes the stack doesn't have.</p><button class="mini" data-act="spineov" aria-pressed="${S.spineOn}">${S.spineOn?'Hide':'Show'} stack labels</button></div>
+ <div class="fgrid">${SLOTS.map(slot).join('')}${arrow('a1','r')}${arrow('a2','r')}${arrow('a3','r')}${arrow('d','d')}${arrow('a4','l')}${arrow('u','u','back into f(θ)')}</div>`}
+const fmt=v=>v<1?'one every two years':v>=1e9?`${(v/1e9).toFixed(v>=1e10?0:1)} billion`:v>=1e6?`${(v/1e6).toFixed(v>=1e7?0:1)} million`:Math.round(v).toLocaleString('en-US');
+const rateOf=()=>{const r=Math.pow(10,S.rate);if(r<10)return Math.round(r);const m=Math.pow(10,Math.floor(Math.log10(r))-1);return Math.round(r/m)*m};
+function tier(R){
+ if(R<10)return['Running experiments at all','Roughly today. Pilots are run by hand, a few a year per jurisdiction, each with its own grant, partner and press release.'];
+ if(R<1000)return["People's attention",'Live trials on low-stakes surfaces become routine, like A/B tests. Each one spends someone’s time, and you cannot randomize who gets a voice.'];
+ if(R<100000)return['Simulator validity','Most experiments run on synthetic publics fitted to behavior under the old rules. A new mechanism changes the people inside it, which is where a simulator is weakest.'];
+ return['The objective','Search is effectively free. The engine can find the mechanism that maximizes L, but not which L a people should want, and ground truth still arrives once an election.']}
+function engOut(){const R=rateOf(),yr=R*525600,live=Math.min(yr,36500),inst=.5,w=v=>Math.max(2,(Math.log10(v)+1)/13*100);
+ $('rv').textContent=R.toLocaleString('en-US');
+ $('bars').innerHTML=[['Experiments a year',yr,'','Everything the engine runs, mostly simulated'],['Trials with real people',live,'o','Capped at about 100 a day by people’s time and consent'],['Elections and laws',inst,'o','About one decisive signal every two years per jurisdiction']].map(([l,v,c,t])=>`<div class="bar"><span class="tipped" tabindex="0" data-tip="${t}">${l}</span><div class="tr"><div class="fl ${c}" style="width:${w(v)}%"></div><span class="vl">${fmt(v)}</span></div></div>`).join('');
+ const [b,t]=tier(R);$('bn').innerHTML=`<div class="mono">The bottleneck moves to</div><h4>${b}</h4><p>${t}</p>`;
+ const st=[R>=100?['on','Running']:['','Idle'],R>=10?(yr>36500?['on','Capped by attention']:['on','Running']):['','Occasional'],['','Fixed by the calendar']];
+ document.querySelectorAll('.lp').forEach((e,i)=>{e.classList.toggle('on',st[i][0]==='on');e.querySelector('.st').textContent=st[i][1]})}
+function engine(){return `<div class="eng"><div class="hd"><div><div class="mono">If experiments were free</div><div class="rate"><span id="rv"></span><small>a minute</small></div></div><label>Experiments a minute, log scale<input type="range" id="rate" min="0" max="6" step="0.1" value="${S.rate}"></label></div>
+ <div class="bars" id="bars"></div><div class="bn" id="bn" aria-live="polite"></div>
+ <div class="loops"><div class="lp"><h5>Simulated publics</h5><span class="st"></span><p>Interview-based agents matched 1,052 people's survey answers 85% as well as people matched themselves. <a href="https://arxiv.org/abs/2411.10109" data-tip="Park et al. 2024, Generative Agent Simulations of 1,000 People">Source</a></p></div>
+ <div class="lp"><h5>Live trials</h5><span class="st"></span><p>UK participants preferred AI-drafted group statements to human ones 56% of the time. <a href="https://www.pon.harvard.edu/daily/mediation/can-ai-mediation-help-bridge-political-divides/" data-tip="Tessler et al. 2024, the Habermas Machine">Source</a></p></div>
+ <div class="lp"><h5>Institutions</h5><span class="st"></span><p>The only ground truth with authority, and confounded by everything else that happened.</p></div></div></div>`}
+function meter(){const vs=LAYERS.slice().reverse().flatMap(L=>vertsOf(L.id)),u=vs.filter(v=>vstate(v.id)==='up').length;
+ return `<div><h4>${cap(num(u))} of ${num(vs.length)} upgraded</h4><p>The stack holds only when every part does.</p></div><div class="segs" style="--n:${Math.max(vs.length,1)}">${vs.map(v=>`<div class="sg ${vstate(v.id)}"><i></i><span class="lg">${esc(v.name)}</span><span class="sh">${esc(v.name.split(' ')[0])}</span></div>`).join('')}</div>`}
+const JUR={both:'Massachusetts 2021–2026 and Public AI',ma:'Massachusetts 2021–2026',pai:'Public AI projects'};
+function render(){
+ const f=isF();hideTip();
+ $('diagram').innerHTML=f?funcView():S.layout==='spine'?spine():bands();
+ const m=$('meter');m.className=f?'engw':'meter';m.innerHTML=f?engine():meter();if(f)engOut();
+ $('jur').textContent=(f?'The function':S.layout==='spine'?'The stack, drawn as a spine':'The stack')+' · '+JUR[S.show];
+ $('layout').hidden=f;
+ const un=S.projects.filter(p=>!(f?p.fv:p.v)&&vis(p));
+ $('tray').innerHTML=un.length?un.map(card).join(''):'<div class="emp">Everything is placed.</div>';
+ document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===S.view));
+ document.querySelectorAll('[data-show]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.show===S.show));
+ document.querySelectorAll('[data-layout]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.layout===S.layout));
+ const sp=sel&&S.projects.find(p=>p.id===sel);if(!sp)sel=null;
+ document.body.classList.toggle('picking',!!sel);$('pick').hidden=!sel;
+ if(sp)$('pickt').textContent=`Moving ${sp.name}: tap a box or the tray`;}
+const nameOf=id=>(S.verts.find(x=>x.id===id)||SLOTS.find(x=>x.id===id)||{}).name;
+function place(id,drop){const p=S.projects.find(x=>x.id===id);sel=null;if(!p){render();return}
+ const f=drop==='tray'?isF():drop.startsWith('f:'),k=f?'fv':'v',v=drop==='tray'?null:drop;
+ if(p[k]===v){render();return}
+ commit(()=>{p[k]=v});toast(v?`${p.name} → ${nameOf(v)}`:`${p.name} taken off`)}
+/* tooltips */
+const tip=$('tip');
+function showTip(t){const s=t.dataset.tip;if(!s)return;tip.textContent=s;tip.hidden=false;const r=t.getBoundingClientRect(),w=tip.offsetWidth,h=tip.offsetHeight;let x=Math.min(Math.max(8,r.left+r.width/2-w/2),innerWidth-w-8),y=r.bottom+8;if(y+h>innerHeight-8)y=r.top-h-8;tip.style.left=x+'px';tip.style.top=Math.max(8,y)+'px'}
+function hideTip(){tip.hidden=true}
+document.addEventListener('pointerover',e=>{if(e.pointerType==='touch'||D)return;const t=e.target.closest('[data-tip]');if(t)showTip(t)});
+document.addEventListener('pointerout',e=>{const t=e.target.closest('[data-tip]');if(t&&!t.contains(e.relatedTarget))hideTip()});
+document.addEventListener('focusin',e=>{const t=e.target.closest('[data-tip]');t?showTip(t):hideTip()});
+addEventListener('scroll',hideTip,{passive:true});
+/* dialogs */
+function openDlg(html,onSave,onDel){hideTip();$('dlg').innerHTML=html;$('ov').hidden=false;dlgSave=onSave;dlgDel=onDel;const f=$('dlg').querySelector('input,textarea,button');f&&f.focus()}
+function closeDlg(){$('ov').hidden=true;dlgSave=dlgDel=null}
+const btns=(del)=>`<div class="row">${del?`<button class="btn lt s" data-dlg="del">${del}</button>`:''}<button class="btn lt s" data-dlg="cancel">Cancel</button><button class="btn s" data-dlg="save">Save</button></div>`;
+const vertOptions=cur=>`<option value="">Not on the diagram</option>`+LAYERS.map(L=>`<optgroup label="Layer ${L.n} · ${L.name}">${vertsOf(L.id).map(v=>`<option value="${esc(v.id)}"${v.id===cur?' selected':''}>${esc(v.name)}</option>`).join('')}</optgroup>`).join('');
+const slotOptions=cur=>`<option value="">Not on the diagram</option>`+SLOTS.map(s=>`<option value="${s.id}"${s.id===cur?' selected':''}>${s.sym} · ${s.name}</option>`).join('');
+function editCard(id){const p=S.projects.find(x=>x.id===id);if(!p)return;
+ openDlg(`<h2 id="dlgt">Edit project</h2><p class="mono">${SRC[p.src]}</p><label>Name<input id="dn" maxlength="80" value="${esc(p.name)}"></label><label>Note<textarea id="do" maxlength="240">${esc(p.note)}</textarea></label><label>Link<input id="du" type="url" maxlength="300" value="${esc(p.url)}"></label><label>Status<select id="ds">${Object.keys(SL).map(k=>`<option value="${k}"${k===p.status?' selected':''}>${SL[k]}</option>`).join('')}</select></label><label>Stack box<select id="dv">${vertOptions(p.v)}</select></label><label>Function box<select id="df">${slotOptions(p.fv)}</select></label>${btns('Delete')}`,
+ ()=>{const n=$('dn').value.trim();if(!n)return toast('Give it a name');commit(()=>{p.name=n;p.note=$('do').value.trim();p.url=safeUrl($('du').value.trim());p.status=$('ds').value;p.v=$('dv').value||null;p.fv=$('df').value||null})},
+ ()=>commit(()=>{S.projects=S.projects.filter(x=>x!==p)}))}
+function editVert(id){const v=S.verts.find(x=>x.id===id);if(!v)return;
+ openDlg(`<h2 id="dlgt">Edit box</h2><label>Name<input id="dn" maxlength="40" value="${esc(v.name)}"></label><label>What it covers<input id="do" maxlength="90" value="${esc(v.d)}"></label><label>Layer<select id="dl">${LAYERS.map(L=>`<option value="${L.id}"${L.id===v.L?' selected':''}>Layer ${L.n} · ${L.name}</option>`).join('')}</select></label><p class="sm">Deleting takes its projects off the diagram.</p>${btns('Delete')}`,
+ ()=>{const n=$('dn').value.trim();if(!n)return toast('Give it a name');commit(()=>{v.name=n;v.d=$('do').value.trim();v.L=$('dl').value})},
+ ()=>commit(()=>{S.projects.forEach(p=>{if(p.v===v.id)p.v=null});S.verts=S.verts.filter(x=>x!==v)}))}
+const SUG=['Journalism','Elections','Elected officials','Civil service','Courts','Local government','Compute and models'];
+function addVert(L){const ly=LAYERS.find(x=>x.id===L);
+ openDlg(`<h2 id="dlgt">Add a box to ${ly.name}</h2><p class="sm">Gaps people often point out: journalism, elections, and splitting elected officials from the civil service.</p><div class="chips">${SUG.map(s=>`<button data-sug="${s}">${s}</button>`).join('')}</div><label>Name<input id="dn" maxlength="40"></label><label>What it covers<input id="do" maxlength="90"></label>${btns()}`,
+ ()=>{const n=$('dn').value.trim();if(!n)return toast('Give it a name');commit(()=>{S.verts.push({id:'v'+Date.now().toString(36),L,name:n,d:$('do').value.trim()})})})}
+function about(){openDlg(`<h2 id="dlgt">About this page</h2>
+ <p>An interactive sketch that contrasts two ways to think about renovating democracy: as a <b>stack</b> of institutions to design and upgrade, or as a <b>function</b> to learn by searching over mechanisms.</p>
+ <h3>The stack</h3>
+ <p>Adapted from two draft diagrams by Danielle Allen, “The spine of representation” and “The democracy stack in Massachusetts” (December 2026), shared as works in progress. The three layers (citizen voice, decision-making, implementation) come from the <a href="${ALLEN}">Allen Lab for Democracy Renovation</a>'s Democracy Stack project at Harvard's Ash Center. The image of a spinal cord of democracy comes from the Lab's report <a href="${REPORT}">The Landscape of Digital Civic Infrastructure in Massachusetts</a> by Sarah Hubbard, Summer Sun, Darshan Goux, Neil Miller, David Riveros Garcia and Danielle Allen. Massachusetts projects and statuses follow the drafts. Errors in adapting them are ours.</p>
+ <h3>The function</h3>
+ <p>A Public AI framing by Joshua Tan, after Rich Sutton's <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html">The Bitter Lesson</a>. Evidence from <a href="https://arxiv.org/abs/2411.10109">Park et al. (2024)</a> and <a href="https://www.pon.harvard.edu/daily/mediation/can-ai-mediation-help-bridge-political-divides/">Tessler et al. (2024)</a>. The throughput figures are illustrative: about 100 live trials a day and one election every two years.</p>
+ <h3>Public AI projects</h3>
+ <p>Placements and statuses are Public AI's own rough judgments. Drag them anywhere. Your changes stay in this browser and nobody else sees them.</p>
+ <p class="mono">Public AI · <a href="https://publicai.network">publicai.network</a> · <a href="https://github.com/forpublicai/publicai.network/tree/main/democracy">source</a> · CC BY-SA 4.0</p>
+ <div class="row"><button class="btn s" data-dlg="cancel">Close</button></div>`)}
+function summary(){const out=[`${isF()?'The function':'The stack'} · ${JUR[S.show]}`,''],line=p=>`    - ${p.name} [${SRC[p.src]}, ${SL[p.status]}]${p.note?': '+p.note:''}`;
+ if(isF()){SLOTS.forEach(s=>{out.push(`${s.sym} · ${s.name}${s.sp?' (stack: '+s.sp+')':' (not in the stack)'}`);inV(s.id).forEach(p=>out.push(line(p)))});
+  const R=rateOf(),[b]=tier(R);out.push('',`At ${R.toLocaleString('en-US')} experiments a minute the bottleneck is: ${b}.`)}
+ else{LAYERS.forEach(L=>{out.push(`Layer ${L.n} · ${L.name}: ${lstate(L.id).t}`);vertsOf(L.id).forEach(v=>{out.push(`  ${v.name} (${{up:'upgraded',prog:'attempted or piloting',none:'not yet addressed'}[vstate(v.id)]})`);inV(v.id).forEach(p=>out.push(line(p)))});out.push('')});
+  out.push($('meter').querySelector('h4').textContent)}
+ const un=S.projects.filter(p=>!(isF()?p.fv:p.v)&&vis(p));if(un.length)out.push('','Not on the diagram: '+un.map(p=>p.name).join(', '));
+ out.push('','From publicai.network/democracy');return out.join('\n')}
+const ACT={
+ about,
+ undo(){if(!hist.length)return toast('Nothing to undo');S=JSON.parse(hist.pop());sel=null;save();render()},
+ reset(){commit(()=>{const v=S.view;S=SEED();S.view=v});toast('Back to the starting diagrams')},
+ place(){const f=isF(),k=f?'fv':'v',sk=f?'fs':'sug',ps=S.projects.filter(p=>p.src==='pai'&&p[sk]&&!p[k]);if(!ps.length)return toast('Everything is already placed');commit(()=>{if(S.show==='ma')S.show='both';ps.forEach(p=>p[k]=p[sk])});toast(`Placed ${ps.length} projects`)},
+ clear(){const k=isF()?'fv':'v';commit(()=>S.projects.forEach(p=>{if(p.src!=='ma')p[k]=null}))},
+ unpick(){sel=null;render()},
+ spineov(){S.spineOn=!S.spineOn;save();render()},
+ async copy(){const t=summary();try{await navigator.clipboard.writeText(t);toast('Copied')}catch(e){openDlg(`<h2 id="dlgt">Copy</h2><textarea id="ct" readonly style="min-height:260px;font:13px/1.4 var(--fm)">${esc(t)}</textarea><div class="row"><button class="btn s" data-dlg="cancel">Done</button></div>`);const a=$('ct');a.focus();a.select()}}};
+document.addEventListener('click',e=>{if(suppress)return;const t=e.target;let b;
+ if(t===$('ov'))return closeDlg();
+ if(t.closest('a'))return;
+ if(b=t.closest('[data-dlg]')){const k=b.dataset.dlg;if(k==='save'&&dlgSave){const f=dlgSave;if($('dn')&&!$('dn').value.trim())return f();closeDlg();f()}else if(k==='del'&&dlgDel){const f=dlgDel;closeDlg();f()}else closeDlg();return}
+ if(b=t.closest('[data-sug]')){$('dn').value=b.dataset.sug;$('dn').focus();return}
+ if(b=t.closest('[data-view]')){S.view=b.dataset.view;sel=null;save();render();return}
+ if(b=t.closest('[data-layout]')){S.layout=b.dataset.layout;save();render();return}
+ if(b=t.closest('[data-show]')){S.show=b.dataset.show;save();render();return}
+ if(b=t.closest('[data-act]')){ACT[b.dataset.act]();return}
+ if(b=t.closest('[data-ed]')){editCard(b.dataset.ed);return}
+ if(t.closest('.card'))return;
+ if(sel&&(b=t.closest('[data-drop]'))){place(sel,b.dataset.drop);return}
+ if(b=t.closest('[data-v]')){editVert(b.dataset.v);return}
+ if(b=t.closest('[data-add]')){addVert(b.dataset.add);return}});
+document.addEventListener('dblclick',e=>{const c=e.target.closest('.card');if(c&&!e.target.closest('a'))editCard(c.dataset.id)});
+document.addEventListener('input',e=>{if(e.target.id==='rate'){S.rate=+e.target.value;save();engOut()}});
+document.addEventListener('pointerdown',e=>{const c=e.target.closest('.card');if(!c||e.target.closest('.ed,a')||e.button>0||c.classList.contains('ghost'))return;D={id:c.dataset.id,el:c,x:e.clientX,y:e.clientY,m:false,g:null,z:null}});
+document.addEventListener('pointermove',e=>{if(!D)return;
+ if(!D.m){if(Math.hypot(e.clientX-D.x,e.clientY-D.y)<6)return;D.m=true;hideTip();const r=D.el.getBoundingClientRect();D.ox=D.x-r.left;D.oy=D.y-r.top;D.g=D.el.cloneNode(true);D.g.classList.add('ghost');D.g.classList.remove('sel');D.g.removeAttribute('data-tip');D.g.style.width=r.width+'px';document.body.appendChild(D.g);D.el.classList.add('src')}
+ e.preventDefault();D.g.style.transform=`translate(${e.clientX-D.ox}px,${e.clientY-D.oy}px)`;
+ const h=document.elementFromPoint(e.clientX,e.clientY),z=h&&h.closest('[data-drop]');
+ if(z!==D.z){D.z&&D.z.classList.remove('over');z&&z.classList.add('over');D.z=z}
+ if(e.clientY<70)scrollBy(0,-14);else if(e.clientY>innerHeight-70)scrollBy(0,14)},{passive:false});
+function endDrag(cancel){if(!D)return;const d=D;D=null;
+ if(d.m){d.g.remove();d.el.classList.remove('src');d.z&&d.z.classList.remove('over');suppress=true;setTimeout(()=>{suppress=false},0);if(!cancel&&d.z)place(d.id,d.z.dataset.drop)}
+ else if(!cancel){sel=sel===d.id?null:d.id;render()}}
+document.addEventListener('pointerup',()=>endDrag(false));
+document.addEventListener('pointercancel',()=>endDrag(true));
+document.addEventListener('keydown',e=>{const t=e.target,typing=/INPUT|TEXTAREA|SELECT/.test(t.tagName);
+ if(e.key==='Escape'){hideTip();if(!$('ov').hidden)closeDlg();else if(sel){sel=null;render()}return}
+ if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='z'&&!typing&&$('ov').hidden){e.preventDefault();ACT.undo();return}
+ if(e.key==='Enter'&&!$('ov').hidden&&t.tagName==='INPUT'){e.preventDefault();$('dlg').querySelector('[data-dlg=save]')?.click();return}
+ if(e.key!=='Enter'&&e.key!==' ')return;if(typing||t.tagName==='BUTTON'||t.tagName==='A')return;
+ if(t.classList.contains('ed')){e.preventDefault();editCard(t.dataset.ed);return}
+ if(t.classList.contains('card')){e.preventDefault();sel=sel===t.dataset.id?null:t.dataset.id;const id=t.dataset.id;render();document.querySelector(`.card[data-id="${CSS.escape(id)}"]`)?.focus();return}
+ if(sel&&t.dataset.drop){e.preventDefault();place(sel,t.dataset.drop)}});
+$('addf').addEventListener('submit',e=>{e.preventDefault();const n=$('an').value.trim();if(!n)return;
+ commit(()=>{if(S.show==='ma')S.show='both';const p=P('c'+Date.now().toString(36),n,$('ao').value.trim(),$('as').value,'custom',null,null,safeUrl($('au').value.trim()));S.projects.push(p)});$('an').value='';$('ao').value='';$('au').value='';toast(`${n} added`)});
+render();
+}
+</script>
+</body>
+</html>
