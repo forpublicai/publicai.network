@@ -10,7 +10,7 @@ date_posted: 2026-12-11
 summary: Full-stack engineer working across the whole public AI stack, from models and inference to chat, agents, and the tools the movement runs on. Agentic engineering workflows required.
 ---
 
-This opportunity is hosted by [Metagov](https://metagov.org), Public AI's fiscal sponsor.
+This opportunity is fiscally sponsored by Metagov.
 
 **Location:** Fully remote, with a preference for the US, Canada, or Europe  
 **Commitment:** Full-time contract  

@@ -3,7 +3,6 @@ title: Movement Lead
 host: Public AI, via Metagov
 category: funded
 status: open
-listed: false
 location: Remote, with travel
 commitment: Full-time, one-year term
 compensation:
@@ -12,7 +11,7 @@ date_posted: 2026-12-11
 summary: Be the public face of the public AI movement. Tell its story, raise its money, and bring in the people who can make public AI real.
 ---
 
-This opportunity is funded by [Public AI](https://publicai.co) and fiscally sponsored by [Metagov](https://metagov.org).
+This opportunity is fiscally sponsored by Metagov.
 
 **Location:** Remote, with regular travel  
 **Commitment:** Full-time, one-year term, renewable  
@@ -56,7 +55,7 @@ Public AI is a movement and an open-source community, not a startup. Much of the
 
 ---
 
-This role will operate as an independent contractor engaged by Public AI (hosted via Metagov).
+This role will operate as an independent contractor engaged through Metagov.
 
 Send a note to [josh@publicai.co](mailto:josh@publicai.co). Tell us about something you built that people joined, and the biggest gift you have raised.
 
