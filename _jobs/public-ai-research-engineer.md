@@ -5,7 +5,6 @@ category: funded
 status: open
 location: Fully remote, with a preference for the US, Canada, or Europe
 commitment: Full-time contract
-compensation:
 order: 1
 date_posted: 2026-12-11
 summary: Full-stack engineer working across the whole public AI stack, from models and inference to chat, agents, and the tools the movement runs on. Agentic engineering workflows required.
@@ -21,7 +20,7 @@ Public AI is AI as public infrastructure. Think water, electricity, public libra
 
 That stack isn't one codebase. It's dozens: models, inference servers, routing, chat frontends, evals, MCP servers, agents, data pipelines, and the websites and tools the movement itself runs on. As a Public AI Research Engineer, you will work across all of it. You'll report directly to the CTO.
 
-We're a small team, and we build with agents. Most of our code is written by people directing Claude Code, Codex, or similar tools, and reviewing what comes back. We want someone who already works this way and can help the rest of us do it better.
+We are a small team that builds with coding agents like Claude Code and Codex. We want someone who already works this way and can help the rest of us do it better.
 
 ## You will
 
