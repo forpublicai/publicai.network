@@ -45,7 +45,7 @@ This is a senior, autonomous role. We will not hand you a script.
 
 **Most important: intrinsic motivation.**
 
-Public AI is a movement and an open-source community, not a startup. Much of the work you will promote belongs to other people and organizations. If you want to build a personal brand on top of the movement, this is the wrong role.
+Public AI is a movement and an open-source community, not a startup. Much of the work you will promote belongs to other people and organizations.
 
 **Nice to have**
 
