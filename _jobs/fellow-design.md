@@ -3,6 +3,7 @@ title: Public AI Fellow, Design
 host: Current AI
 category: funded
 status: open
+listed: false
 location: Fully remote, with a preference for hubs with strong open-source AI presence (Berlin, Paris, London, San Francisco, NYC, Toronto)
 commitment: Deliverable-based, then part-time
 compensation: €5,000 stipend
