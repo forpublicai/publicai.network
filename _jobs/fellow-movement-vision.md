@@ -3,67 +3,67 @@ title: Public AI Fellow, Movement Vision
 host: Public AI, via Metagov
 category: funded
 status: open
-listed: false
 location: Remote
 commitment: 6–8 weeks, deliverable-based
 compensation: $5,000 stipend
 order: 1
 date_posted: 2026-12-11
-summary: Map what it takes for a movement to win, find which parts AI can automate, and write a vision and 12-month plan for the public AI movement.
+summary: Write a bold, outward-facing vision for how the public AI movement can organize people and resources at scale, and bring new allies into the conversation while you do it.
 ---
 
-This opportunity is funded by [Public AI](https://publicai.co) and fiscally sponsored by [Metagov](https://metagov.org).
+This opportunity is fiscally sponsored by Metagov.
 
 **Location:** Remote  
 **Commitment:** 6–8 weeks, deliverable-based  
 **Compensation:** $5,000 stipend  
 **Start date:** January 2027
 
-We usually see the pieces of political change in isolation. A candidate says something people believe, but has no movement behind them. A mass mobilization has energy, but no concrete demands. A popular bill gets introduced and dies. Each piece fails because the others are missing.
+Public AI is AI as public infrastructure. Think water, electricity, public libraries, the BBC. The movement for public AI has real policy credibility and real products: open sovereign models like Apertus and SEA-LION, and a public inference utility serving them at [chat.publicai.co](https://chat.publicai.co). Political leaders in the US and Europe increasingly echo the idea.
 
-Winning takes all of them at once: candidates in enough seats, a public that can see who is captured and why, demands with real consensus, messages that spread, and legislation that survives being watered down. That is more coordination than people can do alone. Some of it has to be automated.
+What the movement has not yet done is organize people and resources at the scale the idea deserves. It has looked more like a network of policy experts than a movement that builds, recruits, and wins.
 
-This is where public AI comes in. If AI is going to coordinate politics, it should be public infrastructure, owned and governed by the people it serves, not by the interests a movement is trying to hold accountable. This fellowship asks one person to work out what that looks like: what does a fully automated politics actually look like, what does it cost, and what can we start testing now?
+We want a new vision for what the movement could become. How do politico-technical movements actually work, from free software and open source to climate and civil rights? What makes people join, fund, and stay? And what changes when much of the work of a movement (finding allies, outreach, content, research, even drafting policy) can be done with AI? What would a fully automated movement for public AI look like, and what would it take to start one?
+
+This fellowship asks one person to answer those questions in their own voice, and to test the answers in the world while they write them.
 
 ## You will
 
-- **Map the minimum viable movement.** Lay out every piece a movement needs to turn public energy into durable change: candidates, organizers, investigations, shared demands, media, legislation, and enforcement. Identify the bare minimum that has to exist.
-- **Find what can be automated.** For each piece, ask how much AI could do: identifying and reaching partners, producing content, building social proof in specific communities, investigating capture and self-dealing in a district, drafting legislation, and finding the loopholes that let good legislation get gutted.
-- **Price it.** Estimate what each piece costs to build and run, with and without automation, and what the public AI stack (open models, the public inference utility, our agents and tools) would need to support it.
-- **Interview the movement.** Talk with the Public AI Foundation leads, Public AI's product and engineering team, chapter organizers, and key partners. Find out what they are already building that fits the map, and where they disagree.
-- **Propose experiments.** Pick two or three pieces we could test in the next six months, with public AI tools, and say what would count as success.
-- **Present it.** Close with a presentation to the Public AI leadership team, and revise based on what you hear.
+- **Write the vision.** A bold, readable piece on how the public AI movement could organize people, money, and power at scale. It should draw on how other movements have succeeded and failed, and on what AI makes newly possible.
+- **Reach outward.** Take the ideas to your own networks: organizers, funders, technologists, creators, and political leaders who are not yet part of the movement. Bring back what resonates and what doesn't.
+- **Make the case in public.** Turn the vision into something people can share: a talk, a short video, an essay, or a series of posts.
+- **Sketch the plan.** A concrete 12-month plan for putting the vision into practice: priorities, roles, budget, fundraising targets, and two or three experiments we could start now.
+- **Present it.** Close by presenting the vision and plan to the Public AI leadership team.
 
 ## Deliverables
 
-1. **The map:** a clear diagram and short write-up of the pieces a movement needs, and which can be automated.
-2. **The vision:** a short, readable piece (roughly 2–5 pages) on what automated, public politics looks like and why it has to run on public AI.
-3. **The plan:** a 12-month plan for the public AI movement, with priorities, people and roles, a budget, a fundraising target, and the first experiments.
-4. **A presentation** to the leadership team in the final week.
+1. A vision document (roughly 3–6 pages).
+2. A public-facing version: talk, video, essay, or similar.
+3. A 12-month plan with budget, roles, and first experiments.
+4. A short list of the people and organizations you engaged, and what they said.
+5. A presentation to the leadership team in the final week.
 
 ## What we're looking for
 
 **Required**
 
-- You have run something political on the ground: a campaign, an organization, a movement.
-- You can see how the pieces of political change fit together, and you can explain it to people who have only seen one piece.
+- You have built and led something people joined: an organization, a campaign, a movement.
+- You are a compelling communicator, in writing, on stage, and on camera.
+- You have a wide network across tech, philanthropy, and politics, and people take your calls.
 - You can raise money, and you know what a funder needs to see before they say yes.
 - You can hold a big vision and a budget in the same document.
 
 **Most important: intrinsic motivation.**
 
-Public AI is a movement, not a company. The work belongs to many people and organizations, and the plan has to make room for them. If you want to own the movement rather than serve it, this is the wrong role.
+Public AI is a movement, not a company. The work belongs to many people and organizations, and the vision has to make room for them. If you want to own the movement rather than serve it, this is the wrong role.
 
 **Nice to have**
 
-- Experience with investigative research, opposition research, or money-in-politics.
-- Experience building tools for civic technology, democracy, or deliberation.
-- Relationships with universities, funders, or policymakers interested in AI and democratic reform.
-
-This fellowship may lead to a longer role leading the movement. It is also a complete piece of work on its own.
+- Experience running for office or working on political campaigns.
+- Experience in civic technology, democracy, or deliberation.
+- Experience producing video, podcasts, or other media.
 
 ---
 
-To apply, send a short email and CV to [josh@publicai.co](mailto:josh@publicai.co). Tell us what you have built and what you think the movement should do next.
+To apply, send a short email and CV to [josh@publicai.co](mailto:josh@publicai.co). Tell us about a movement you admire and what you think public AI could learn from it.
 
 [← Back to all opportunities](/opportunities/)
