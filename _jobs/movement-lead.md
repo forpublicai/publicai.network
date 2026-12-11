@@ -30,6 +30,7 @@ This is a senior, autonomous role. We will not hand you a script.
 - **Raise money.** Build and work a pipeline of philanthropic funders and high-net-worth donors. Own the movement's fundraising target and hit it.
 - **Open doors.** Build relationships with politicians, officials, and civic leaders. Get the meeting, make the case, and bring in the policy and product people to close.
 - **Recruit.** Bring talented people into the movement, as staff, volunteers, chapter leads, and allies.
+- **Run experiments in automated organizing.** Work with the product team to test AI tools for outreach, content, and coordination, and bring what works into the movement.
 - **Run the narrative.** Set the movement's messaging and campaigns with the leadership team, and keep it consistent across chapters and partners.
 - **Grow into operations.** If the year goes well, help design and lead the movement's operating structure.
 
