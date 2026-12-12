@@ -41,7 +41,7 @@ table th {
   font-size: 13px; 
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  color: #6c757d;
+  color: #5c636a;
   border-bottom: 2px solid #dee2e6; 
   background: #f8f9fa; 
   padding: 4px 4px 4px 12px;
@@ -58,7 +58,7 @@ h2 {
   margin-bottom: 1rem; 
   color: #1a1a1a; 
   padding-bottom: 0.5rem;
-  border-bottom: 2px solid #007bff;
+  border-bottom: 2px solid #0062cc;
 }
 
 /* Tag styling */
@@ -75,7 +75,7 @@ h2 {
 
 /* Links in tables */
 table a {
-  color: #007bff;
+  color: #0062cc;
   text-decoration: none;
   font-weight: 500;
 }
@@ -85,7 +85,7 @@ table a:hover {
 
 /* Authors styling */
 table em {
-  color: #6c757d;
+  color: #5c636a;
   font-size: 13px;
 }
 

@@ -245,7 +245,7 @@ permalink: /sail/models/
 A small, curated set of sovereign AI models, tagged by the [interest](/sail/interests) each one primarily serves. The point is not to rank models but to show that "sovereign" means different things for each: a regional-language model, an open public good, and a national champion are answers to different questions.
 
 <div class="filter-bar">
-  <select id="country-filter">
+  <select id="country-filter" aria-label="Filter by country">
     <option value="">All Countries</option>
     <option value="Sweden">Sweden</option>
     <option value="Singapore">Singapore</option>
@@ -259,7 +259,7 @@ A small, curated set of sovereign AI models, tagged by the [interest](/sail/inte
     <option value="United States">United States</option>
   </select>
   
-  <select id="type-filter">
+  <select id="type-filter" aria-label="Filter by type">
     <option value="">All Types</option>
     <option value="Language Model">Language Model</option>
     <option value="Foundation Model">Foundation Model</option>
