@@ -73,6 +73,8 @@ exclude:
   - progress/tsconfig.json
   - Gemfile
   - Gemfile.lock
+  - minima.gemspec
+  - scripts/
   - node_modules/
   - vendor/
   - .bundle/
