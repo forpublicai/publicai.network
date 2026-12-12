@@ -102,7 +102,8 @@ class AccessibilityTest < Minitest::Test
       doc = page(path)
       doc.css("select, textarea, input:not([type=hidden])").each do |el|
         named = el["aria-label"] || el["aria-labelledby"] || el["title"] ||
-                (el["id"] && doc.at_css("label[for='#{el['id']}']"))
+                (el["id"] && doc.at_css("label[for='#{el['id']}']")) ||
+                el.ancestors("label").any?
         assert named, "#{path}: <#{el.name} id=#{el['id']}> has no accessible name"
       end
     end
