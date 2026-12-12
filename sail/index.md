@@ -358,7 +358,7 @@ permalink: /sail/
 </nav>
 
 <div class="hero">
-  <img src="/sail/assets/bsc.jpg" alt="Barcelona Supercomputing Centre" class="hero-image">
+  <img src="/sail/assets/bsc.jpg" alt="Barcelona Supercomputing Centre" class="hero-image" width="1024" height="682" fetchpriority="high">
   <div class="hero-content">
     <h1>SAIL rating system</h1>
     <p>The most comprehensive system for evaluating sovereign AI strategies and systems.</p>
@@ -398,28 +398,28 @@ permalink: /sail/
   <div class="cert-levels">
     <div class="cert-level-item platinum">
       <div class="cert-level-icon">
-        <img src="/sail/assets/torch_platinum.png" alt="Platinum certification icon">
+        <img src="/sail/assets/torch_platinum.png" width="107" height="160" loading="lazy" alt="Platinum certification icon">
       </div>
       <div class="cert-level-name">Platinum</div>
       <div class="cert-level-points">80+ points</div>
     </div>
     <div class="cert-level-item gold">
       <div class="cert-level-icon">
-        <img src="/sail/assets/torch_gold.png" alt="Gold certification icon">
+        <img src="/sail/assets/torch_gold.png" width="107" height="160" loading="lazy" alt="Gold certification icon">
       </div>
       <div class="cert-level-name">Gold</div>
       <div class="cert-level-points">60–79 points</div>
     </div>
     <div class="cert-level-item silver">
       <div class="cert-level-icon">
-        <img src="/sail/assets/torch_silver.png" alt="Silver certification icon">
+        <img src="/sail/assets/torch_silver.png" width="107" height="160" loading="lazy" alt="Silver certification icon">
       </div>
       <div class="cert-level-name">Silver</div>
       <div class="cert-level-points">50–59 points</div>
     </div>
     <div class="cert-level-item certified">
       <div class="cert-level-icon">
-        <img src="/sail/assets/torch_red.png" alt="Certified certification icon">
+        <img src="/sail/assets/torch_red.png" width="107" height="160" loading="lazy" alt="Certified certification icon">
       </div>
       <div class="cert-level-name">Certified</div>
       <div class="cert-level-points">40–49 points</div>

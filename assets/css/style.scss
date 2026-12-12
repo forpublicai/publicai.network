@@ -10,6 +10,14 @@ body {
     font-family: Helvetica, Arial, sans-serif;
 }
 
+/* Images carry width/height attributes so the browser can reserve their
+   space before they load; let CSS keep the aspect ratio when they scale.
+   :where() keeps this at element specificity so any page CSS that sizes an
+   image explicitly still wins. */
+.page-content :where(img[width][height]) {
+    height: auto;
+}
+
 /* Hidden on screen, still read by assistive technology. */
 .visually-hidden {
     position: absolute !important;
