@@ -9,6 +9,7 @@ compensation: Unpaid
 order: 21
 date_posted: 2025-10-08
 summary: Lead advocacy and outreach across the European Union in collaboration with regional partners.
+description: Lead advocacy and outreach across the European Union in collaboration with regional partners.
 ---
 
 **Status:** Filled  

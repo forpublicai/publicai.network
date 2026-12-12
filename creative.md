@@ -3,6 +3,7 @@ layout: page
 title: Public AI Creative Fellows
 nav_title: Creative
 permalink: /creative/
+description: "Public AI Creative Fellows: supporting artists, designers and creative technologists who experiment with and critique AI to broaden the public conversation."
 ---
 
 <style>

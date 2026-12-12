@@ -9,6 +9,7 @@ compensation: Unpaid
 order: 11
 date_posted: 2025-09-10
 summary: Catalog public compute programs and work toward standards and global infrastructure for public AI.
+description: Catalog public compute programs and work toward standards and global infrastructure for public AI.
 ---
 
 **Location:** Remote  

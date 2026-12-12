@@ -98,7 +98,7 @@ What are realistic ways to build, pilot, or support public AI at local or instit
 - **Minimum Viable Public AI Utility** — Public AI Network *(link forthcoming)*
 
 ### Optional readings
-- **[Public AI Data Flywheels (mini-book)](https://github.com/nickmvincent/pai-flywheel-mini-book-2/deployments)**  
+- **[Public AI Data Flywheels (mini-book)](https://nickmvincent.github.io/pai-flywheel-mini-book-2/)**  
 - **[NNsight: A Mechanistic Interpretability Platform](https://arxiv.org/abs/2407.14561)**  
 - **[NDIF (National Deep Inference Fabric)](https://publicai.network/publications/)** — Public AI Network
 

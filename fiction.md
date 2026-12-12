@@ -2,6 +2,7 @@
 title: Protopian AI Fiction Prize
 nav_title: Fiction
 layout: page
+description: "The Protopian AI Fiction Prize: original short fiction imagining a positive future for humanity and AI, and the actionable steps to get there."
 ---
 
 ## Write the story of humanity's future.

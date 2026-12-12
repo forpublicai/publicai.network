@@ -3,6 +3,7 @@ layout: page
 title: Publications
 nav_title: Publications
 permalink: /publications/
+description: "Research, white papers, proposals and design documents advancing the vision of public AI, collected by the Public AI Network."
 ---
 
 Research, whitepapers, proposals and design documents advancing the vision of Public AI.  If you are writing about Public AI, or know of research or other publications we should include, reach out or make a [pull request](https://github.com/forpublicai/publicai.network/blob/main/publications.md).

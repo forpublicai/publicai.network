@@ -9,6 +9,7 @@ compensation: $50,000 over 3 months, with opportunity to transition to full-time
 order: 1
 date_posted: 2026-05-15
 summary: First dedicated infrastructure hire and technical owner of the Public AI Inference Utility's operational backbone.
+description: First dedicated infrastructure hire and technical owner of the Public AI Inference Utility's operational backbone.
 ---
 
 This opportunity is funded by and offered in collaboration with [Current AI](https://currentai.org), a Paris-based nonprofit.

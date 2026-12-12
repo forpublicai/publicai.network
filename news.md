@@ -3,6 +3,7 @@ layout: page
 title: News
 nav_title: News
 permalink: /news/
+description: "News and updates from the Public AI Network: events, calls, publications and milestones in building AI as public infrastructure."
 ---
 
 <style>

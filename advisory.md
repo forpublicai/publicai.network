@@ -2,6 +2,7 @@
 layout: page
 title: Advisory Board
 permalink: /advisory-board/
+description: "The Public AI Network Advisory Board: leaders across technology, policy, culture and public infrastructure who advise the coalition as it builds toward public AI."
 ---
 
 The Public AI Network Advisory Board brings together leaders across technology, policy, culture, and public infrastructure who advise the coalition as it builds toward public AI.

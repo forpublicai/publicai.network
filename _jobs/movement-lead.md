@@ -9,6 +9,7 @@ compensation:
 order: 2
 date_posted: 2026-12-11
 summary: Be the public face of the public AI movement. Tell its story, raise its money, and bring in the people who can make public AI real.
+description: Be the public face of the public AI movement. Tell its story, raise its money, and bring in the people who can make public AI real.
 ---
 
 This opportunity is fiscally sponsored by Metagov.

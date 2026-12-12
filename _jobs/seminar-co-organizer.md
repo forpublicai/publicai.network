@@ -9,6 +9,7 @@ compensation: Unpaid
 order: 6
 date_posted: 2026-05-27
 summary: Co-lead the invite-only Public AI Seminar—speaker outreach, member recruitment, and session operations—for Season 4 and beyond.
+description: Co-lead the invite-only Public AI Seminar—speaker outreach, member recruitment, and session operations—for Season 4 and beyond.
 ---
 
 **Location:** Remote  

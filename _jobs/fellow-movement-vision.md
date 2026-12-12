@@ -9,6 +9,7 @@ compensation: $5,000 stipend
 order: 1
 date_posted: 2026-12-11
 summary: Write a bold, outward-facing vision for how the public AI movement can organize people and resources at scale, and bring new allies into the conversation while you do it.
+description: Write a bold, outward-facing vision for how the public AI movement can organize people and resources at scale, and bring new allies into the conversation while you do it.
 ---
 
 This opportunity is fiscally sponsored by Metagov.

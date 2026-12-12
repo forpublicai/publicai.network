@@ -9,6 +9,7 @@ compensation: $300 honorarium
 order: 6
 date_posted: 2026-11-19
 summary: Apply to join a new program for student leaders who will be part of an inaugural cohort creating student chapters at colleges and universities to contribute to the global public AI movement.
+description: Apply to join a new program for student leaders who will be part of an inaugural cohort creating student chapters at colleges and universities to contribute to the global public AI movement.
 ---
 
 This opportunity is hosted by [Aspen Digital](https://www.aspendigital.org/), a program of the Aspen Institute.

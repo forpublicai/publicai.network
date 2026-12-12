@@ -9,6 +9,7 @@ compensation:
 order: 5
 date_posted: 2026-05-27
 summary: Connect open-source and open-weight components across the stack, including compatibility PRs, reference demos, and integration work reporting to the CTO.
+description: Connect open-source and open-weight components across the stack, including compatibility PRs, reference demos, and integration work reporting to the CTO.
 ---
 
 **Location:** Fully remote, with a preference for the US, Canada, or Europe  

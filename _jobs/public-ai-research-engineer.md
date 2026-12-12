@@ -8,6 +8,7 @@ commitment: Full-time contract
 order: 1
 date_posted: 2026-12-11
 summary: Full-stack engineer working across the whole public AI stack, from models and inference to chat, agents, and the tools the movement runs on. Agentic engineering workflows required.
+description: Full-stack engineer working across the whole public AI stack, from models and inference to chat, agents, and the tools the movement runs on. Agentic engineering workflows required.
 ---
 
 This opportunity is fiscally sponsored by Metagov.

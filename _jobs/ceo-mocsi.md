@@ -9,6 +9,7 @@ compensation:
 order: 0
 date_posted: 2026-08-01
 summary: Stand up Maine's community-owned AI compute service — form the entity, close customers, raise capital, and publish a forkable recipe for other communities.
+description: Stand up Maine's community-owned AI compute service — form the entity, close customers, raise capital, and publish a forkable recipe for other communities.
 ---
 
 This opportunity is funded by [Public AI](https://publicai.co) and fiscally sponsored by [Metagov](https://metagov.org).

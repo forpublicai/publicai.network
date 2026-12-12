@@ -11,6 +11,7 @@ author:
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 # Theme-specific settings
 
@@ -46,6 +47,12 @@ defaults:
       type: jobs
     values:
       layout: page
+  # The white paper PDF is also served at /PublicAIwhitepaper.pdf; list only
+  # that copy in sitemap.xml so search engines see one canonical URL.
+  - scope:
+      path: "whitepaper/PublicAIwhitepaper.pdf"
+    values:
+      sitemap: false
 
 google_analytics: G-8CM1DYG2FB
 
@@ -71,6 +78,7 @@ exclude:
   - progress/package.json
   - progress/package-lock.json
   - progress/tsconfig.json
+  - assets/journalism/README.md
   - Gemfile
   - Gemfile.lock
   - minima.gemspec
