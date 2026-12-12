@@ -205,7 +205,7 @@ The **Public AI Network** brings together a diverse coalition of researchers, pr
 }
 
 /* Avatar colors */
-.c1 { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+.c1 { background: linear-gradient(135deg, #4f5fc9 0%, #764ba2 100%); }
 .c2 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
 .c3 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
 .c4 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
@@ -1682,8 +1682,8 @@ We are always looking for people and organizations committed to ensuring AI serv
 We host a Slack for active community members and partners, and host regular events including a [seminar series](../seminar.html) to share insights from and foster discussion with leaders in various fields.
 
 <div style="text-align: center; margin: 3em 0;">
-  <a href="mailto:hello@publicai.network" style="display: inline-block; padding: 12px 30px; background: #667eea; color: white; text-decoration: none; border-radius: 25px; font-weight: bold; margin: 0 10px;">Get Involved</a>
-  <a href="https://publicai.substack.com" style="display: inline-block; padding: 12px 30px; border: 2px solid #667eea; color: #667eea; text-decoration: none; border-radius: 25px; font-weight: bold; margin: 0 10px;">Subscribe</a>
+  <a href="mailto:hello@publicai.network" style="display: inline-block; padding: 12px 30px; background: #4f5fc9; color: white; text-decoration: none; border-radius: 25px; font-weight: bold; margin: 0 10px;">Get Involved</a>
+  <a href="https://publicai.substack.com" style="display: inline-block; padding: 12px 30px; border: 2px solid #4f5fc9; color: #4f5fc9; text-decoration: none; border-radius: 25px; font-weight: bold; margin: 0 10px;">Subscribe</a>
 </div>
 <!-- -->
 

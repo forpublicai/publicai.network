@@ -23,21 +23,21 @@ permalink: /sail/cases/
   display: inline-block;
   padding: 10px 20px;
   background: #f8f9fa;
-  color: #667eea;
+  color: #4f5fc9;
   text-decoration: none;
   border-radius: 6px;
   font-weight: 500;
-  border: 2px solid #667eea;
+  border: 2px solid #4f5fc9;
   transition: all 0.2s ease;
 }
 
 .sail-nav a:hover {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
 .sail-nav a.current {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
@@ -96,7 +96,7 @@ permalink: /sail/cases/
 
 .case .reads {
   background: #f8f9fa;
-  border-left: 4px solid #667eea;
+  border-left: 4px solid #4f5fc9;
 }
 
 .case .limits {
@@ -112,8 +112,8 @@ permalink: /sail/cases/
   letter-spacing: 0.04em;
 }
 
-.case .reads h4 { color: #667eea; }
-.case .limits h4 { color: #dc3545; }
+.case .reads h4 { color: #4f5fc9; }
+.case .limits h4 { color: #b02a37; }
 
 .case .reads p,
 .case .limits p {
@@ -123,7 +123,7 @@ permalink: /sail/cases/
 .layer-link {
   display: inline-block;
   padding: 3px 10px;
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
   border-radius: 14px;
   font-size: 0.8rem;

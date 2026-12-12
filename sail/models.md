@@ -18,16 +18,16 @@ permalink: /sail/models/
   display: inline-block;
   padding: 10px 20px;
   background: #f8f9fa;
-  color: #667eea;
+  color: #4f5fc9;
   text-decoration: none;
   border-radius: 6px;
   font-weight: 500;
-  border: 2px solid #667eea;
+  border: 2px solid #4f5fc9;
   transition: all 0.2s ease;
 }
 
 .models-nav a:hover {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
@@ -90,7 +90,7 @@ permalink: /sail/models/
 .model-title .country-badge {
   display: inline-block;
   padding: 4px 12px;
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
   border-radius: 20px;
   font-size: 0.85rem;
@@ -129,7 +129,7 @@ permalink: /sail/models/
 .spec-value {
   font-size: 1.5rem;
   font-weight: bold;
-  color: #667eea;
+  color: #4f5fc9;
 }
 
 .spec-label {
@@ -153,7 +153,7 @@ permalink: /sail/models/
 
 .model-links a {
   padding: 8px 16px;
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
   text-decoration: none;
   border-radius: 6px;
@@ -170,7 +170,7 @@ permalink: /sail/models/
   align-items: center;
   gap: 0.5rem;
   padding: 8px 16px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #4f5fc9 0%, #764ba2 100%);
   color: white;
   border-radius: 20px;
   font-weight: 600;
@@ -216,7 +216,7 @@ permalink: /sail/models/
 .badge.alliance { background: #cfe2ff; color: #084298; }
 
 .models-nav a.current {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 

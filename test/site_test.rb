@@ -108,6 +108,23 @@ class AccessibilityTest < Minitest::Test
     end
   end
 
+  # Text colours that measured below WCAG AA (4.5:1) on this site's
+  # backgrounds and were replaced. Borders and fills may still use them.
+  LOW_CONTRAST_TEXT = {
+    "#667eea" => "#4f5fc9", "#007bff" => "#0062cc", "#6c757d" => "#5c636a",
+    "#b8860b" => "#8a6508", "#dc3545" => "#b02a37", "#808080" => "#6b6b6b"
+  }.freeze
+
+  def test_low_contrast_text_colours_stay_gone
+    html_pages.each do |path|
+      html = File.read(File.join(SITE, path), encoding: "UTF-8")
+      LOW_CONTRAST_TEXT.each do |bad, good|
+        refute html.match?(/(?<![-\w])color:\s*#{bad}\b/i),
+               "#{path} uses #{bad} as a text colour; use #{good}"
+      end
+    end
+  end
+
   def test_no_empty_links
     html_pages.each do |path|
       page(path).css("a[href='']").each do |a|

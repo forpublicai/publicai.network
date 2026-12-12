@@ -23,21 +23,21 @@ permalink: /sail/interests/
   display: inline-block;
   padding: 10px 20px;
   background: #f8f9fa;
-  color: #667eea;
+  color: #4f5fc9;
   text-decoration: none;
   border-radius: 6px;
   font-weight: 500;
-  border: 2px solid #667eea;
+  border: 2px solid #4f5fc9;
   transition: all 0.2s ease;
 }
 
 .sail-nav a:hover {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
 .sail-nav a.current {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
@@ -51,7 +51,7 @@ permalink: /sail/interests/
 .interest-card {
   background: white;
   border: 1px solid #e0e0e0;
-  border-left: 5px solid #667eea;
+  border-left: 5px solid #4f5fc9;
   border-radius: 8px;
   padding: 1.75rem 2rem;
   margin: 2rem 0;
@@ -96,7 +96,7 @@ permalink: /sail/interests/
   font-size: 0.95rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: #667eea;
+  color: #4f5fc9;
 }
 
 .interest-field p {
@@ -111,7 +111,7 @@ permalink: /sail/interests/
 }
 
 .interest-field.limit h4 {
-  color: #dc3545;
+  color: #b02a37;
 }
 
 .interest-field.coord {
@@ -120,7 +120,7 @@ permalink: /sail/interests/
 }
 
 .interest-field.coord h4 {
-  color: #b8860b;
+  color: #8a6508;
 }
 
 .layer-tags {
@@ -130,7 +130,7 @@ permalink: /sail/interests/
 .layer-tag {
   display: inline-block;
   padding: 3px 10px;
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
   border-radius: 14px;
   font-size: 0.8rem;
