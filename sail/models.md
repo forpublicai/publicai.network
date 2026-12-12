@@ -266,7 +266,7 @@ A small, curated set of sovereign AI models, tagged by the [interest](/sail/inte
     <option value="Multimodal">Multimodal</option>
   </select>
   
-  <input type="text" id="search-input" placeholder="Search models...">
+  <input type="text" id="search-input" aria-label="Search models" placeholder="Search models...">
 </div>
 
 ### Featured Models

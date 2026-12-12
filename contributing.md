@@ -373,7 +373,7 @@ The **Public AI Network** brings together a diverse coalition of researchers, pr
 
 <!-- Simple search : see function at end -->
 <div class="search-box">
-  <input type="text" class="search-input" id="peopleSearch" placeholder="Search by name, project, or affiliation">
+  <input type="text" class="search-input" id="peopleSearch" aria-label="Search contributors" placeholder="Search by name, project, or affiliation">
 </div>
 
 ## Contributors
