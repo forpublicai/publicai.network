@@ -132,10 +132,13 @@ permalink: /sail/
   margin-bottom: 0.5rem;
 }
 
-.featured-post h3 {
+.featured-post h2 {
   margin: 0 0 0.5rem 0;
   color: #2c3e50;
   font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: 1.5;
 }
 
 .featured-post p {
@@ -280,7 +283,9 @@ permalink: /sail/
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
 
-.resource-item h4 {
+.resource-item h3 {
+  font-size: 20px; /* keep the size these had as <h4> */
+  line-height: 1.5;
   color: #4f5fc9;
   margin-top: 0;
   margin-bottom: 0.5rem;
@@ -369,7 +374,7 @@ permalink: /sail/
 <div class="featured-post" markdown="0">
   <a href="/sail/blog/decoding-sovereign-ai/">
     <div class="label">Featured essay</div>
-    <h3>Decoding sovereign AI: same word, different interests</h3>
+    <h2>Decoding sovereign AI: same word, different interests</h2>
     <p>When policymakers say sovereign AI, they rarely mean the same thing. This essay maps the five interests behind the slogan — security, industrial policy, enterprise control, cultural identity, and middle-power alliance — and explains when the technical stack can help.</p>
     <div class="read-more">Read the essay &rarr;</div>
   </a>
@@ -464,27 +469,27 @@ permalink: /sail/
   <h2>SAIL tools and resources</h2>
   <div class="resources-grid">
     <div class="resource-item">
-      <h4><a href="/sail/spec">Specification</a></h4>
+      <h3><a href="/sail/spec">Specification</a></h3>
       <p>Complete methodology: seven layers, credits, flags, and control-maturity levels.</p>
     </div>
     <div class="resource-item">
-      <h4><a href="/sail/models">Models</a></h4>
+      <h3><a href="/sail/models">Models</a></h3>
       <p>Sovereign AI models tagged by the interests they serve.</p>
     </div>
     <div class="resource-item">
-      <h4><a href="/sail/countries">Countries</a></h4>
+      <h3><a href="/sail/countries">Countries</a></h3>
       <p>Interest profiles and illustrative stack-control assessments.</p>
     </div>
     <div class="resource-item">
-      <h4><a href="/sail/interests">Interest decoder</a></h4>
+      <h3><a href="/sail/interests">Interest decoder</a></h3>
       <p>Reference guide to the five interests behind sovereign AI claims.</p>
     </div>
     <div class="resource-item">
-      <h4><a href="/sail/cases">Cases</a></h4>
+      <h3><a href="/sail/cases">Cases</a></h3>
       <p>Annotated examples: Mistral, OpenAI for Countries, allied public models, and more.</p>
     </div>
     <div class="resource-item">
-      <h4><a href="/sail/blog/decoding-sovereign-ai/">Featured essay</a></h4>
+      <h3><a href="/sail/blog/decoding-sovereign-ai/">Featured essay</a></h3>
       <p>Why decision-makers care about sovereign AI — and when the spec applies.</p>
     </div>
   </div>

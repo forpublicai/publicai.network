@@ -60,7 +60,9 @@ permalink: /creative/
   background: #f8f9fa;
 }
 
-.person-card h4 {
+.person-card h3 {
+  font-size: 20px; /* keep the size these had as <h4> */
+  line-height: 1.5;
   margin-top: 0;
   margin-bottom: 0.25rem;
   color: #1a1a1a;
@@ -106,13 +108,13 @@ The fellowship ran from 2025 to early 2026 as part of the [Public AI Network](ht
 
 <div class="people-grid">
   <div class="person-card">
-    <h4>Andy Reischling</h4>
+    <h3>Andy Reischling</h3>
     <div class="role">Creative Fellow</div>
     <p>Writer and strategist at IDEO, exploring narratives around AI and labor, culture, and governance through interactive projects and strategic narrative development.</p>
   </div>
   
   <div class="person-card">
-    <h4>Ahnjili Zhuparris</h4>
+    <h3>Ahnjili Zhuparris</h3>
     <div class="role">Creative Fellow</div>
     <p>Creative technologist building experimental tools and interactive experiences that examine AI's impact on creative industries and cultural production.</p>
   </div>
@@ -122,17 +124,17 @@ The fellowship ran from 2025 to early 2026 as part of the [Public AI Network](ht
 
 <div class="people-grid">
   <div class="person-card">
-    <h4>Marcus Garrick Miller</h4>
+    <h3>Marcus Garrick Miller</h3>
     <div class="role">Fellowship Advisor</div>
   </div>
   
   <div class="person-card">
-    <h4>Jenny Fan</h4>
+    <h3>Jenny Fan</h3>
     <div class="role">Fellowship Advisor</div>
   </div>
   
   <div class="person-card">
-    <h4>Poli</h4>
+    <h3>Poli</h3>
     <div class="role">Fellowship Advisor</div>
   </div>
 </div>

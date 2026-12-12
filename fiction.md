@@ -4,7 +4,7 @@ nav_title: Fiction
 layout: page
 ---
 
-# Write the story of humanity's future.
+## Write the story of humanity's future.
 
 ## PROMPT:
 

@@ -4,7 +4,7 @@ layout: page
 description: A short, four-week introduction to public AI as public infrastructure, with readings and applied exercises.
 ---
 
-# A Very Brief Introduction to Public AI
+## A Very Brief Introduction to Public AI
 
 This short course introduces **public AI** as an approach to treating AI as public infrastructure. It emphasizes political economy, institutional design, and practical implementation rather than abstract ethics or purely technical alignment.
 

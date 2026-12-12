@@ -31,7 +31,7 @@ description: A spring 2027 pilot fellowship that builds congressional capacity o
 .fw-note { background: #f8f9fa; border-left: 4px solid #007bff; padding: 1rem 1.25rem; margin: 1.5rem 0 2rem; }
 .fw-note p:last-child { margin-bottom: 0; }
 .fw-timeline { width: 100%; margin: 1rem 0 2rem; }
-.fw-timeline td:first-child { white-space: nowrap; font-weight: 600; width: 9em; }
+.fw-timeline th { white-space: nowrap; font-weight: 600; width: 9em; text-align: left; vertical-align: middle; background: none; color: inherit; border-color: #e7e7e7; }
 @media (max-width: 600px) { .fw-facts div { border-right: 0; border-bottom: 1px solid #dee2e6; } .fw-facts div:last-child { border-bottom: 0; } }
 </style>
 
@@ -133,12 +133,12 @@ Each of the five fellows anchors one strand of the study group.
 ## Timeline
 
 <table class="fw-timeline">
-  <tr><td>Now</td><td>Applications open for fellows; partner offices and staff-track participants welcome</td></tr>
-  <tr><td>Jan 15, 2027</td><td>Fellow applications due</td></tr>
-  <tr><td>Late January</td><td>Cohort announced</td></tr>
-  <tr><td>February</td><td>Technical primer; first briefings scheduled with partner offices</td></tr>
-  <tr><td>March–April</td><td>Study group briefings; listening sessions</td></tr>
-  <tr><td>May</td><td>Report-outs and the shared briefing library handed off to participating offices</td></tr>
+  <tr><th scope="row">Now</th><td>Applications open for fellows; partner offices and staff-track participants welcome</td></tr>
+  <tr><th scope="row">Jan 15, 2027</th><td>Fellow applications due</td></tr>
+  <tr><th scope="row">Late January</th><td>Cohort announced</td></tr>
+  <tr><th scope="row">February</th><td>Technical primer; first briefings scheduled with partner offices</td></tr>
+  <tr><th scope="row">March–April</th><td>Study group briefings; listening sessions</td></tr>
+  <tr><th scope="row">May</th><td>Report-outs and the shared briefing library handed off to participating offices</td></tr>
 </table>
 
 ## Where this is headed

@@ -213,7 +213,7 @@ permalink: /sail/countries/
   <a href="/sail/countries" class="current">Countries</a>
 </nav>
 
-# Country profiles
+## Country profiles
 
 <p class="lede">These profiles read national sovereign AI strategies through the <a href="/sail/interests">interest decoder</a>: which interests each country is really pursuing, where its strategy creates tension with neighbors, and how it positions itself between going alone and pooling capacity. An illustrative stack-control assessment, drawn from the <a href="/sail/spec">seven-layer specification</a>, sits underneath the interest reading - not above it.</p>
 

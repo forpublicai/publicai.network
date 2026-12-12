@@ -4,7 +4,7 @@ title: Maine AI Program
 permalink: /maine/
 ---
 
-# Maine Public AI Data Center Initiative
+## Maine Public AI Data Center Initiative
 
 ## Building the Future of Public AI Infrastructure
 

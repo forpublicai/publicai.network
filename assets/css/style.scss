@@ -266,8 +266,13 @@ body {
         padding-bottom: 10px;
     }
 
+    /* Let the logo shrink inside its grid column (the theme's 45px right
+       padding and the grid's automatic minimum width otherwise push the menu
+       button off-screen on 320px-wide phones; WCAG 1.4.10 Reflow). */
     .site-title {
-        width: min(250px, 80vw);
+        width: min(250px, 100%);
+        min-width: 0;
+        padding-right: 0;
         height: 34px;
     }
 
@@ -450,6 +455,13 @@ h2 {
     padding: 20px;
     font-size: 24px;
     font-style: none;
+}
+
+/* Untyped fenced blocks are prose (prompts, commands to read); wrap them
+   instead of scrolling sideways, which keyboard users cannot do. */
+.language-plaintext pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
 }
 
 /* Minima's grey (#818181) is 3.9:1 on white; use its darker shade. */

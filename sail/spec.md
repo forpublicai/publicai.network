@@ -201,6 +201,12 @@ permalink: /sail/spec/
 .key-principles ul {
   margin: 0.5rem 0;
 }
+
+/* Sub-headings directly under an <h2>: <h3> for the outline, sized as before. */
+h3.h4-size {
+  font-size: 20px;
+  line-height: 1.5;
+}
 </style>
 
 <nav class="spec-nav">
@@ -233,12 +239,12 @@ This document provides the complete specification for the **Sovereign AI Leaders
 This specification assesses one specific thing: **how much control an entity has over its AI stack, and how readily it could exit a dependency.** That is exactly what some sovereign AI interests are about, and beside the point for others.
 
 <div class="key-principles">
-<h4>Use this spec when</h4>
+<h3 class="h4-size">Use this spec when</h3>
 <ul>
   <li>Your primary interest is <strong>control, dependency transparency, or exit readiness</strong> - typical of enterprise, procurement, and security concerns.</li>
   <li>You need to compare strategies on capability actually demonstrated, not intent declared.</li>
 </ul>
-<h4>Do not use this spec as a proxy for</h4>
+<h3 class="h4-size">Do not use this spec as a proxy for</h3>
 <ul>
   <li><strong>Cultural legitimacy</strong> - whether a model "feels French" is a question of governance and representation, not a score.</li>
   <li><strong>Industrial-policy success</strong> - jobs, fabs, and regional investment are real goals the stack does not measure.</li>
@@ -297,7 +303,7 @@ To achieve SAIL certification, a country or public agency must:
 The framework is designed to reward realistic, optimized sovereignty strategies, including federated and allied approaches. It penalizes dependency and especially unacknowledged dependencies.
 
 <div class="key-principles">
-<h4>Key Principles</h4>
+<h3 class="h4-size">Key Principles</h3>
 <ul>
   <li><strong>Sovereignty may be partial, federated, or optimized</strong>, but dependencies must be explicit.</li>
   <li><strong>Certain layers</strong> (compute, legal environment) act as structural constraints and may cap achievable tiers.</li>
@@ -306,7 +312,7 @@ The framework is designed to reward realistic, optimized sovereignty strategies,
 </div>
 
 <div class="key-principles">
-<h4>Coordination &amp; federation</h4>
+<h3 class="h4-size">Coordination &amp; federation</h3>
 <p>SAIL treats <strong>federated and allied capacity as legitimate sovereignty</strong>, not a consolation prize. A country that pools compute and models with trusted partners, with dependencies acknowledged, can score as highly as one that builds everything alone - and more realistically, given the economics of frontier models.</p>
 <p>The corollary is a <strong>fragmentation flag</strong>: strategies that duplicate chip and talent competition without allied benefit are scored as weaker on coordination. Building a national champion that erodes a viable middle-power alliance is a cost, not just a neutral choice. (This is a narrative flag for now, used in assessment commentary rather than as a fixed point deduction.) See the <a href="/sail/cases#cohere-aleph-alpha-and-franco-german-tension">Cohere / Aleph Alpha case</a> for the dynamic this guards against.</p>
 </div>

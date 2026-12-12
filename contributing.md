@@ -1610,62 +1610,62 @@ The **Public AI Network** brings together a diverse coalition of researchers, pr
 <div class="org-grid">
     <div class="org-row">
       <div class="org-logo" title="Metagov - Computational governance research">
-        <a href="https://metagov.org" style="color: #49e;">MG</a>
+        <a href="https://metagov.org" aria-label="MG: Metagov" style="color: #1475d7;">MG</a>
       </div>
       <div class="org-logo" title="Aspen Digital - Tech policy and digital rights">
-        <a href="https://www.aspendigital.org/"  style="color: #e54;">AD</a>
+        <a href="https://www.aspendigital.org/" aria-label="AD: Aspen Digital" style="color: #e02914;">AD</a>
       </div>
       <div class="org-logo" title="Public Knowledge - Open internet advocacy">
-        <a href="https://publicknowledge.org"  style="color: #fa1;">PK</a>
+        <a href="https://publicknowledge.org" aria-label="PK: Public Knowledge" style="color: #a26800;">PK</a>
       </div>
       <div class="org-logo" title="Chatham House - International affairs think tank">
-        <a href="https://chathamhouse.org"  style="color: #579;">CH</a>
+        <a href="https://chathamhouse.org" aria-label="CH: Chatham House" style="color: #579;">CH</a>
       </div>
     </div>
   
     <div class="org-row">
       <div class="org-logo" title="Code for Science & Society - Open science">
-        <a href="https://codeforscience.org" style="color: #6be;">CS&S</a>
+        <a href="https://codeforscience.org" aria-label="CS&S: Code for Science &amp; Society" style="color: #147bb8;">CS&S</a>
       </div>
       <div class="org-logo" title="Berkman Klein Center - Internet & society research">
-        <a href="https://cyber.harvard.edu"  style="color: #a2f;">BKC</a>
+        <a href="https://cyber.harvard.edu" aria-label="BKC: Berkman Klein Center" style="color: #a2f;">BKC</a>
       </div>
       <div class="org-logo" title="Rockefeller Foundation - Equity & resilience">
-       <a href="https://www.rockefellerfoundation.org/" style="color: #d69;">RF</a>
+       <a href="https://www.rockefellerfoundation.org/" aria-label="RF: Rockefeller Foundation" style="color: #d23679;">RF</a>
       </div>
     </div>
 
     <div class="org-row">
       <div class="org-logo" title="Mozilla Foundation - Internet health">
-        <a href="https://www.mozillafoundation.org/" style="color: #f84;">MF</a>
+        <a href="https://www.mozillafoundation.org/" aria-label="MF: Mozilla Foundation" style="color: #cb4a00;">MF</a>
       </div>
       <div class="org-logo" title="Patrick J. McGovern Foundation - AI for humanity">
-        <a href="https://www.mcgovern.org" style="color: #c13;">PMF</a>
+        <a href="https://www.mcgovern.org" aria-label="PMF: Patrick J. McGovern Foundation" style="color: #c13;">PMF</a>
       </div>
       <div class="org-logo" title="Siegel Family Endowment">
-        <a href="https://www.siegelendowment.org"  style="color: #1b6;">SE</a>
+        <a href="https://www.siegelendowment.org" aria-label="SE: Siegel Family Endowment" style="color: #0c8549;">SE</a>
       </div>
       <div class="org-logo" title="Open Future - Digital commons advocacy">
-        <a href="https://openfuture.eu"  style="color: #696;">OF</a>
+        <a href="https://openfuture.eu" aria-label="OF: Open Future" style="color: #557f55;">OF</a>
       </div>
     </div>
   
     <div class="org-row">
       <div class="org-logo" title="Internet Archive - Universal access to knowledge">
-        <a href="https://archive.org" style="color: #36b;">IA</a>
+        <a href="https://archive.org" aria-label="IA: Internet Archive" style="color: #36b;">IA</a>
       </div>
       <div class="org-logo" title="Library of Congress - National library">
-        <a href="https://loc.gov" style="color: #941;">LoC</a>
+        <a href="https://loc.gov" aria-label="LoC: Library of Congress" style="color: #941;">LoC</a>
       </div>
       <div class="org-logo" title="Bertelsmann Foundation - Digital society">
-        <a href="https://bfna.org" style="color: #06c;">BF</a>
+        <a href="https://bfna.org" aria-label="BF: Bertelsmann Foundation" style="color: #06c;">BF</a>
       </div>  
       <div class="org-logo" title="Creative Commons - Open licensing">
-        <a href="https://creativecommons.org/" style="color: #fd4;">CC</a>
+        <a href="https://creativecommons.org/" aria-label="CC: Creative Commons" style="color: #8b7200;">CC</a>
       </div>
     </div>
   
-  <div style="text-align:center; color:#999; font-size:14px"> <br/> 
+  <div style="text-align:center; color:#666; font-size:14px"> <br/> 
   Metagov · Aspen Digital · Public Knowledge · Chatham House <br/>
   Code for Science and Society · Berkman Klein Center · Rockefeller Foundation <br/>
   Mozilla Foundation · Patrick J. McGovern Foundation · Siegel Family Endowment · Open Future<br/>

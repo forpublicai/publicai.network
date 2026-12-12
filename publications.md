@@ -130,6 +130,7 @@ table em {
 
 ## Other network publications
 
+| Date | Title | Description |
 |------|-----------------|-------------|
 | Sep 9, 2025<br><span class="tag">Op-Ed</span> | [Should the public sector build its own AI?](https://www.ft.com/content/686252f6-6d3d-40ec-bb2b-132d4fafb198)<br>*Gideon Lichfield*, FT | How some countries are trying to take back control of access to AI |
 | May 29, 2025<br><span class="tag">Proposal</span> | [Minimum Viable Public AI Utility Co.](https://docs.google.com/document/d/1OXAiQ2Ucmgq8fFDzGFcksQUbhIKrQvTIFEaq28_4VSM/)<br>*Brandon Jackson, et al.* | Framework for establishing minimal viable public AI utilities as foundational community infrastructure. |
@@ -141,6 +142,7 @@ table em {
 
 ## Other papers about public AI
 
+| Date | Title | Description |
 |------|-----------------|-------------|
 | Ongoing | [Zotero collection](https://www.zotero.org/groups/5989085/public_ai_papers/library) | 150+ public AI papers and essays |
 | March, 2025<span class="tag">Policy Brief</span>  | [We need a CERN for AI](https://link.springer.com/article/10.1007/s11024-024-09568-6)<br>Anna-Lena Rüland, _Minerva_| Proposal for coordinating scientific interests to influence investments in AI infrastructure.|
