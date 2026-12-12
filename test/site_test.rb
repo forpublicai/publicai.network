@@ -5,6 +5,8 @@
 
 require "minitest/autorun"
 require "nokogiri"
+require "uri"
+require "yaml"
 
 SITE = File.expand_path("../_site", __dir__)
 
@@ -21,6 +23,33 @@ module SiteHelpers
 
   def stylesheet
     File.read(File.join(SITE, "assets/css/style.css"))
+  end
+
+  # Client-side redirect stubs (e.g. /contributors/ -> /contributing/).
+  def redirect?(doc)
+    doc.css("script").any? { |s| s.text.include?("location.replace") } ||
+      doc.at_css('meta[http-equiv="refresh"]')
+  end
+
+  def noindex?(doc)
+    doc.css('meta[name="robots"]').any? { |m| m["content"].to_s.include?("noindex") }
+  end
+
+  # Content pages: not a redirect stub, not marked noindex, not the 404 page.
+  def indexable_pages
+    html_pages.reject { |path| path == "404.html" }.select do |path|
+      doc = page(path)
+      !redirect?(doc) && !noindex?(doc)
+    end
+  end
+
+  # Maps a URL path on publicai.network to the built file that serves it,
+  # the way GitHub Pages does (/x -> x, x.html or x/index.html).
+  def built_file_for(url_path)
+    rel = URI.decode_www_form_component(url_path.sub(%r{\A/}, ""))
+    [rel, "#{rel}.html", File.join(rel, "index.html")].find do |candidate|
+      File.file?(File.join(SITE, candidate))
+    end
   end
 end
 
@@ -60,9 +89,42 @@ end
 class AccessibilityTest < Minitest::Test
   include SiteHelpers
 
-  def test_every_page_has_one_h1
-    %w[index.html seminar.html libraries.html publications/index.html].each do |path|
-      assert_equal 1, page(path).css("h1").size, "#{path} should have exactly one <h1>"
+  # Some SAIL pages hide the layout's .post-title and supply their own <h1>.
+  HIDDEN_POST_TITLE = /\.post-title\s*(?:,[^{]*)?\{[^}]*display:\s*none/m
+
+  def test_every_page_has_one_visible_h1
+    indexable_pages.each do |path|
+      doc = page(path)
+      h1s = doc.css("h1")
+      if doc.css("style").any? { |s| s.text.match?(HIDDEN_POST_TITLE) }
+        h1s = h1s.reject { |h| h["class"].to_s.split.include?("post-title") }
+      end
+      assert_equal 1, h1s.size,
+                   "#{path} should have exactly one visible <h1>, found: #{h1s.map { |h| h.text.strip[0, 40] }}"
+    end
+  end
+
+  def test_data_tables_have_header_cells
+    html_pages.each do |path|
+      page(path).css(".page-content table").each do |table|
+        next if table.css("td").empty?
+
+        # Either a header row or a header cell in every row (row headers).
+        rows = table.css("tr")
+        headed = rows.first.at_css("th") || rows.all? { |tr| tr.at_css("th") }
+        assert headed, "#{path}: table starting #{table.text.strip[0, 40].inspect} has no header cells"
+      end
+    end
+  end
+
+  def test_content_images_reserve_their_space
+    html_pages.each do |path|
+      page(path).css(".page-content img[src^='/'], .page-content img:not([src*=':'])").each do |img|
+        next if img["src"].to_s.end_with?(".ico", ".svg")
+
+        assert img["width"] && img["height"],
+               "#{path}: <img src=#{img['src']}> needs width and height attributes to avoid layout shift"
+      end
     end
   end
 
@@ -131,6 +193,91 @@ class AccessibilityTest < Minitest::Test
       page(path).css("a[href='']").each do |a|
         flunk "#{path}: link #{a.text.strip.inspect} has an empty href"
       end
+    end
+  end
+end
+
+class PerformanceTest < Minitest::Test
+  include SiteHelpers
+
+  IMAGE_BUDGET = 500 * 1024
+
+  def test_images_on_pages_stay_within_budget
+    html_pages.each do |path|
+      page(path).css("img[src]").each do |img|
+        src = img["src"]
+        next if src.match?(%r{\A(?:[a-z]+:)?//}i) && !src.match?(%r{\Ahttps?://publicai\.network/}i)
+
+        url_path = URI(src.sub(%r{\Ahttps?://publicai\.network}i, "")).path
+        url_path = File.join(File.dirname("/#{path}"), url_path) unless url_path.start_with?("/")
+        file = built_file_for(File.expand_path(url_path, "/"))
+        next unless file
+
+        size = File.size(File.join(SITE, file))
+        assert size <= IMAGE_BUDGET,
+               "#{path}: #{src} is #{size / 1024} KB; resize or compress it below #{IMAGE_BUDGET / 1024} KB"
+      end
+    end
+  end
+end
+
+class SeoTest < Minitest::Test
+  include SiteHelpers
+
+  SITE_URL = "https://publicai.network"
+
+  def config
+    @config ||= YAML.safe_load_file(File.expand_path("../_config.yml", __dir__))
+  end
+
+  def test_sitemap_robots_and_404_are_published
+    %w[sitemap.xml robots.txt 404.html].each do |f|
+      assert File.exist?(File.join(SITE, f)), "#{f} was not built"
+    end
+    assert_includes File.read(File.join(SITE, "robots.txt")), "#{SITE_URL}/sitemap.xml"
+  end
+
+  def test_sitemap_lists_only_live_indexable_pages
+    locs = Nokogiri::XML(File.read(File.join(SITE, "sitemap.xml"))).remove_namespaces!.css("loc").map(&:text)
+    refute_empty locs
+    locs.each do |loc|
+      assert loc.start_with?("#{SITE_URL}/"), "sitemap entry #{loc} is not on #{SITE_URL}"
+      file = built_file_for(URI(loc).path)
+      assert file, "sitemap lists #{loc}, which was not built"
+      next unless file.end_with?(".html")
+
+      doc = page(file)
+      refute redirect?(doc), "sitemap lists the redirect stub #{loc}"
+      refute noindex?(doc), "sitemap lists the noindex page #{loc}"
+    end
+  end
+
+  def test_absolute_links_to_this_site_resolve
+    html_pages.each do |path|
+      page(path).css("a[href]").each do |a|
+        href = a["href"]
+        next unless href.match?(%r{\Ahttps?://(www\.)?publicai\.network(/|\z)}i)
+
+        url_path = URI(href).path
+        next if url_path.empty? || url_path == "/"
+
+        assert built_file_for(url_path), "#{path} links to #{href}, which is not in the built site"
+      end
+    end
+  end
+
+  def test_pages_have_their_own_description
+    default = config["description"]
+    seen = {}
+    indexable_pages.each do |path|
+      desc = page(path).at_css('meta[name="description"]')&.[]("content").to_s.strip
+      refute_empty desc, "#{path} has no meta description"
+      if path != "index.html"
+        refute_equal default, desc,
+                     "#{path} reuses the site-wide description; add a `description:` to its front matter"
+      end
+      assert_nil seen[desc], "#{path} has the same description as #{seen[desc]}"
+      seen[desc] = path
     end
   end
 end
