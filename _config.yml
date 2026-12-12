@@ -75,6 +75,8 @@ exclude:
   - Gemfile.lock
   - minima.gemspec
   - scripts/
+  - Rakefile
+  - test/
   - node_modules/
   - vendor/
   - .bundle/

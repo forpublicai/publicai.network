@@ -5,3 +5,10 @@ gemspec
 
 gem "jekyll", ENV["JEKYLL_VERSION"] if ENV["JEKYLL_VERSION"]
 gem "kramdown-parser-gfm" if ENV["JEKYLL_VERSION"] == "~> 3.9"
+
+# Site checks run by `bundle exec rake test` and CI. Not part of the theme.
+group :test do
+  gem "html-proofer", "~> 5.0"
+  gem "minitest", "~> 5.25"
+  gem "rake", "~> 13.0"
+end
