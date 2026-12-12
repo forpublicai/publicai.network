@@ -7,13 +7,13 @@
     <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
 
     {%- unless page_titles == empty %}
-      <input type="checkbox" id="nav-trigger" class="nav-trigger" />
-      <label for="nav-trigger" class="nav-toggle" aria-label="Open navigation">
+      <input type="checkbox" id="nav-trigger" class="nav-trigger" aria-label="Menu" aria-controls="site-nav" />
+      <label for="nav-trigger" class="nav-toggle" aria-hidden="true">
         <span class="menu-icon"></span>
       </label>
 
-      <nav class="site-nav">
-        <label for="nav-trigger" class="nav-drawer-close" aria-label="Close navigation">Close</label>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <label for="nav-trigger" class="nav-drawer-close">Close</label>
         {% include nav-items.html paths = page_paths repos = site.data.forpublicai_repos %}
       </nav>
       <label for="nav-trigger" class="nav-drawer-overlay" aria-hidden="true"></label>

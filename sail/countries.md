@@ -18,21 +18,21 @@ permalink: /sail/countries/
   display: inline-block;
   padding: 10px 20px;
   background: #f8f9fa;
-  color: #667eea;
+  color: #4f5fc9;
   text-decoration: none;
   border-radius: 6px;
   font-weight: 500;
-  border: 2px solid #667eea;
+  border: 2px solid #4f5fc9;
   transition: all 0.2s ease;
 }
 
 .sail-nav a:hover {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
 .sail-nav a.current {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
@@ -54,7 +54,7 @@ permalink: /sail/countries/
 }
 
 .profiles-table thead {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #4f5fc9 0%, #764ba2 100%);
   color: white;
 }
 
@@ -67,6 +67,10 @@ permalink: /sail/countries/
 }
 
 .profiles-table th {
+  /* minima gives every <th> a light-grey background, which hid the white
+     header text; let the thead gradient show through. */
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.2);
   font-weight: 600;
   font-size: 0.9rem;
   text-transform: uppercase;
@@ -102,7 +106,7 @@ permalink: /sail/countries/
 }
 
 .posture.allied { color: #084298; }
-.posture.mixed { color: #b8860b; }
+.posture.mixed { color: #8a6508; }
 .posture.national { color: #842029; }
 
 .country-card {
@@ -172,7 +176,7 @@ permalink: /sail/countries/
 .control-assessment .score {
   font-size: 1.4rem;
   font-weight: 700;
-  color: #667eea;
+  color: #4f5fc9;
 }
 
 .control-assessment .layers {

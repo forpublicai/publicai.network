@@ -10,6 +10,19 @@ body {
     font-family: Helvetica, Arial, sans-serif;
 }
 
+/* Hidden on screen, still read by assistive technology. */
+.visually-hidden {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
 .site-title{ 
     font-size: 0px;
     background: url("/assets/public%20AI%20network%20logo.png");
@@ -250,6 +263,23 @@ body {
         height: 34px;
     }
 
+    /* Keep the menu checkbox in the tab order (display: none would make the
+       mobile menu unreachable by keyboard) but draw only its label. */
+    .nav-trigger {
+        display: block;
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: 0;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .nav-trigger:focus-visible ~ .nav-toggle {
+        outline: 2px solid #1e69d8;
+        outline-offset: 2px;
+    }
+
     .nav-toggle {
         display: inline-flex;
         align-items: center;
@@ -279,13 +309,26 @@ body {
         background: #fff;
         border-left: 1px solid #e0e0e0;
         transform: translateX(100%);
-        transition: transform 180ms ease;
+        /* Hidden while closed so its links are not tabbed into off-screen. */
+        visibility: hidden;
+        transition: transform 180ms ease, visibility 0s linear 180ms;
         z-index: 50;
         overflow-y: auto;
         padding: 18px 18px 22px;
+        /* Minima right-aligns its own small-screen menu; the drawer reads left. */
+        text-align: left;
     }
 
-    .nav-drawer-close {
+    .nav-toggle .menu-icon::before {
+        font-family: inherit;
+    }
+
+    /* Override minima's `.site-nav label[for="nav-trigger"]`, which floats the
+       drawer's Close label right as a 36px square. */
+    .site-nav label.nav-drawer-close {
+        float: none;
+        width: auto;
+        height: auto;
         display: inline-block;
         margin-bottom: 14px;
         padding: 6px 10px;
@@ -355,6 +398,8 @@ body {
 
     .nav-trigger:checked ~ .site-nav {
         transform: translateX(0);
+        visibility: visible;
+        transition: transform 180ms ease;
     }
 
     .nav-trigger:checked ~ .nav-drawer-overlay {
@@ -364,14 +409,19 @@ body {
     }
 }
 
-a.button {
-    background: #EF233C;
+/* #D90429 keeps the brand red but gives white text 5.2:1 contrast
+   (#EF233C was 4.2:1, below WCAG AA). */
+a.button,
+a.button:visited {
+    background: #D90429;
     color: white;
     padding: 10px 14px;
 }
-a.button:hover {
+a.button:hover,
+a.button:focus-visible {
     text-decoration: none;
-    color: #EEDFDF
+    color: white;
+    background: #B00321;
 }
 
 a.button::after{
@@ -394,12 +444,33 @@ h2 {
     font-style: none;
 }
 
+/* Minima's grey (#818181) is 3.9:1 on white; use its darker shade. */
+blockquote {
+    color: $brand-color-dimmed;
+}
+
+/* Links inside running text need more than colour to stand out (WCAG 1.4.1). */
+.page-content p a:not(.button),
+.page-content li a:not(.button),
+.page-content td a:not(.button) {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+
 /* Minima sets `table { display: block }` below 800px for overflow scrolling, but that
    breaks the table layout model (cells stack instead of columns). Restore real tables. */
 @include media-query($on-laptop) {
     table {
         display: table;
         width: 100%;
+    }
+
+    /* Let long words and URLs wrap so tables fit narrow screens instead of
+       pushing the page sideways. */
+    th,
+    td {
+        overflow-wrap: anywhere;
     }
 }
 
