@@ -24,7 +24,7 @@ What the movement has not yet done is organize people and resources at the scale
 
 We want a new vision for what the movement could become. How do politico-technical movements actually work, from free software and open source to climate and civil rights? What makes people join, fund, and stay? And what changes when AI can radically extend what a movement does (finding allies, outreach, content, research, even drafting policy)? What would a movement for public AI look like if it used AI as boldly as it asks the world to, and what would it take to start one?
 
-This fellowship asks one person to answer those questions in their own voice, and to test the answers in the world while they write them.
+This fellowship asks one person to answer those questions in their own voice and to test their answer in the world. It is designed to be an investment in this person and in their future as a leader in the movement for public AI.
 
 ## You will
 
