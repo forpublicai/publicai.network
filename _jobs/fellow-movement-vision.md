@@ -26,6 +26,25 @@ We want a new vision for what the movement could become. How do politico-technic
 
 This fellowship asks one person to answer those questions in their own voice and to test their answer in the world. It is designed to be an investment in this person and in their future as a leader in the movement for public AI.
 
+## Starting points
+
+You don't start from a blank page. People in the movement have argued about its direction for years. Some of the visions already on the table:
+
+- **The open source path.** Public AI follows the history of [open source](https://arxiv.org/abs/2507.09296): a clear definition, a custodian for it (an OSI for public AI), and a repeatable template for turning open models and code into funded public services. The grassroots comes from people using real products, not from advocacy.
+- **A federation of local movements.** Public AI is not a global organization with chapters. It is many local movements that share a frame, each with its own argument for why public AI matters there. Switzerland's public AI cooperative is the prototype. Light many campfires.
+- **A broad social movement.** Follow net neutrality or the climate movement: grassroots energy, a fast media operation, and public AI as the obvious alternative to Big AI.
+- **An alliance of public AI instances.** National models and public deployments (Apertus, SEA-LION, and others) come to see themselves as one force, and coordinate like an alliance.
+- **A public frontier lab.** A publicly backed, internationally shared lab that can compete at the frontier, in the spirit of CERN or Airbus.
+- **An AI-native movement.** Community agents, shared context, and tools that match people to work, so a small movement can coordinate like a large one.
+
+Use them, combine them, or argue against them. We want your vision, not a summary of ours.
+
+## What you get
+
+- Introductions to the people and partners you want to reach, and a seat at movement conversations.
+- Access to the movement's shared context and tools, and to the Public AI product team for anything you want to prototype or demo.
+- Your work is yours. It is published openly under your name, and you are free to reuse it.
+
 ## You will
 
 - **Write the vision.** A bold, readable piece on how the public AI movement could organize people, money, and power at scale. It should draw on how other movements have succeeded and failed, and on what AI makes newly possible.
