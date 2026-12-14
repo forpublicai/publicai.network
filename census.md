@@ -1,5 +1,6 @@
 ---
 layout: null
+title: Census
 permalink: /census/
 sitemap: false
 ---
