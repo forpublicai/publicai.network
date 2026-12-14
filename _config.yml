@@ -23,7 +23,7 @@ minima:
   - news.md
   - opportunities/index.md
   - jobs/index.md
-  - census.md
+  - census.html
   # Set to `true` to show excerpts on the homepage.
   show_excerpts: true
 
