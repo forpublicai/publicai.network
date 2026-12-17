@@ -19,7 +19,7 @@ summary: "Anchor the safety, security, and risk strand of the Public AI Study Gr
 **Compensation:** $1,000 honorarium  
 **Application deadline:** January 15, 2027
 
-This role is part of the [Public AI Congressional Fellowship](/opportunities/fellowship/), a spring 2027 pilot that helps the new Congress build the staff capacity, expert networks, and district connections it needs to legislate well on AI.
+This role is part of the [Public AI Congressional Fellowship](/policy-fellowship/), a spring 2027 pilot that helps the new Congress build the staff capacity, expert networks, and district connections it needs to legislate well on AI.
 
 **Study group strand:** Safety, security, and risk
 

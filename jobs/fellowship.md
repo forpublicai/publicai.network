@@ -1,6 +1,6 @@
 ---
 layout: redirect
 permalink: /jobs/fellowship/
-redirect_to: /opportunities/fellowship/
+redirect_to: /policy-fellowship/
 sitemap: false
 ---

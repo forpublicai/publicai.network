@@ -1,7 +1,7 @@
 {% comment %}
   Shared body of the five Congressional Fellowship roles in _jobs/.
   Each post supplies its own overview and focus areas; edit the program
-  details here so all five stay in step with /opportunities/fellowship/.
+  details here so all five stay in step with /policy-fellowship/.
 {% endcomment %}
 
 ## Your role in the pilot
@@ -21,7 +21,7 @@ You also join a short **technical primer** at the start of the pilot and the **[
 - People who can explain hard things plainly and who like bringing others together.
 - People who can work across party lines. The study group is open to staff from both parties and both chambers.
 
-Already work on the Hill? Join the [staff track](/opportunities/fellowship/#two-ways-to-take-part) instead.
+Already work on the Hill? Join the [staff track](/policy-fellowship/#two-ways-to-take-part) instead.
 
 ## About the pilot
 
@@ -33,6 +33,6 @@ Send a resume and a one-page statement to [hello+fellowship@publicai.network](ma
 
 ---
 
-This is one of five roles in the [Public AI Congressional Fellowship](/opportunities/fellowship/).
+This is one of five roles in the [Public AI Congressional Fellowship](/policy-fellowship/).
 
 [← Back to all opportunities](/opportunities/)
