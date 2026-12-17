@@ -9,6 +9,7 @@ compensation: Paid
 order: 24
 date_posted: 2025-10-29
 summary: Conduct research on public AI policy and governance as PAINT's thought leadership at Chatham House.
+description: Conduct research on public AI policy and governance as PAINT's thought leadership at Chatham House.
 ---
 
 **Host:** [Chatham House](https://www.chathamhouse.org/)  

@@ -9,6 +9,7 @@ compensation: €5,000 stipend
 order: 4
 date_posted: 2026-05-15
 summary: Build and steward Public AI's relationships across the global open-source AI community.
+description: Build and steward Public AI's relationships across the global open-source AI community.
 ---
 
 This opportunity is funded by and offered in collaboration with [Current AI](https://currentai.org), a Paris-based nonprofit.

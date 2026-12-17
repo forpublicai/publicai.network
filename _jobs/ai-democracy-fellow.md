@@ -11,6 +11,7 @@ compensation: $1,000 honorarium
 order: 3
 date_posted: 2026-12-03
 summary: "Anchor the democratic participation, transparency, and accountability strand of the Public AI Study Group, a cross-partisan briefing series for congressional staff."
+description: "Anchor the democratic participation, transparency, and accountability strand of the Public AI Study Group, a cross-partisan briefing series for congressional staff."
 ---
 
 **Host:** [Public AI Network](/)  

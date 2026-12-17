@@ -2,9 +2,10 @@
 layout: page
 title: Maine AI Program
 permalink: /maine/
+description: "The Maine Public AI Data Center Initiative: a program to establish public AI data centers as accessible, transparent and accountable AI infrastructure."
 ---
 
-# Maine Public AI Data Center Initiative
+## Maine Public AI Data Center Initiative
 
 ## Building the Future of Public AI Infrastructure
 

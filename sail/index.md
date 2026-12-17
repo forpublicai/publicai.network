@@ -23,26 +23,26 @@ permalink: /sail/
   display: inline-block;
   padding: 10px 20px;
   background: #f8f9fa;
-  color: #667eea;
+  color: #4f5fc9;
   text-decoration: none;
   border-radius: 6px;
   font-weight: 500;
-  border: 2px solid #667eea;
+  border: 2px solid #4f5fc9;
   transition: all 0.2s ease;
 }
 
 .sail-nav a:hover {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
 .sail-nav a.current {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
 .sail-nav a.primary {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #4f5fc9 0%, #764ba2 100%);
   color: white;
   border-color: transparent;
 }
@@ -105,7 +105,7 @@ permalink: /sail/
 .featured-post {
   background: linear-gradient(135deg, #f8f9ff 0%, #f0f4ff 100%);
   border: 1px solid #c5cff5;
-  border-left: 5px solid #667eea;
+  border-left: 5px solid #4f5fc9;
   border-radius: 8px;
   margin: 2rem 0 3rem 0;
   transition: box-shadow 0.2s ease, transform 0.2s ease;
@@ -128,14 +128,17 @@ permalink: /sail/
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #667eea;
+  color: #4f5fc9;
   margin-bottom: 0.5rem;
 }
 
-.featured-post h3 {
+.featured-post h2 {
   margin: 0 0 0.5rem 0;
   color: #2c3e50;
   font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: 1.5;
 }
 
 .featured-post p {
@@ -147,7 +150,7 @@ permalink: /sail/
 
 .featured-post .read-more {
   margin-top: 0.75rem;
-  color: #667eea;
+  color: #4f5fc9;
   font-weight: 600;
   font-size: 0.95rem;
 }
@@ -160,7 +163,7 @@ permalink: /sail/
   font-size: 2rem;
   color: #2c3e50;
   margin-bottom: 1.5rem;
-  border-bottom: 3px solid #667eea;
+  border-bottom: 3px solid #4f5fc9;
   padding-bottom: 0.5rem;
 }
 
@@ -208,9 +211,9 @@ permalink: /sail/
 }
 
 .cert-level-item.platinum .cert-level-name { color: #666; }
-.cert-level-item.gold .cert-level-name { color: #b8860b; }
-.cert-level-item.silver .cert-level-name { color: #808080; }
-.cert-level-item.certified .cert-level-name { color: #dc3545; }
+.cert-level-item.gold .cert-level-name { color: #8a6508; }
+.cert-level-item.silver .cert-level-name { color: #6b6b6b; }
+.cert-level-item.certified .cert-level-name { color: #b02a37; }
 
 .cert-level-points {
   font-size: 0.95rem;
@@ -227,7 +230,7 @@ permalink: /sail/
 
 .process-step {
   background: #f8f9fa;
-  border-left: 4px solid #667eea;
+  border-left: 4px solid #4f5fc9;
   padding: 1.5rem;
   border-radius: 8px;
   position: relative;
@@ -237,7 +240,7 @@ permalink: /sail/
   position: absolute;
   top: -15px;
   left: 20px;
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
   width: 40px;
   height: 40px;
@@ -280,8 +283,10 @@ permalink: /sail/
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
 }
 
-.resource-item h4 {
-  color: #667eea;
+.resource-item h3 {
+  font-size: 20px; /* keep the size these had as <h4> */
+  line-height: 1.5;
+  color: #4f5fc9;
   margin-top: 0;
   margin-bottom: 0.5rem;
 }
@@ -314,7 +319,7 @@ permalink: /sail/
   content: '•';
   position: absolute;
   left: 0;
-  color: #667eea;
+  color: #4f5fc9;
   font-weight: bold;
   font-size: 1.5rem;
 }
@@ -331,11 +336,11 @@ permalink: /sail/
   padding: 0.75rem 1rem;
   background: #f8f9fa;
   border-radius: 6px;
-  color: #667eea;
+  color: #4f5fc9;
   text-decoration: none;
   font-weight: 500;
   font-size: 0.95rem;
-  border-left: 3px solid #667eea;
+  border-left: 3px solid #4f5fc9;
 }
 
 .layer-list a:hover {
@@ -358,7 +363,7 @@ permalink: /sail/
 </nav>
 
 <div class="hero">
-  <img src="/sail/assets/bsc.jpg" alt="Barcelona Supercomputing Centre" class="hero-image">
+  <img src="/sail/assets/bsc.jpg" alt="Barcelona Supercomputing Centre" class="hero-image" width="1024" height="682" fetchpriority="high">
   <div class="hero-content">
     <h1>SAIL rating system</h1>
     <p>The most comprehensive system for evaluating sovereign AI strategies and systems.</p>
@@ -369,7 +374,7 @@ permalink: /sail/
 <div class="featured-post" markdown="0">
   <a href="/sail/blog/decoding-sovereign-ai/">
     <div class="label">Featured essay</div>
-    <h3>Decoding sovereign AI: same word, different interests</h3>
+    <h2>Decoding sovereign AI: same word, different interests</h2>
     <p>When policymakers say sovereign AI, they rarely mean the same thing. This essay maps the five interests behind the slogan — security, industrial policy, enterprise control, cultural identity, and middle-power alliance — and explains when the technical stack can help.</p>
     <div class="read-more">Read the essay &rarr;</div>
   </a>
@@ -398,28 +403,28 @@ permalink: /sail/
   <div class="cert-levels">
     <div class="cert-level-item platinum">
       <div class="cert-level-icon">
-        <img src="/sail/assets/torch_platinum.png" alt="Platinum certification icon">
+        <img src="/sail/assets/torch_platinum.png" width="107" height="160" loading="lazy" alt="Platinum certification icon">
       </div>
       <div class="cert-level-name">Platinum</div>
       <div class="cert-level-points">80+ points</div>
     </div>
     <div class="cert-level-item gold">
       <div class="cert-level-icon">
-        <img src="/sail/assets/torch_gold.png" alt="Gold certification icon">
+        <img src="/sail/assets/torch_gold.png" width="107" height="160" loading="lazy" alt="Gold certification icon">
       </div>
       <div class="cert-level-name">Gold</div>
       <div class="cert-level-points">60–79 points</div>
     </div>
     <div class="cert-level-item silver">
       <div class="cert-level-icon">
-        <img src="/sail/assets/torch_silver.png" alt="Silver certification icon">
+        <img src="/sail/assets/torch_silver.png" width="107" height="160" loading="lazy" alt="Silver certification icon">
       </div>
       <div class="cert-level-name">Silver</div>
       <div class="cert-level-points">50–59 points</div>
     </div>
     <div class="cert-level-item certified">
       <div class="cert-level-icon">
-        <img src="/sail/assets/torch_red.png" alt="Certified certification icon">
+        <img src="/sail/assets/torch_red.png" width="107" height="160" loading="lazy" alt="Certified certification icon">
       </div>
       <div class="cert-level-name">Certified</div>
       <div class="cert-level-points">40–49 points</div>
@@ -464,27 +469,27 @@ permalink: /sail/
   <h2>SAIL tools and resources</h2>
   <div class="resources-grid">
     <div class="resource-item">
-      <h4><a href="/sail/spec">Specification</a></h4>
+      <h3><a href="/sail/spec">Specification</a></h3>
       <p>Complete methodology: seven layers, credits, flags, and control-maturity levels.</p>
     </div>
     <div class="resource-item">
-      <h4><a href="/sail/models">Models</a></h4>
+      <h3><a href="/sail/models">Models</a></h3>
       <p>Sovereign AI models tagged by the interests they serve.</p>
     </div>
     <div class="resource-item">
-      <h4><a href="/sail/countries">Countries</a></h4>
+      <h3><a href="/sail/countries">Countries</a></h3>
       <p>Interest profiles and illustrative stack-control assessments.</p>
     </div>
     <div class="resource-item">
-      <h4><a href="/sail/interests">Interest decoder</a></h4>
+      <h3><a href="/sail/interests">Interest decoder</a></h3>
       <p>Reference guide to the five interests behind sovereign AI claims.</p>
     </div>
     <div class="resource-item">
-      <h4><a href="/sail/cases">Cases</a></h4>
+      <h3><a href="/sail/cases">Cases</a></h3>
       <p>Annotated examples: Mistral, OpenAI for Countries, allied public models, and more.</p>
     </div>
     <div class="resource-item">
-      <h4><a href="/sail/blog/decoding-sovereign-ai/">Featured essay</a></h4>
+      <h3><a href="/sail/blog/decoding-sovereign-ai/">Featured essay</a></h3>
       <p>Why decision-makers care about sovereign AI — and when the spec applies.</p>
     </div>
   </div>

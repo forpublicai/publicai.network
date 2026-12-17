@@ -3,6 +3,7 @@ layout: page
 title: News
 nav_title: News
 permalink: /news/
+description: "News and updates from the Public AI Network: events, calls, publications and milestones in building AI as public infrastructure."
 ---
 
 <style>
@@ -19,7 +20,7 @@ table th { text-align: center; font-weight: normal; font-size: 16px; }
 | 9/9 | [🗣️] First quarterly call for the Public AI Network, 1000–1130 ET / 1400–1530 UTC.  [RSVP](https://luma.com/g9fafiq0), or [propose a lightning talk](https://docs.google.com/forms/d/e/1FAIpQLSdYfhh44IkZf8JcnPM7BJVf5xWu0chHProQE97XxBJe6kL4rQ/viewform)!
 | 9/2 | [🛠] Launch of a Public AI [Inference utility](https://chat.publicai.co), offering anyone in the world access to the newly released [Swiss AI](https://ethz.ch/en/news-and-events/eth-news/news/2025/09/press-release-apertus-a-fully-open-transparent-multilingual-language-model.html) model.  |
 | 9/1 | [🗣️] Our [weekly community calls](https://calendar.google.com/calendar/u/0/share?slt=1AQOvs_UUrtx8x5KqN9JkH3NPNtSrJTmvT0jQ1Pvn3HGAbJEW1qma6uGGMbSLmFPYu0XqiZEIjLK7VMIMwLJT6oKJZwvj8RM5jrSV) are open to participation.  To present your work, [send us](mailto:hello@publicai.network) a short description.
-| 8/27 | [🗞️] Newsletter: Progress / Agents / Building Public AI together & out loud ![banner](../assets/news-banner-8-25.png){:height="28px"}
+| 8/27 | [🗞️] Newsletter: Progress / Agents / Building Public AI together & out loud ![banner](../assets/news-banner-8-25.png){: height="28" width="268" loading="lazy"}
 | 8/21 | [👨‍🏫] Special seminar on AI agents ([video](https://www.youtube.com/watch?v=wZ23B9ohMvQ)) and [memo on public AI agents](https://docs.google.com/document/d/1eVaVJVkwHw3HIKePBsfTVd_q6h4mawnsnXXql6NHqc8/) |
 | 8/18 | [👔] Deadline to [apply](https://www.linkedin.com/posts/currentaioffical_vacancy-ceo-current-ai-activity-7351214203120066560-2Mf2/) to be the inaugural CEO of [Current.AI](https://current.ai) – based in Paris, French fluency desired. 🇫🇷 
 | 8/15 | [📕] [Data Flywheels and Public AI](https://nickmvincent.github.io/pai-flywheel-mini-book-2/), by Nick Vincent, describes the concept & illustrates an example using OpenWebUI.

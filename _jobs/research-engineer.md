@@ -9,6 +9,7 @@ compensation: $20,000 over three months, with opportunity to transition to a lon
 order: 2
 date_posted: 2026-05-15
 summary: Hands-on role spanning product, frontend, backend, and open-source community work on real public AI infrastructure.
+description: Hands-on role spanning product, frontend, backend, and open-source community work on real public AI infrastructure.
 ---
 
 This opportunity is funded by and offered in collaboration with [Current AI](https://currentai.org), a Paris-based nonprofit.

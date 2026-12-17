@@ -4,7 +4,7 @@ layout: page
 description: A short, four-week introduction to public AI as public infrastructure, with readings and applied exercises.
 ---
 
-# A Very Brief Introduction to Public AI
+## A Very Brief Introduction to Public AI
 
 This short course introduces **public AI** as an approach to treating AI as public infrastructure. It emphasizes political economy, institutional design, and practical implementation rather than abstract ethics or purely technical alignment.
 
@@ -98,7 +98,7 @@ What are realistic ways to build, pilot, or support public AI at local or instit
 - **Minimum Viable Public AI Utility** — Public AI Network *(link forthcoming)*
 
 ### Optional readings
-- **[Public AI Data Flywheels (mini-book)](https://github.com/nickmvincent/pai-flywheel-mini-book-2/deployments)**  
+- **[Public AI Data Flywheels (mini-book)](https://nickmvincent.github.io/pai-flywheel-mini-book-2/)**  
 - **[NNsight: A Mechanistic Interpretability Platform](https://arxiv.org/abs/2407.14561)**  
 - **[NDIF (National Deep Inference Fabric)](https://publicai.network/publications/)** — Public AI Network
 

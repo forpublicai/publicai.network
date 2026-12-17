@@ -9,6 +9,7 @@ compensation: Unpaid
 order: 20
 date_posted: 2025-10-01
 summary: Oversee policy strategy, coalition coordination, and relationships with policymakers and industry leaders.
+description: Oversee policy strategy, coalition coordination, and relationships with policymakers and industry leaders.
 ---
 
 **Status:** Filled  

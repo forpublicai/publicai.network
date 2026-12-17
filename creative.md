@@ -3,6 +3,7 @@ layout: page
 title: Public AI Creative Fellows
 nav_title: Creative
 permalink: /creative/
+description: "Public AI Creative Fellows: supporting artists, designers and creative technologists who experiment with and critique AI to broaden the public conversation."
 ---
 
 <style>
@@ -29,11 +30,11 @@ permalink: /creative/
 
 .project-card h3 {
   margin-top: 0;
-  color: #007bff;
+  color: #0062cc;
 }
 
 .project-card a {
-  color: #007bff;
+  color: #0062cc;
   text-decoration: none;
   font-weight: 600;
 }
@@ -56,11 +57,13 @@ permalink: /creative/
 
 .person-card {
   padding: 1rem;
-  border-left: 3px solid #007bff;
+  border-left: 3px solid #0062cc;
   background: #f8f9fa;
 }
 
-.person-card h4 {
+.person-card h3 {
+  font-size: 20px; /* keep the size these had as <h4> */
+  line-height: 1.5;
   margin-top: 0;
   margin-bottom: 0.25rem;
   color: #1a1a1a;
@@ -68,7 +71,7 @@ permalink: /creative/
 
 .person-card .role {
   font-size: 0.9rem;
-  color: #6c757d;
+  color: #5c636a;
   margin-bottom: 0.5rem;
 }
 
@@ -78,7 +81,7 @@ h2 {
   margin-bottom: 1rem;
   color: #1a1a1a;
   padding-bottom: 0.5rem;
-  border-bottom: 2px solid #007bff;
+  border-bottom: 2px solid #0062cc;
 }
 
 /* Mobile responsiveness */
@@ -106,13 +109,13 @@ The fellowship ran from 2025 to early 2026 as part of the [Public AI Network](ht
 
 <div class="people-grid">
   <div class="person-card">
-    <h4>Andy Reischling</h4>
+    <h3>Andy Reischling</h3>
     <div class="role">Creative Fellow</div>
     <p>Writer and strategist at IDEO, exploring narratives around AI and labor, culture, and governance through interactive projects and strategic narrative development.</p>
   </div>
   
   <div class="person-card">
-    <h4>Ahnjili Zhuparris</h4>
+    <h3>Ahnjili Zhuparris</h3>
     <div class="role">Creative Fellow</div>
     <p>Creative technologist building experimental tools and interactive experiences that examine AI's impact on creative industries and cultural production.</p>
   </div>
@@ -122,17 +125,17 @@ The fellowship ran from 2025 to early 2026 as part of the [Public AI Network](ht
 
 <div class="people-grid">
   <div class="person-card">
-    <h4>Marcus Garrick Miller</h4>
+    <h3>Marcus Garrick Miller</h3>
     <div class="role">Fellowship Advisor</div>
   </div>
   
   <div class="person-card">
-    <h4>Jenny Fan</h4>
+    <h3>Jenny Fan</h3>
     <div class="role">Fellowship Advisor</div>
   </div>
   
   <div class="person-card">
-    <h4>Poli</h4>
+    <h3>Poli</h3>
     <div class="role">Fellowship Advisor</div>
   </div>
 </div>
@@ -178,7 +181,7 @@ Over the course of the fellowship, the fellows produced a series of experimental
   </div>
   
   <div class="project-card">
-    <h3>Airbus for AI <span style="color: #6c757d; font-size: 0.9rem;">(in progress)</span></h3>
+    <h3>Airbus for AI <span style="color: #5c636a; font-size: 0.9rem;">(in progress)</span></h3>
     <p>A strategic narrative project exploring how a multilateral "third-way" frontier lab could get started and actually compete in the existing market. The project applies the Airbus model of multinational public-interest collaboration to AI development. <em>Planned release: June 2026</em></p>
   </div>
 </div>

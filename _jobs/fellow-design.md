@@ -10,6 +10,7 @@ compensation: €5,000 stipend
 order: 7
 date_posted: 2026-09-01
 summary: Support frontend web, application, and product design for the AI Potluck—Current AI's strategy for convening open-source AI builders around public-interest goals.
+description: Support frontend web, application, and product design for the AI Potluck—Current AI's strategy for convening open-source AI builders around public-interest goals.
 ---
 
 This opportunity is hosted by [Current AI](https://currentai.org), a Paris-based nonprofit.

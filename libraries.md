@@ -14,7 +14,7 @@ Public libraries have long served as trusted community centers for information a
 
 Since 2011, public libraries have successfully transitioned patrons from passive consumers to active creators through makerspaces — community workshops that gave people access to 3D printers, laser cutters, recording studios, and fabrication tools they could never afford individually. Public AI is the next chapter in that same story: expanding the community toolkit from physical creation to digital and cognitive creation.
 
-![Public AI Libraries Project deployment in Pottsboro, TX](assets/libraries/pottsboro-deployment.jpg)
+![Public AI Libraries Project deployment in Pottsboro, TX](assets/libraries/pottsboro-deployment.jpg){: width="1500" height="2000"}
 *Active deployment in Pottsboro, TX*
 
 ## The AI Kiosk

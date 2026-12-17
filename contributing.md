@@ -205,7 +205,7 @@ The **Public AI Network** brings together a diverse coalition of researchers, pr
 }
 
 /* Avatar colors */
-.c1 { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+.c1 { background: linear-gradient(135deg, #4f5fc9 0%, #764ba2 100%); }
 .c2 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
 .c3 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
 .c4 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
@@ -373,7 +373,7 @@ The **Public AI Network** brings together a diverse coalition of researchers, pr
 
 <!-- Simple search : see function at end -->
 <div class="search-box">
-  <input type="text" class="search-input" id="peopleSearch" placeholder="Search by name, project, or affiliation">
+  <input type="text" class="search-input" id="peopleSearch" aria-label="Search contributors" placeholder="Search by name, project, or affiliation">
 </div>
 
 ## Contributors
@@ -1610,62 +1610,62 @@ The **Public AI Network** brings together a diverse coalition of researchers, pr
 <div class="org-grid">
     <div class="org-row">
       <div class="org-logo" title="Metagov - Computational governance research">
-        <a href="https://metagov.org" style="color: #49e;">MG</a>
+        <a href="https://metagov.org" aria-label="MG: Metagov" style="color: #1475d7;">MG</a>
       </div>
       <div class="org-logo" title="Aspen Digital - Tech policy and digital rights">
-        <a href="https://www.aspendigital.org/"  style="color: #e54;">AD</a>
+        <a href="https://www.aspendigital.org/" aria-label="AD: Aspen Digital" style="color: #e02914;">AD</a>
       </div>
       <div class="org-logo" title="Public Knowledge - Open internet advocacy">
-        <a href="https://publicknowledge.org"  style="color: #fa1;">PK</a>
+        <a href="https://publicknowledge.org" aria-label="PK: Public Knowledge" style="color: #a26800;">PK</a>
       </div>
       <div class="org-logo" title="Chatham House - International affairs think tank">
-        <a href="https://chathamhouse.org"  style="color: #579;">CH</a>
+        <a href="https://chathamhouse.org" aria-label="CH: Chatham House" style="color: #579;">CH</a>
       </div>
     </div>
   
     <div class="org-row">
       <div class="org-logo" title="Code for Science & Society - Open science">
-        <a href="https://codeforscience.org" style="color: #6be;">CS&S</a>
+        <a href="https://codeforscience.org" aria-label="CS&S: Code for Science &amp; Society" style="color: #147bb8;">CS&S</a>
       </div>
       <div class="org-logo" title="Berkman Klein Center - Internet & society research">
-        <a href="https://cyber.harvard.edu"  style="color: #a2f;">BKC</a>
+        <a href="https://cyber.harvard.edu" aria-label="BKC: Berkman Klein Center" style="color: #a2f;">BKC</a>
       </div>
       <div class="org-logo" title="Rockefeller Foundation - Equity & resilience">
-       <a href="https://www.rockefellerfoundation.org/" style="color: #d69;">RF</a>
+       <a href="https://www.rockefellerfoundation.org/" aria-label="RF: Rockefeller Foundation" style="color: #d23679;">RF</a>
       </div>
     </div>
 
     <div class="org-row">
       <div class="org-logo" title="Mozilla Foundation - Internet health">
-        <a href="https://www.mozillafoundation.org/" style="color: #f84;">MF</a>
+        <a href="https://www.mozillafoundation.org/" aria-label="MF: Mozilla Foundation" style="color: #cb4a00;">MF</a>
       </div>
       <div class="org-logo" title="Patrick J. McGovern Foundation - AI for humanity">
-        <a href="https://www.mcgovern.org" style="color: #c13;">PMF</a>
+        <a href="https://www.mcgovern.org" aria-label="PMF: Patrick J. McGovern Foundation" style="color: #c13;">PMF</a>
       </div>
       <div class="org-logo" title="Siegel Family Endowment">
-        <a href="https://www.siegelendowment.org"  style="color: #1b6;">SE</a>
+        <a href="https://www.siegelendowment.org" aria-label="SE: Siegel Family Endowment" style="color: #0c8549;">SE</a>
       </div>
       <div class="org-logo" title="Open Future - Digital commons advocacy">
-        <a href="https://openfuture.eu"  style="color: #696;">OF</a>
+        <a href="https://openfuture.eu" aria-label="OF: Open Future" style="color: #557f55;">OF</a>
       </div>
     </div>
   
     <div class="org-row">
       <div class="org-logo" title="Internet Archive - Universal access to knowledge">
-        <a href="https://archive.org" style="color: #36b;">IA</a>
+        <a href="https://archive.org" aria-label="IA: Internet Archive" style="color: #36b;">IA</a>
       </div>
       <div class="org-logo" title="Library of Congress - National library">
-        <a href="https://loc.gov" style="color: #941;">LoC</a>
+        <a href="https://loc.gov" aria-label="LoC: Library of Congress" style="color: #941;">LoC</a>
       </div>
       <div class="org-logo" title="Bertelsmann Foundation - Digital society">
-        <a href="https://bfna.org" style="color: #06c;">BF</a>
+        <a href="https://bfna.org" aria-label="BF: Bertelsmann Foundation" style="color: #06c;">BF</a>
       </div>  
       <div class="org-logo" title="Creative Commons - Open licensing">
-        <a href="https://creativecommons.org/" style="color: #fd4;">CC</a>
+        <a href="https://creativecommons.org/" aria-label="CC: Creative Commons" style="color: #8b7200;">CC</a>
       </div>
     </div>
   
-  <div style="text-align:center; color:#999; font-size:14px"> <br/> 
+  <div style="text-align:center; color:#666; font-size:14px"> <br/> 
   Metagov · Aspen Digital · Public Knowledge · Chatham House <br/>
   Code for Science and Society · Berkman Klein Center · Rockefeller Foundation <br/>
   Mozilla Foundation · Patrick J. McGovern Foundation · Siegel Family Endowment · Open Future<br/>
@@ -1682,8 +1682,8 @@ We are always looking for people and organizations committed to ensuring AI serv
 We host a Slack for active community members and partners, and host regular events including a [seminar series](../seminar.html) to share insights from and foster discussion with leaders in various fields.
 
 <div style="text-align: center; margin: 3em 0;">
-  <a href="mailto:hello@publicai.network" style="display: inline-block; padding: 12px 30px; background: #667eea; color: white; text-decoration: none; border-radius: 25px; font-weight: bold; margin: 0 10px;">Get Involved</a>
-  <a href="https://publicai.substack.com" style="display: inline-block; padding: 12px 30px; border: 2px solid #667eea; color: #667eea; text-decoration: none; border-radius: 25px; font-weight: bold; margin: 0 10px;">Subscribe</a>
+  <a href="mailto:hello@publicai.network" style="display: inline-block; padding: 12px 30px; background: #4f5fc9; color: white; text-decoration: none; border-radius: 25px; font-weight: bold; margin: 0 10px;">Get Involved</a>
+  <a href="https://publicai.substack.com" style="display: inline-block; padding: 12px 30px; border: 2px solid #4f5fc9; color: #4f5fc9; text-decoration: none; border-radius: 25px; font-weight: bold; margin: 0 10px;">Subscribe</a>
 </div>
 <!-- -->
 

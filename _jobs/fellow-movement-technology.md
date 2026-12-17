@@ -9,6 +9,7 @@ compensation: £1,000/month stipend
 order: 1
 date_posted: 2026-08-27
 summary: Technical organizer building automations and infrastructure so the global public AI movement can coordinate and stay legible across the US, UK, and beyond.
+description: Technical organizer building automations and infrastructure so the global public AI movement can coordinate and stay legible across the US, UK, and beyond.
 ---
 
 This opportunity is offered in collaboration with the [London College of Political Technology](https://newspeak.house) (Newspeak House).

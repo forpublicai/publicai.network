@@ -3,6 +3,7 @@ layout: page
 title: Publications
 nav_title: Publications
 permalink: /publications/
+description: "Research, white papers, proposals and design documents advancing the vision of public AI, collected by the Public AI Network."
 ---
 
 Research, whitepapers, proposals and design documents advancing the vision of Public AI.  If you are writing about Public AI, or know of research or other publications we should include, reach out or make a [pull request](https://github.com/forpublicai/publicai.network/blob/main/publications.md).
@@ -41,7 +42,7 @@ table th {
   font-size: 13px; 
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  color: #6c757d;
+  color: #5c636a;
   border-bottom: 2px solid #dee2e6; 
   background: #f8f9fa; 
   padding: 4px 4px 4px 12px;
@@ -58,7 +59,7 @@ h2 {
   margin-bottom: 1rem; 
   color: #1a1a1a; 
   padding-bottom: 0.5rem;
-  border-bottom: 2px solid #007bff;
+  border-bottom: 2px solid #0062cc;
 }
 
 /* Tag styling */
@@ -75,7 +76,7 @@ h2 {
 
 /* Links in tables */
 table a {
-  color: #007bff;
+  color: #0062cc;
   text-decoration: none;
   font-weight: 500;
 }
@@ -85,7 +86,7 @@ table a:hover {
 
 /* Authors styling */
 table em {
-  color: #6c757d;
+  color: #5c636a;
   font-size: 13px;
 }
 
@@ -117,7 +118,7 @@ table em {
 
 | Date | Title | Description |
 |------|-----------------|-------------|
-| Aug 10, 2024<br><span class="tag">Whitepaper</span> | [Public AI Whitepaper](https://drive.google.com/file/d/1bcCPdRHyUGFB23--6wn4j1f9mRgdG2QF) <img src="/assets/favicon.ico" height=14px> <br>*B. Jackson, B Cavello, N. Garcia, J. Tan, S. Klein, A. Krasodomski, F. Devine, E. Tursman.* | Comprehensive framework for developing and deploying AI systems as public infrastructure with democratic oversight. |
+| Aug 10, 2024<br><span class="tag">Whitepaper</span> | [Public AI Whitepaper](https://drive.google.com/file/d/1bcCPdRHyUGFB23--6wn4j1f9mRgdG2QF) <img src="/assets/favicon.ico" height="14" alt=""> <br>*B. Jackson, B Cavello, N. Garcia, J. Tan, S. Klein, A. Krasodomski, F. Devine, E. Tursman.* | Comprehensive framework for developing and deploying AI systems as public infrastructure with democratic oversight. |
 | Aug 14, 2024<br><span class="tag">Talk</span> | [Why this is the Moment for Public AI](https://www.youtube.com/watch?v=uzQDeYV1RJQ)<br>*Larry Lessig* | How to ensure public access to the potential of AI, and avoid mistakes made in building the Web. |
 | Sep 30, 2024<br><span class="tag">Whitepaper</span> | [Public AI: Making AI Work For Everyone, By Everyone](https://www.mozillafoundation.org/en/research/library/public-ai/)<br>*Nik Marda, Jasmine Sun, Mark Surman*, Mozilla | The case for promoting public goods and public orientation throughout AI development. |
 | May 20, 2025<br><span class="tag">Whitepaper</span> | [Open Future: White Paper on Public AI](https://openfuture.eu/publication/white-paper-on-public-ai/)<br>*Felix Sieker, Alek Tarkowski, Lea Gimpel, and Cailean Osborne*, Open Future | Policy recommendations for establishing public AI as a cornerstone of digital sovereignty across Europe. Commissioned by Bertelsmann.|
@@ -130,10 +131,11 @@ table em {
 
 ## Other network publications
 
+| Date | Title | Description |
 |------|-----------------|-------------|
 | Sep 9, 2025<br><span class="tag">Op-Ed</span> | [Should the public sector build its own AI?](https://www.ft.com/content/686252f6-6d3d-40ec-bb2b-132d4fafb198)<br>*Gideon Lichfield*, FT | How some countries are trying to take back control of access to AI |
 | May 29, 2025<br><span class="tag">Proposal</span> | [Minimum Viable Public AI Utility Co.](https://docs.google.com/document/d/1OXAiQ2Ucmgq8fFDzGFcksQUbhIKrQvTIFEaq28_4VSM/)<br>*Brandon Jackson, et al.* | Framework for establishing minimal viable public AI utilities as foundational community infrastructure. |
-| May 2025<br><span class="tag">Report</span>| [Public AI in Singapore]()<br>*Joseph Low*  | Review of Singapore's position as regional AI leader, proposal of a "Singapore AI-lines" framework. |
+| May 2025<br><span class="tag">Report</span>| Public AI in Singapore<br>*Joseph Low*  | Review of Singapore's position as regional AI leader, proposal of a "Singapore AI-lines" framework. |
 | Feb 20, 2025<br><span class="tag">Report</span> | [Public AI in Canada's National AI Institutes](https://www.aspendigital.org/blog/public-ai-in-canadas-national-ai-institutes/)<br>*Anthony De Luca-Baratta*, Aspen Digital | How Canada's national AI institutes are positioned to advance public AI initiatives and infrastructure. |
 | Oct 3, 2024<br><span class="tag">Policy Brief</span> | [Democratizing AI for the Public Good](https://openfuture.eu/publication/democratizing-ai-for-the-public-good/)<br>*Lea Gimpel, Daniel Brumund, Alek Tarkowski, Maximilian Gahntz, et al.*, Open Future| How open source AI as digital public goods can advance AI democratization. |
 | Sep 5, 2024<br><span class="tag">Essay</span> | [What Public AI can Learn from Public Health](https://www.aspendigital.org/blog/a-healthier-outlook-on-ai/)<br>*Diego Burga*, Aspen Digital | Lessons from public health models for developing AI systems that prioritize collective well-being and access. |
@@ -141,6 +143,7 @@ table em {
 
 ## Other papers about public AI
 
+| Date | Title | Description |
 |------|-----------------|-------------|
 | Ongoing | [Zotero collection](https://www.zotero.org/groups/5989085/public_ai_papers/library) | 150+ public AI papers and essays |
 | March, 2025<span class="tag">Policy Brief</span>  | [We need a CERN for AI](https://link.springer.com/article/10.1007/s11024-024-09568-6)<br>Anna-Lena Rüland, _Minerva_| Proposal for coordinating scientific interests to influence investments in AI infrastructure.|
