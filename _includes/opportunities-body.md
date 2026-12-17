@@ -13,7 +13,7 @@ The movement for public AI is a political movement and open-source community wor
 {% comment %}
 <div style="background: #f8f9fa; border-left: 4px solid #007bff; padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem;">
   <strong>New: Public AI Policy Fellowship</strong>
-  <p style="margin: 0.5rem 0 0;">A spring 2027 pilot: 5 policy fellows (3–5 hours/week, $1,000 honorarium) turn public AI needs into policy recommendations and resources for policymakers. Apply by January 15, 2027. <a href="/policy-fellowship/">Learn more →</a></p>
+  <p style="margin: 0.5rem 0 0;">A 2027 pilot (February–August): 5 policy fellows (3–5 hours/week, $1,000 honorarium) turn public AI needs into policy recommendations and resources for policymakers. Apply by January 15, 2027. <a href="/policy-fellowship/">Learn more →</a></p>
 </div>
 {% endcomment %}
 

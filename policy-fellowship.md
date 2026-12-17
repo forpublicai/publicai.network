@@ -2,7 +2,7 @@
 title: Public AI Policy Fellowship
 layout: page
 permalink: /policy-fellowship/
-description: A spring 2027 pilot for policy fellows who turn what the public AI community needs into resources, briefings, and policy recommendations for policymakers.
+description: A 2027 pilot for policy fellows who turn what the public AI community needs into resources, briefings, and policy recommendations for policymakers.
 noindex: true
 ---
 
@@ -36,10 +36,10 @@ noindex: true
 @media (max-width: 600px) { .fw-facts div { border-right: 0; border-bottom: 1px solid #dee2e6; } .fw-facts div:last-child { border-bottom: 0; } }
 </style>
 
-<p class="fw-lede">Public AI has a lot of builders and not many people translating what they need into policy. The Public AI Policy Fellowship is a spring 2027 pilot for a small cohort of policy fellows who do that work: map where policy is missing, turn community needs into specific recommendations, and help policymakers and their staff understand public AI.</p>
+<p class="fw-lede">Public AI has a lot of builders and not many people translating what they need into policy. The Public AI Policy Fellowship is a 2027 pilot for a small cohort of policy fellows who do that work: map where policy is missing, turn community needs into specific recommendations, and help policymakers and their staff understand public AI.</p>
 
 <dl class="fw-facts">
-  <div><dt>Pilot</dt><dd>February–May 2027</dd></div>
+  <div><dt>Pilot</dt><dd>February–August 2027</dd></div>
   <div><dt>Commitment</dt><dd>3–5 hours/week</dd></div>
   <div><dt>Honorarium</dt><dd>$1,000</dd></div>
   <div><dt>Apply by</dt><dd>January 15, 2027</dd></div>
@@ -55,7 +55,7 @@ This opportunity is fiscally sponsored by Metagov.
 
 ## What fellows do
 
-Each fellow takes one issue area. Over the four-month pilot, a fellow:
+Each fellow takes one issue area. Over the seven-month pilot, a fellow:
 
 <ol class="fw-steps">
   <li><strong>Maps the gaps.</strong> Fellows join the Public AI Network's policy gap map work stream, recording where AI policy is missing or thin in their issue area.</li>
@@ -67,9 +67,9 @@ Each fellow takes one issue area. Over the four-month pilot, a fellow:
 
 Fellows are Congress-oriented, but the work is useful to anyone making AI policy, including state and local officials.
 
-## Issue areas {#roles}
+## Choose an issue area {#roles}
 
-Each of the five fellows takes one issue area.
+The fellowship has five issue areas, with one fellow in each. Each issue area has its own page with its focus areas. Pick the one that fits you best and apply to it; the program, pay, and timeline are the same for all five.
 
 <ul class="fw-placements">
 {% assign roles = site.jobs | where: "program", "policy-fellowship" | sort: "order" %}
@@ -95,8 +95,8 @@ Current policymakers and staff who want to attend briefings or suggest topics ca
   <tr><td>Jan 15, 2027</td><td>Applications due</td></tr>
   <tr><td>Late January</td><td>Cohort announced</td></tr>
   <tr><td>February</td><td>Technical primer; fellows join the policy gap map work stream</td></tr>
-  <tr><td>March–April</td><td>Recommendations, resources, and briefings</td></tr>
-  <tr><td>May</td><td>Recommendations published; shared library handed off</td></tr>
+  <tr><td>March–July</td><td>Recommendations, resources, and briefings</td></tr>
+  <tr><td>August</td><td>Recommendations published; shared library handed off</td></tr>
 </table>
 
 ## Ground rules

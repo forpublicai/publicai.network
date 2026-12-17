@@ -7,7 +7,7 @@ status: open
 listed: false
 noindex: true
 location: Hybrid (Washington, DC sessions + remote)
-commitment: 3–5 hours/week, February–May 2027
+commitment: 3–5 hours/week, February–August 2027
 compensation: $1,000 honorarium
 order: 2
 date_posted: 2026-12-03
@@ -16,11 +16,11 @@ summary: "Anchor the public compute, data, and research infrastructure issue are
 
 **Host:** Public AI, via Metagov  
 **Location:** Hybrid (Washington, DC sessions + remote)  
-**Commitment:** 3–5 hours/week, February–May 2027 (spring pilot)  
+**Commitment:** 3–5 hours/week, February–August 2027 (pilot)  
 **Compensation:** $1,000 honorarium  
 **Application deadline:** January 15, 2027
 
-This opportunity is fiscally sponsored by Metagov. It is part of the [Public AI Policy Fellowship](/policy-fellowship/), a spring 2027 pilot for policy fellows who make public AI priorities legible in policy terms.
+This opportunity is fiscally sponsored by Metagov. It is part of the [Public AI Policy Fellowship](/policy-fellowship/), a 2027 pilot for policy fellows who make public AI priorities legible in policy terms.
 
 **Issue area:** Public compute, data, and research infrastructure
 

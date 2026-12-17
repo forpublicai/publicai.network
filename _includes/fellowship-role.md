@@ -6,7 +6,7 @@
 
 ## Your role in the pilot
 
-You take one issue area and make public AI priorities in it legible in policy terms. Over February–May 2027, at about 3–5 hours a week, you will:
+You take one issue area and make public AI priorities in it legible in policy terms. Over February–August 2027, at about 3–5 hours a week, you will:
 
 - **Map the gaps:** join the Public AI Network's policy gap map work stream, recording where AI policy is missing or thin in your issue area.
 - **Translate needs into recommendations:** talk with public AI builders, researchers, and communities, and turn what they need into specific policy recommendations and model policies.
@@ -31,6 +31,10 @@ Send a resume and a one-page statement to [hello+fellowship@publicai.network](ma
 
 ---
 
-This is one of five issue areas in the [Public AI Policy Fellowship](/policy-fellowship/).
+This is one of five issue areas in the [Public AI Policy Fellowship](/policy-fellowship/). The program, pay, and timeline are the same for all five; only the focus areas differ. The other issue areas:
+
+{% assign siblings = site.jobs | where: "program", "policy-fellowship" | sort: "order" %}
+{% for job in siblings %}{% unless job.url == page.url %}- [{{ job.title }}]({{ job.url | relative_url }})
+{% endunless %}{% endfor %}
 
 [← Back to all opportunities](/opportunities/)
