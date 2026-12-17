@@ -6,14 +6,14 @@
 The movement for public AI is a political movement and open-source community working to foster public AI. As part of our work, we offer some roles which are traditionally funded and others of which are more informal and independent but no less important, as is typical in an open-source community.
 
 {% comment %}
-  Congressional Fellowship banner, hidden while the fellowship is in review.
+  Policy Fellowship banner, hidden while the fellowship is in review.
   The fellowship page and its role pages stay live at their URLs; to launch,
-  remove this comment wrapper and the `listed: false` lines in _jobs/.
+  remove this comment wrapper, the `listed: false` lines in _jobs/, and the `noindex: true` lines.
 {% endcomment %}
 {% comment %}
 <div style="background: #f8f9fa; border-left: 4px solid #007bff; padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem;">
-  <strong>New: Public AI Congressional Fellowship</strong>
-  <p style="margin: 0.5rem 0 0;">A spring 2027 pilot: 5 fellows (3–5 hours/week, $1,000 honorarium) run a cross-partisan study group on AI for congressional staff and connect Washington with the districts. Current Hill staff can join the briefings too. Apply by January 15, 2027. <a href="/opportunities/fellowship/">Learn more →</a></p>
+  <strong>New: Public AI Policy Fellowship</strong>
+  <p style="margin: 0.5rem 0 0;">A spring 2027 pilot: 5 policy fellows (3–5 hours/week, $1,000 honorarium) turn public AI needs into policy recommendations and resources for policymakers. Apply by January 15, 2027. <a href="/policy-fellowship/">Learn more →</a></p>
 </div>
 {% endcomment %}
 
