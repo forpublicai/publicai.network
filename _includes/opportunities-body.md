@@ -5,17 +5,10 @@
 
 The movement for public AI is a political movement and open-source community working to foster public AI. As part of our work, we offer some roles which are traditionally funded and others of which are more informal and independent but no less important, as is typical in an open-source community.
 
-{% comment %}
-  Policy Fellowship banner, hidden while the fellowship is in review.
-  The fellowship page and its role pages stay live at their URLs; to launch,
-  remove this comment wrapper, the `listed: false` lines in _jobs/, and the `noindex: true` lines.
-{% endcomment %}
-{% comment %}
 <div style="background: #f8f9fa; border-left: 4px solid #007bff; padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem;">
   <strong>New: Public AI Policy Fellowship</strong>
   <p style="margin: 0.5rem 0 0;">A 2027 pilot (February–August): 5 policy fellows (3–5 hours/week, $1,000 honorarium) turn public AI needs into policy recommendations and resources for policymakers. Apply by January 15, 2027. <a href="/policy-fellowship/">Learn more →</a></p>
 </div>
-{% endcomment %}
 
 Also take a look at the [“help wanted” issues on our GitHub](https://github.com/forpublicai/publicai.network/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). Rule of thumb for people posting jobs: if your job is or could be titled "Public AI (Role)", then post it here.
 

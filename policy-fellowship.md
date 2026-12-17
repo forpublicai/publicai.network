@@ -3,7 +3,11 @@ title: Public AI Policy Fellowship
 layout: page
 permalink: /policy-fellowship/
 description: A 2027 pilot for policy fellows who turn what the public AI community needs into resources, briefings, and policy recommendations for policymakers.
-noindex: true
+image:
+  path: /assets/policy-fellowship/card.png
+  width: 1200
+  height: 630
+  alt: "Public AI Policy Fellowship, 2027: turn what public AI needs into policy. Apply by January 15."
 ---
 
 <style>
@@ -93,7 +97,7 @@ Current policymakers and staff who want to attend briefings or suggest topics ca
 
 <table class="fw-timeline">
   <tr><td>Jan 15, 2027</td><td>Applications due</td></tr>
-  <tr><td>Late January</td><td>Cohort announced</td></tr>
+  <tr><td>Late January</td><td>Cohort announced (we review applications as they arrive)</td></tr>
   <tr><td>February</td><td>Technical primer; fellows join the policy gap map work stream</td></tr>
   <tr><td>March–July</td><td>Recommendations, resources, and briefings</td></tr>
   <tr><td>August</td><td>Recommendations published; shared library handed off</td></tr>
@@ -118,7 +122,7 @@ The pilot is deliberately small. If it works, we plan to grow the cohort, the is
 
 ## Apply
 
-Choose an [issue area](#roles) and send a resume and a one-page statement to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network) by **January 15, 2027**.
+Choose an [issue area](#roles) and send a resume and a one-page statement to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network) by **January 15, 2027**. We review applications as they arrive, so applying early helps.
 
 ---
 
