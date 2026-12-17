@@ -4,8 +4,11 @@ host: Public AI, via Metagov
 program: policy-fellowship
 category: funded
 status: open
-listed: false
-noindex: true
+image:
+  path: /assets/policy-fellowship/ai-governance-policy-fellow.png
+  width: 1200
+  height: 630
+  alt: "AI Governance Policy Fellow, Public AI Policy Fellowship 2027"
 location: Hybrid (Washington, DC sessions + remote)
 commitment: 3–5 hours/week, February–August 2027
 compensation: $1,000 honorarium
