@@ -97,7 +97,7 @@ Current policymakers and staff who want to attend briefings or suggest topics ca
 
 <table class="fw-timeline">
   <tr><td>Jan 15, 2027</td><td>Applications due</td></tr>
-  <tr><td>Late January</td><td>Cohort announced (we review applications as they arrive)</td></tr>
+  <tr><td>Early February</td><td>Cohort announced (we review applications as they arrive)</td></tr>
   <tr><td>February</td><td>Technical primer; fellows join the policy gap map work stream</td></tr>
   <tr><td>March–July</td><td>Recommendations, resources, and briefings</td></tr>
   <tr><td>August</td><td>Recommendations published; shared library handed off</td></tr>
