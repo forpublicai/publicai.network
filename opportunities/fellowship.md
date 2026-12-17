@@ -10,12 +10,12 @@ description: A spring 2027 pilot fellowship that builds congressional capacity o
 .fw-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0; border: 1px solid #dee2e6; border-radius: 6px; margin: 0 0 2.5rem; }
 .fw-facts div { padding: 0.9rem 1rem; border-right: 1px solid #dee2e6; }
 .fw-facts div:last-child { border-right: 0; }
-.fw-facts dt { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: #6c757d; margin: 0; }
+.fw-facts dt { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: #5c636a; margin: 0; }
 .fw-facts dd { margin: 0.2rem 0 0; font-weight: 600; }
 .fw-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.25rem 0 2rem; }
 .fw-card { border: 1px solid #dee2e6; border-radius: 6px; padding: 1rem 1.15rem; }
 .fw-card h3 { margin: 0 0 0.25rem; font-size: 1.05rem; }
-.fw-card .fw-who { font-size: 0.85rem; color: #6c757d; margin: 0 0 0.6rem; }
+.fw-card .fw-who { font-size: 0.85rem; color: #5c636a; margin: 0 0 0.6rem; }
 .fw-card p, .fw-card ul { margin-bottom: 0.4rem; font-size: 0.95rem; }
 .fw-card ul { margin-left: 1.1rem; }
 .fw-card--accent { border-top: 4px solid #007bff; }

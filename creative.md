@@ -29,11 +29,11 @@ permalink: /creative/
 
 .project-card h3 {
   margin-top: 0;
-  color: #007bff;
+  color: #0062cc;
 }
 
 .project-card a {
-  color: #007bff;
+  color: #0062cc;
   text-decoration: none;
   font-weight: 600;
 }
@@ -56,7 +56,7 @@ permalink: /creative/
 
 .person-card {
   padding: 1rem;
-  border-left: 3px solid #007bff;
+  border-left: 3px solid #0062cc;
   background: #f8f9fa;
 }
 
@@ -68,7 +68,7 @@ permalink: /creative/
 
 .person-card .role {
   font-size: 0.9rem;
-  color: #6c757d;
+  color: #5c636a;
   margin-bottom: 0.5rem;
 }
 
@@ -78,7 +78,7 @@ h2 {
   margin-bottom: 1rem;
   color: #1a1a1a;
   padding-bottom: 0.5rem;
-  border-bottom: 2px solid #007bff;
+  border-bottom: 2px solid #0062cc;
 }
 
 /* Mobile responsiveness */
@@ -178,7 +178,7 @@ Over the course of the fellowship, the fellows produced a series of experimental
   </div>
   
   <div class="project-card">
-    <h3>Airbus for AI <span style="color: #6c757d; font-size: 0.9rem;">(in progress)</span></h3>
+    <h3>Airbus for AI <span style="color: #5c636a; font-size: 0.9rem;">(in progress)</span></h3>
     <p>A strategic narrative project exploring how a multilateral "third-way" frontier lab could get started and actually compete in the existing market. The project applies the Airbus model of multinational public-interest collaboration to AI development. <em>Planned release: June 2026</em></p>
   </div>
 </div>

@@ -44,7 +44,7 @@ Also take a look at the [“help wanted” issues on our GitHub](https://github.
 }
 
 .job-list a {
-  color: #007bff;
+  color: #0062cc;
   text-decoration: none;
   font-weight: 600;
   font-size: 1.1rem;
@@ -62,7 +62,7 @@ Also take a look at the [“help wanted” issues on our GitHub](https://github.
   display: block;
   margin-top: 0.35rem;
   font-size: 0.9rem;
-  color: #6c757d;
+  color: #5c636a;
 }
 
 .job-summary {
@@ -79,7 +79,7 @@ Also take a look at the [“help wanted” issues on our GitHub](https://github.
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.03em;
-  color: #6c757d;
+  color: #5c636a;
   background: #f1f3f5;
   border-radius: 4px;
   vertical-align: middle;

@@ -1,4 +1,11 @@
-<link id="fa-stylesheet" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@latest/css/all.min.css">
+{%- comment -%}
+  Font Awesome only draws the brand icons in social.html, so load it only when
+  social links are configured. Pin the version and check its hash so a CDN or
+  upstream change cannot alter what runs on the site.
+{%- endcomment -%}
+{%- if site.minima.social_links -%}
+<link id="fa-stylesheet" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css" integrity="sha384-qrALq7+6jBOZIQsNnT6xGkMDru64qD6uTlDra39xrt2SoXl4pO3FX6Roz/RpR/BS" crossorigin="anonymous" referrerpolicy="no-referrer">
+{%- endif %}
 
 <footer class="site-footer h-card">
   <data class="u-url" value="{{ '/' | relative_url }}"></data>

@@ -18,16 +18,16 @@ permalink: /sail/models/
   display: inline-block;
   padding: 10px 20px;
   background: #f8f9fa;
-  color: #667eea;
+  color: #4f5fc9;
   text-decoration: none;
   border-radius: 6px;
   font-weight: 500;
-  border: 2px solid #667eea;
+  border: 2px solid #4f5fc9;
   transition: all 0.2s ease;
 }
 
 .models-nav a:hover {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
@@ -90,7 +90,7 @@ permalink: /sail/models/
 .model-title .country-badge {
   display: inline-block;
   padding: 4px 12px;
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
   border-radius: 20px;
   font-size: 0.85rem;
@@ -129,7 +129,7 @@ permalink: /sail/models/
 .spec-value {
   font-size: 1.5rem;
   font-weight: bold;
-  color: #667eea;
+  color: #4f5fc9;
 }
 
 .spec-label {
@@ -153,7 +153,7 @@ permalink: /sail/models/
 
 .model-links a {
   padding: 8px 16px;
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
   text-decoration: none;
   border-radius: 6px;
@@ -170,7 +170,7 @@ permalink: /sail/models/
   align-items: center;
   gap: 0.5rem;
   padding: 8px 16px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #4f5fc9 0%, #764ba2 100%);
   color: white;
   border-radius: 20px;
   font-weight: 600;
@@ -216,7 +216,7 @@ permalink: /sail/models/
 .badge.alliance { background: #cfe2ff; color: #084298; }
 
 .models-nav a.current {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
@@ -245,7 +245,7 @@ permalink: /sail/models/
 A small, curated set of sovereign AI models, tagged by the [interest](/sail/interests) each one primarily serves. The point is not to rank models but to show that "sovereign" means different things for each: a regional-language model, an open public good, and a national champion are answers to different questions.
 
 <div class="filter-bar">
-  <select id="country-filter">
+  <select id="country-filter" aria-label="Filter by country">
     <option value="">All Countries</option>
     <option value="Sweden">Sweden</option>
     <option value="Singapore">Singapore</option>
@@ -259,14 +259,14 @@ A small, curated set of sovereign AI models, tagged by the [interest](/sail/inte
     <option value="United States">United States</option>
   </select>
   
-  <select id="type-filter">
+  <select id="type-filter" aria-label="Filter by type">
     <option value="">All Types</option>
     <option value="Language Model">Language Model</option>
     <option value="Foundation Model">Foundation Model</option>
     <option value="Multimodal">Multimodal</option>
   </select>
   
-  <input type="text" id="search-input" placeholder="Search models...">
+  <input type="text" id="search-input" aria-label="Search models" placeholder="Search models...">
 </div>
 
 ### Featured Models

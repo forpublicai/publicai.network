@@ -25,6 +25,6 @@ Public AI is AI as public infrastructure—like public parks, highways, electric
 
 - [Open Contracting Partnership](https://www.open-contracting.org/)
 - [Metagov](https://metagov.org/)
-- [Aspen Digital]((https://www.aspeninstitute.org/programs/aspendigital/))
+- [Aspen Digital](https://www.aspeninstitute.org/programs/aspendigital/)
 - More to be announced
 

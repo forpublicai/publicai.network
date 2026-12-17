@@ -3,3 +3,13 @@
 **/.DS_Store
 .bundle/
 vendor/
+
+# Jekyll build output and caches
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Python bytecode
+__pycache__/
+*.pyc

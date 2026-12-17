@@ -18,16 +18,16 @@ permalink: /sail/spec/
   display: inline-block;
   padding: 10px 20px;
   background: #f8f9fa;
-  color: #667eea;
+  color: #4f5fc9;
   text-decoration: none;
   border-radius: 6px;
   font-weight: 500;
-  border: 2px solid #667eea;
+  border: 2px solid #4f5fc9;
   transition: all 0.2s ease;
 }
 
 .spec-nav a:hover {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
@@ -41,12 +41,12 @@ permalink: /sail/spec/
 }
 
 .layer-card h3 {
-  color: #667eea;
+  color: #4f5fc9;
   margin-top: 0;
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  border-bottom: 2px solid #667eea;
+  border-bottom: 2px solid #4f5fc9;
   padding-bottom: 0.5rem;
 }
 
@@ -54,7 +54,7 @@ permalink: /sail/spec/
   content: '';
   width: 4px;
   height: 24px;
-  background: #667eea;
+  background: #4f5fc9;
   border-radius: 2px;
 }
 
@@ -84,7 +84,7 @@ permalink: /sail/spec/
 .points-badge {
   display: inline-block;
   padding: 4px 12px;
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
   border-radius: 20px;
   font-size: 0.9rem;
@@ -117,7 +117,7 @@ permalink: /sail/spec/
 }
 
 .cert-level.certified {
-  border-color: #667eea;
+  border-color: #4f5fc9;
   background: linear-gradient(135deg, #f0f4ff 0%, #ffffff 100%);
 }
 
@@ -133,15 +133,15 @@ permalink: /sail/spec/
 }
 
 .cert-level.gold h3 {
-  color: #b8860b;
+  color: #8a6508;
 }
 
 .cert-level.silver h3 {
-  color: #808080;
+  color: #6b6b6b;
 }
 
 .cert-level.certified h3 {
-  color: #667eea;
+  color: #4f5fc9;
 }
 
 .toc {
@@ -161,7 +161,7 @@ permalink: /sail/spec/
 }
 
 .toc a {
-  color: #667eea;
+  color: #4f5fc9;
   text-decoration: none;
 }
 
@@ -191,6 +191,11 @@ permalink: /sail/spec/
   padding: 1.5rem;
   margin: 2rem 0;
   border-radius: 4px;
+}
+
+/* The default link blue is 4.2:1 on this tint; darken it inside the box. */
+.key-principles a {
+  color: #0b4fae;
 }
 
 .key-principles ul {

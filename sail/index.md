@@ -23,26 +23,26 @@ permalink: /sail/
   display: inline-block;
   padding: 10px 20px;
   background: #f8f9fa;
-  color: #667eea;
+  color: #4f5fc9;
   text-decoration: none;
   border-radius: 6px;
   font-weight: 500;
-  border: 2px solid #667eea;
+  border: 2px solid #4f5fc9;
   transition: all 0.2s ease;
 }
 
 .sail-nav a:hover {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
 .sail-nav a.current {
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
 }
 
 .sail-nav a.primary {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #4f5fc9 0%, #764ba2 100%);
   color: white;
   border-color: transparent;
 }
@@ -105,7 +105,7 @@ permalink: /sail/
 .featured-post {
   background: linear-gradient(135deg, #f8f9ff 0%, #f0f4ff 100%);
   border: 1px solid #c5cff5;
-  border-left: 5px solid #667eea;
+  border-left: 5px solid #4f5fc9;
   border-radius: 8px;
   margin: 2rem 0 3rem 0;
   transition: box-shadow 0.2s ease, transform 0.2s ease;
@@ -128,7 +128,7 @@ permalink: /sail/
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #667eea;
+  color: #4f5fc9;
   margin-bottom: 0.5rem;
 }
 
@@ -147,7 +147,7 @@ permalink: /sail/
 
 .featured-post .read-more {
   margin-top: 0.75rem;
-  color: #667eea;
+  color: #4f5fc9;
   font-weight: 600;
   font-size: 0.95rem;
 }
@@ -160,7 +160,7 @@ permalink: /sail/
   font-size: 2rem;
   color: #2c3e50;
   margin-bottom: 1.5rem;
-  border-bottom: 3px solid #667eea;
+  border-bottom: 3px solid #4f5fc9;
   padding-bottom: 0.5rem;
 }
 
@@ -208,9 +208,9 @@ permalink: /sail/
 }
 
 .cert-level-item.platinum .cert-level-name { color: #666; }
-.cert-level-item.gold .cert-level-name { color: #b8860b; }
-.cert-level-item.silver .cert-level-name { color: #808080; }
-.cert-level-item.certified .cert-level-name { color: #dc3545; }
+.cert-level-item.gold .cert-level-name { color: #8a6508; }
+.cert-level-item.silver .cert-level-name { color: #6b6b6b; }
+.cert-level-item.certified .cert-level-name { color: #b02a37; }
 
 .cert-level-points {
   font-size: 0.95rem;
@@ -227,7 +227,7 @@ permalink: /sail/
 
 .process-step {
   background: #f8f9fa;
-  border-left: 4px solid #667eea;
+  border-left: 4px solid #4f5fc9;
   padding: 1.5rem;
   border-radius: 8px;
   position: relative;
@@ -237,7 +237,7 @@ permalink: /sail/
   position: absolute;
   top: -15px;
   left: 20px;
-  background: #667eea;
+  background: #4f5fc9;
   color: white;
   width: 40px;
   height: 40px;
@@ -281,7 +281,7 @@ permalink: /sail/
 }
 
 .resource-item h4 {
-  color: #667eea;
+  color: #4f5fc9;
   margin-top: 0;
   margin-bottom: 0.5rem;
 }
@@ -314,7 +314,7 @@ permalink: /sail/
   content: '•';
   position: absolute;
   left: 0;
-  color: #667eea;
+  color: #4f5fc9;
   font-weight: bold;
   font-size: 1.5rem;
 }
@@ -331,11 +331,11 @@ permalink: /sail/
   padding: 0.75rem 1rem;
   background: #f8f9fa;
   border-radius: 6px;
-  color: #667eea;
+  color: #4f5fc9;
   text-decoration: none;
   font-weight: 500;
   font-size: 0.95rem;
-  border-left: 3px solid #667eea;
+  border-left: 3px solid #4f5fc9;
 }
 
 .layer-list a:hover {
