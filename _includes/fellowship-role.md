@@ -27,7 +27,7 @@ This fellowship is fiscally sponsored by Metagov, a 501(c)(3). Fellows can write
 
 ## Apply
 
-Send a resume and a one-page statement to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network) by **January 15, 2027**. In the statement, tell us why this issue area matters to you, and describe a time you turned what a community needed into a concrete proposal.
+Send a resume and a one-page statement to [hello@publicai.network](mailto:hello@publicai.network?subject=Fellowship%20application), with "Fellowship" in the subject line, by **January 15, 2027**. In the statement, tell us why this issue area matters to you, and describe a time you turned what a community needed into a concrete proposal.
 
 ---
 

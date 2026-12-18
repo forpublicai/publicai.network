@@ -91,7 +91,7 @@ The fellowship has five issue areas, with one fellow in each. Each issue area ha
 - People who can explain hard things plainly and like turning messy needs into concrete proposals.
 - People who can work across party lines.
 
-Current policymakers and staff who want to attend briefings or suggest topics can [write to us](mailto:hello+fellowship@publicai.network?subject=Briefings).
+Current policymakers and staff who want to attend briefings or suggest topics can [write to us](mailto:hello@publicai.network?subject=Fellowship%20briefings).
 
 ## Timeline
 
@@ -118,11 +118,11 @@ Current policymakers and staff who want to attend briefings or suggest topics ca
 
 ## Where this is headed
 
-The pilot is deliberately small. If it works, we plan to grow the cohort, the issue areas, and the stipend. Placing fellows inside congressional offices is a different model, with its own legal requirements. If we go there, we would do it in partnership with an established placement program rather than on our own. Growing this takes funding and partners. If you can help with either, [get in touch](mailto:hello+fellowship@publicai.network?subject=Supporting%20the%20fellowship).
+The pilot is deliberately small. If it works, we plan to grow the cohort, the issue areas, and the stipend. Placing fellows inside congressional offices is a different model, with its own legal requirements. If we go there, we would do it in partnership with an established placement program rather than on our own. Growing this takes funding and partners. If you can help with either, [get in touch](mailto:hello@publicai.network?subject=Supporting%20the%20fellowship).
 
 ## Apply
 
-Choose an [issue area](#roles) and send a resume and a one-page statement to [hello+fellowship@publicai.network](mailto:hello+fellowship@publicai.network) by **January 15, 2027**. We review applications as they arrive, so applying early helps.
+Choose an [issue area](#roles) and send a resume and a one-page statement to [hello@publicai.network](mailto:hello@publicai.network?subject=Fellowship%20application), with "Fellowship" in the subject line, by **January 15, 2027**. We review applications as they arrive, so applying early helps.
 
 ---
 
