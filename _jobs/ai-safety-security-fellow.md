@@ -9,7 +9,7 @@ image:
   width: 1200
   height: 630
   alt: "AI Safety & Security Fellow, Public AI Policy Fellowship 2027"
-location: Hybrid (Washington, DC sessions + remote)
+location: Washington, DC-based (in-person sessions in DC, other work remote)
 commitment: 3–5 hours/week, February–August 2027
 compensation: $1,000 honorarium
 order: 5
@@ -18,7 +18,7 @@ summary: "Anchor the safety, security, and risk issue area of the Public AI Poli
 ---
 
 **Host:** Public AI, via Metagov  
-**Location:** Hybrid (Washington, DC sessions + remote)  
+**Location:** Washington, DC-based (in-person sessions in DC, other work remote)  
 **Commitment:** 3–5 hours/week, February–August 2027 (pilot)  
 **Compensation:** $1,000 honorarium  
 **Application deadline:** January 15, 2027
