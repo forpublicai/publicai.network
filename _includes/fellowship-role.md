@@ -17,6 +17,7 @@ You also join a short **technical primer** at the start of the pilot and the **[
 
 ## Who should apply
 
+- People who live in or near Washington, DC, for the pilot (February–August 2027). This is a DC-based cohort.
 - Policy-focused people, early-career or mid-career, with a background in policy, technology, research, organizing, or law.
 - People who can explain hard things plainly and like turning messy needs into concrete proposals.
 - People who can work across party lines.

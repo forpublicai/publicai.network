@@ -43,11 +43,14 @@ image:
 <p class="fw-lede">Public AI has a lot of builders and not many people translating what they need into policy. The Public AI Policy Fellowship is a 2027 pilot for a small cohort of policy fellows who do that work: map where policy is missing, turn community needs into specific recommendations, and help policymakers and their staff understand public AI.</p>
 
 <dl class="fw-facts">
+  <div><dt>Based in</dt><dd>Washington, DC</dd></div>
   <div><dt>Pilot</dt><dd>February–August 2027</dd></div>
   <div><dt>Commitment</dt><dd>3–5 hours/week</dd></div>
   <div><dt>Honorarium</dt><dd>$1,000</dd></div>
   <div><dt>Apply by</dt><dd>January 15, 2027</dd></div>
 </dl>
+
+**This is a DC-based cohort.** Fellows meet in person in Washington, DC, and do the rest of the work remotely, so you should live in or near DC for the pilot.
 
 This opportunity is fiscally sponsored by Metagov.
 
@@ -87,6 +90,7 @@ The fellowship has five issue areas, with one fellow in each. Each issue area ha
 
 ## Who should apply
 
+- People who live in or near Washington, DC, for the pilot (February–August 2027). This is a DC-based cohort.
 - Policy-focused people, early-career or mid-career, with a background in policy, technology, research, organizing, or law.
 - People who can explain hard things plainly and like turning messy needs into concrete proposals.
 - People who can work across party lines.
