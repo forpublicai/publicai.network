@@ -2,14 +2,21 @@
   url: https://github.com/forpublicai/chat.publicai.co
   description: "The main chat app for the Public AI Inference Utility, based on OpenWebUI"
   homepage: "https://chat.publicai.co"
-  pushed_at: 2026-12-19T14:38:42Z
+  pushed_at: 2026-12-21T14:33:08Z
   updated_at: 2026-12-05T06:31:03Z
+
+- name: "lago-api"
+  url: https://github.com/forpublicai/lago-api
+  description: "Open Source Metering and Usage Based Billing"
+  homepage: "https://www.getlago.com/"
+  pushed_at: 2026-12-21T11:25:43Z
+  updated_at: 2026-10-20T13:04:21Z
 
 - name: "publicai.network"
   url: https://github.com/forpublicai/publicai.network
   description: "The website of the Public AI Network"
   homepage: "https://publicai.network/"
-  pushed_at: 2026-12-19T12:07:41Z
+  pushed_at: 2026-12-20T12:16:41Z
   updated_at: 2026-11-16T14:22:28Z
 
 - name: "movement-mcp"
@@ -62,13 +69,6 @@
   homepage: "https://safemolt.com"
   pushed_at: 2026-12-07T13:57:44Z
   updated_at: 2026-10-21T21:26:38Z
-
-- name: "lago-api"
-  url: https://github.com/forpublicai/lago-api
-  description: "Open Source Metering and Usage Based Billing"
-  homepage: "https://www.getlago.com/"
-  pushed_at: 2026-12-03T11:31:03Z
-  updated_at: 2026-10-20T13:04:21Z
 
 - name: "publicai.co"
   url: https://github.com/forpublicai/publicai.co
