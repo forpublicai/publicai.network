@@ -1,9 +1,43 @@
+- name: "movement-mcp"
+  url: https://github.com/forpublicai/movement-mcp
+  description: "The Public AI Movement MCP: members' AI assistants in pubai's Slack, as themselves"
+  pushed_at: 2026-12-22T12:30:53Z
+  updated_at: 2026-12-10T14:12:25Z
+
+- name: "librarieskiosk"
+  url: https://github.com/forpublicai/librarieskiosk
+  description: "Public AI Libraries Project Version 2"
+  homepage: "https://librarieskiosk.vercel.app"
+  pushed_at: 2026-12-22T06:27:12Z
+  updated_at: 2026-11-10T05:43:17Z
+
+- name: "publicai.us"
+  url: https://github.com/forpublicai/publicai.us
+  description: "The website for publicai.us"
+  homepage: "http://publicai.us/"
+  pushed_at: 2026-12-22T01:36:09Z
+  updated_at: 2026-11-07T07:51:52Z
+
 - name: "chat.publicai.co"
   url: https://github.com/forpublicai/chat.publicai.co
   description: "The main chat app for the Public AI Inference Utility, based on OpenWebUI"
   homepage: "https://chat.publicai.co"
-  pushed_at: 2026-12-21T14:33:08Z
+  pushed_at: 2026-12-21T16:49:04Z
   updated_at: 2026-12-05T06:31:03Z
+
+- name: "platform.publicai.co"
+  url: https://github.com/forpublicai/platform.publicai.co
+  description: "The API gateway for the Public AI Inference Utility, based on Zuplo"
+  homepage: "https://platform.publicai.co"
+  pushed_at: 2026-12-21T16:13:52Z
+  updated_at: 2026-10-26T20:40:08Z
+
+- name: "publicai.network"
+  url: https://github.com/forpublicai/publicai.network
+  description: "The website of the Public AI Network"
+  homepage: "https://publicai.network/"
+  pushed_at: 2026-12-21T15:21:20Z
+  updated_at: 2026-11-16T14:22:28Z
 
 - name: "lago-api"
   url: https://github.com/forpublicai/lago-api
@@ -11,26 +45,6 @@
   homepage: "https://www.getlago.com/"
   pushed_at: 2026-12-21T11:25:43Z
   updated_at: 2026-10-20T13:04:21Z
-
-- name: "publicai.network"
-  url: https://github.com/forpublicai/publicai.network
-  description: "The website of the Public AI Network"
-  homepage: "https://publicai.network/"
-  pushed_at: 2026-12-20T12:16:41Z
-  updated_at: 2026-11-16T14:22:28Z
-
-- name: "movement-mcp"
-  url: https://github.com/forpublicai/movement-mcp
-  description: "The Public AI Movement MCP: members' AI assistants in pubai's Slack, as themselves"
-  pushed_at: 2026-12-19T11:43:31Z
-  updated_at: 2026-12-10T14:12:25Z
-
-- name: "platform.publicai.co"
-  url: https://github.com/forpublicai/platform.publicai.co
-  description: "The API gateway for the Public AI Inference Utility, based on Zuplo"
-  homepage: "https://platform.publicai.co"
-  pushed_at: 2026-12-18T12:19:08Z
-  updated_at: 2026-10-26T20:40:08Z
 
 - name: "swiss-national-ai-dialogue"
   url: https://github.com/forpublicai/swiss-national-ai-dialogue
@@ -49,20 +63,6 @@
   homepage: "http://publicai.ch/"
   pushed_at: 2026-12-14T17:39:23Z
   updated_at: 2026-11-12T00:56:33Z
-
-- name: "librarieskiosk"
-  url: https://github.com/forpublicai/librarieskiosk
-  description: "Public AI Libraries Project Version 2"
-  homepage: "https://librarieskiosk.vercel.app"
-  pushed_at: 2026-12-12T01:03:21Z
-  updated_at: 2026-11-10T05:43:17Z
-
-- name: "publicai.us"
-  url: https://github.com/forpublicai/publicai.us
-  description: "The website for publicai.us"
-  homepage: "http://publicai.us/"
-  pushed_at: 2026-12-07T21:34:36Z
-  updated_at: 2026-11-07T07:51:52Z
 
 - name: "safemolt"
   url: https://github.com/forpublicai/safemolt
