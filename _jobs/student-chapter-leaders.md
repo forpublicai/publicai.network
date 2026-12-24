@@ -2,7 +2,7 @@
 title: Public AI Student Chapter Leaders
 host: Aspen Digital
 category: funded
-status: open
+status: filled
 location: Fully remote
 commitment: ~5 hours per week for a total of 70–80 hours over the 14 weeks of the program
 compensation: $300 honorarium
