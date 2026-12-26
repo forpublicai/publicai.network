@@ -1,15 +1,42 @@
+- name: "publicai.uk"
+  url: https://github.com/forpublicai/publicai.uk
+  homepage: "https://publicai-uk.vercel.app"
+  pushed_at: 2026-12-26T12:52:08Z
+  updated_at: 2026-03-27T07:34:00Z
+
+- name: "progress"
+  url: https://github.com/forpublicai/progress
+  description: "Shared progress & milestones across the movement"
+  pushed_at: 2026-12-26T11:57:43Z
+  updated_at: 2026-11-18T22:37:45Z
+
+- name: "publicai.us"
+  url: https://github.com/forpublicai/publicai.us
+  description: "The website for publicai.us"
+  homepage: "http://publicai.us/"
+  pushed_at: 2026-12-26T11:24:57Z
+  updated_at: 2026-11-07T07:51:52Z
+
 - name: "chat.publicai.co"
   url: https://github.com/forpublicai/chat.publicai.co
   description: "The main chat app for the Public AI Inference Utility, based on OpenWebUI"
   homepage: "https://chat.publicai.co"
-  pushed_at: 2026-12-25T09:31:01Z
+  pushed_at: 2026-12-26T11:19:09Z
   updated_at: 2026-12-05T06:31:03Z
 
-- name: "publicai.uk"
-  url: https://github.com/forpublicai/publicai.uk
-  homepage: "https://publicai-uk.vercel.app"
-  pushed_at: 2026-12-25T07:20:40Z
-  updated_at: 2026-03-27T07:34:00Z
+- name: "litellm-v2"
+  url: https://github.com/forpublicai/litellm-v2
+  description: "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+  homepage: "https://docs.litellm.ai/docs/"
+  pushed_at: 2026-12-26T01:03:39Z
+  updated_at: 2026-10-22T12:01:22Z
+
+- name: "publicai.network"
+  url: https://github.com/forpublicai/publicai.network
+  description: "The website of the Public AI Network"
+  homepage: "https://publicai.network/"
+  pushed_at: 2026-12-25T13:46:35Z
+  updated_at: 2026-11-16T14:22:28Z
 
 - name: "librarieskiosk"
   url: https://github.com/forpublicai/librarieskiosk
@@ -17,26 +44,6 @@
   homepage: "https://librarieskiosk.vercel.app"
   pushed_at: 2026-12-25T02:06:14Z
   updated_at: 2026-11-10T05:43:17Z
-
-- name: "publicai.us"
-  url: https://github.com/forpublicai/publicai.us
-  description: "The website for publicai.us"
-  homepage: "http://publicai.us/"
-  pushed_at: 2026-12-24T22:28:18Z
-  updated_at: 2026-11-07T07:51:52Z
-
-- name: "publicai.network"
-  url: https://github.com/forpublicai/publicai.network
-  description: "The website of the Public AI Network"
-  homepage: "https://publicai.network/"
-  pushed_at: 2026-12-24T16:38:59Z
-  updated_at: 2026-11-16T14:22:28Z
-
-- name: "progress"
-  url: https://github.com/forpublicai/progress
-  description: "Shared progress & milestones across the movement"
-  pushed_at: 2026-12-23T18:51:50Z
-  updated_at: 2026-11-18T22:37:45Z
 
 - name: "publicai.ch"
   url: https://github.com/forpublicai/publicai.ch
@@ -88,13 +95,6 @@
   homepage: "https://publicai.co"
   pushed_at: 2026-11-20T12:29:18Z
   updated_at: 2026-10-30T11:14:12Z
-
-- name: "litellm-v2"
-  url: https://github.com/forpublicai/litellm-v2
-  description: "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
-  homepage: "https://docs.litellm.ai/docs/"
-  pushed_at: 2026-10-26T10:35:57Z
-  updated_at: 2026-10-22T12:01:22Z
 
 - name: "libraries-kiosk"
   url: https://github.com/forpublicai/libraries-kiosk
