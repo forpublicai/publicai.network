@@ -2,7 +2,7 @@
 title: Research Fellow
 host: Chatham House
 category: volunteer
-status: filled
+status: closed
 location: London / hybrid
 commitment: Full-time
 compensation: Paid
@@ -12,7 +12,7 @@ summary: Conduct research on public AI policy and governance as PAINT's thought 
 ---
 
 **Host:** [Chatham House](https://www.chathamhouse.org/)  
-**Status:** Filled  
+**Status:** Closed (not filled)  
 **Location:** London / hybrid  
 **Commitment:** Full-time  
 **Compensation:** Paid
