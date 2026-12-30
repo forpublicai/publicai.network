@@ -1,16 +1,43 @@
-- name: "publicai.network"
-  url: https://github.com/forpublicai/publicai.network
-  description: "The website of the Public AI Network"
-  homepage: "https://publicai.network/"
-  pushed_at: 2026-12-28T16:39:51Z
-  updated_at: 2026-11-16T14:22:28Z
+- name: "publicki.de"
+  url: https://github.com/forpublicai/publicki.de
+  description: "The website for Public AI Germany"
+  pushed_at: 2026-12-30T14:14:21Z
+  updated_at: 2026-12-30T14:14:25Z
+
+- name: "libraries-kiosk"
+  url: https://github.com/forpublicai/libraries-kiosk
+  description: "The dashboard for the libraries project"
+  homepage: "https://forpublicai.github.io/libraries-kiosk/"
+  pushed_at: 2026-12-30T14:11:57Z
+  updated_at: 2026-10-20T15:02:39Z
 
 - name: "chat.publicai.co"
   url: https://github.com/forpublicai/chat.publicai.co
   description: "The main chat app for the Public AI Inference Utility, based on OpenWebUI"
   homepage: "https://chat.publicai.co"
-  pushed_at: 2026-12-28T14:36:40Z
+  pushed_at: 2026-12-30T14:09:57Z
   updated_at: 2026-12-05T06:31:03Z
+
+- name: "librarieskiosk"
+  url: https://github.com/forpublicai/librarieskiosk
+  description: "Public AI Libraries Project Version 2"
+  homepage: "https://librarieskiosk.vercel.app"
+  pushed_at: 2026-12-30T13:46:44Z
+  updated_at: 2026-11-10T05:43:17Z
+
+- name: "lago-api"
+  url: https://github.com/forpublicai/lago-api
+  description: "Open Source Metering and Usage Based Billing"
+  homepage: "https://www.getlago.com/"
+  pushed_at: 2026-12-29T16:49:24Z
+  updated_at: 2026-10-20T13:04:21Z
+
+- name: "publicai.network"
+  url: https://github.com/forpublicai/publicai.network
+  description: "The website of the Public AI Network"
+  homepage: "https://publicai.network/"
+  pushed_at: 2026-12-29T15:00:32Z
+  updated_at: 2026-11-16T14:22:28Z
 
 - name: "litellm-v2"
   url: https://github.com/forpublicai/litellm-v2
@@ -38,13 +65,6 @@
   pushed_at: 2026-12-26T23:24:59Z
   updated_at: 2026-03-27T07:34:00Z
 
-- name: "librarieskiosk"
-  url: https://github.com/forpublicai/librarieskiosk
-  description: "Public AI Libraries Project Version 2"
-  homepage: "https://librarieskiosk.vercel.app"
-  pushed_at: 2026-12-26T19:33:19Z
-  updated_at: 2026-11-10T05:43:17Z
-
 - name: "publicai.ch"
   url: https://github.com/forpublicai/publicai.ch
   description: "Public AI Switzerland"
@@ -64,13 +84,6 @@
   homepage: "https://platform.publicai.co"
   pushed_at: 2026-12-21T16:13:52Z
   updated_at: 2026-10-26T20:40:08Z
-
-- name: "lago-api"
-  url: https://github.com/forpublicai/lago-api
-  description: "Open Source Metering and Usage Based Billing"
-  homepage: "https://www.getlago.com/"
-  pushed_at: 2026-12-21T11:25:43Z
-  updated_at: 2026-10-20T13:04:21Z
 
 - name: "swiss-national-ai-dialogue"
   url: https://github.com/forpublicai/swiss-national-ai-dialogue
@@ -95,13 +108,6 @@
   homepage: "https://publicai.co"
   pushed_at: 2026-11-20T12:29:18Z
   updated_at: 2026-10-30T11:14:12Z
-
-- name: "libraries-kiosk"
-  url: https://github.com/forpublicai/libraries-kiosk
-  description: "The dashboard for the libraries project"
-  homepage: "https://forpublicai.github.io/libraries-kiosk/"
-  pushed_at: 2026-10-20T15:02:34Z
-  updated_at: 2026-10-20T15:02:39Z
 
 - name: "open-webui"
   url: https://github.com/forpublicai/open-webui
