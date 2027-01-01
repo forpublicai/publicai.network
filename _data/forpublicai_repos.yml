@@ -1,3 +1,30 @@
+- name: "publicai.uk"
+  url: https://github.com/forpublicai/publicai.uk
+  homepage: "https://publicai-uk.vercel.app"
+  pushed_at: 2027-01-01T14:43:24Z
+  updated_at: 2026-03-27T07:34:00Z
+
+- name: "librarieskiosk"
+  url: https://github.com/forpublicai/librarieskiosk
+  description: "Public AI Libraries Project Version 2"
+  homepage: "https://librarieskiosk.vercel.app"
+  pushed_at: 2027-01-01T00:17:10Z
+  updated_at: 2026-11-10T05:43:17Z
+
+- name: "chat.publicai.co"
+  url: https://github.com/forpublicai/chat.publicai.co
+  description: "The main chat app for the Public AI Inference Utility, based on OpenWebUI"
+  homepage: "https://chat.publicai.co"
+  pushed_at: 2026-12-31T20:51:32Z
+  updated_at: 2026-12-05T06:31:03Z
+
+- name: "publicai.network"
+  url: https://github.com/forpublicai/publicai.network
+  description: "The website of the Public AI Network"
+  homepage: "https://publicai.network/"
+  pushed_at: 2026-12-31T14:31:43Z
+  updated_at: 2026-11-16T14:22:28Z
+
 - name: "platform.publicai.co"
   url: https://github.com/forpublicai/platform.publicai.co
   description: "The API gateway for the Public AI Inference Utility, based on Zuplo"
@@ -12,20 +39,6 @@
   pushed_at: 2026-12-31T14:21:21Z
   updated_at: 2026-10-30T11:14:12Z
 
-- name: "chat.publicai.co"
-  url: https://github.com/forpublicai/chat.publicai.co
-  description: "The main chat app for the Public AI Inference Utility, based on OpenWebUI"
-  homepage: "https://chat.publicai.co"
-  pushed_at: 2026-12-31T13:58:34Z
-  updated_at: 2026-12-05T06:31:03Z
-
-- name: "publicai.network"
-  url: https://github.com/forpublicai/publicai.network
-  description: "The website of the Public AI Network"
-  homepage: "https://publicai.network/"
-  pushed_at: 2026-12-30T14:19:18Z
-  updated_at: 2026-11-16T14:22:28Z
-
 - name: "publicki.de"
   url: https://github.com/forpublicai/publicki.de
   description: "The website for Public AI Germany"
@@ -38,13 +51,6 @@
   homepage: "https://forpublicai.github.io/libraries-kiosk/"
   pushed_at: 2026-12-30T14:11:57Z
   updated_at: 2026-10-20T15:02:39Z
-
-- name: "librarieskiosk"
-  url: https://github.com/forpublicai/librarieskiosk
-  description: "Public AI Libraries Project Version 2"
-  homepage: "https://librarieskiosk.vercel.app"
-  pushed_at: 2026-12-30T13:46:44Z
-  updated_at: 2026-11-10T05:43:17Z
 
 - name: "lago-api"
   url: https://github.com/forpublicai/lago-api
@@ -72,12 +78,6 @@
   description: "Shared progress & milestones across the movement"
   pushed_at: 2026-12-27T00:26:07Z
   updated_at: 2026-11-18T22:37:45Z
-
-- name: "publicai.uk"
-  url: https://github.com/forpublicai/publicai.uk
-  homepage: "https://publicai-uk.vercel.app"
-  pushed_at: 2026-12-26T23:24:59Z
-  updated_at: 2026-03-27T07:34:00Z
 
 - name: "publicai.ch"
   url: https://github.com/forpublicai/publicai.ch
