@@ -22,7 +22,7 @@ table th { text-align: center; font-weight: normal; font-size: 16px; }
 | 8/27 | [🗞️] Newsletter: Progress / Agents / Building Public AI together & out loud ![banner](../assets/news-banner-8-25.png){:height="28px"}
 | 8/21 | [👨‍🏫] Special seminar on AI agents ([video](https://www.youtube.com/watch?v=wZ23B9ohMvQ)) and [memo on public AI agents](https://docs.google.com/document/d/1eVaVJVkwHw3HIKePBsfTVd_q6h4mawnsnXXql6NHqc8/) |
 | 8/18 | [👔] Deadline to [apply](https://www.linkedin.com/posts/currentaioffical_vacancy-ceo-current-ai-activity-7351214203120066560-2Mf2/) to be the inaugural CEO of [Current.AI](https://current.ai) – based in Paris, French fluency desired. 🇫🇷 
-| 8/15 | [📕] [Data Flywheels and Public AI](https://nickmvincent.github.io/pai-flywheel-mini-book-2/), by Nick Vincent, describes the concept & illustrates an example using OpenWebUI.
+| 8/15 | [📕] [Data Flywheels and Public AI](https://nickmvincent.github.io/paidf_consultation/), by Nick Vincent, describes the concept & illustrates an example using OpenWebUI.
 | 7/12 | [📜] [*If open source is to win, it must go public*](https://arxiv.org/abs/2507.09296) Tan J, Vincent N, Elkins K, Sahlgren M; ICML 2025, CODEML workshop |
 | 7/10 | [📰] Vitalik ([*My response to AI 2027*](https://vitalik.eth.limo/general/2025/07/10/2027.html)) writes that "Initiatives like Public AI become more of a good idea" as acceleration continues, to ensure infrastructural actors have capacity to act.|
 | 7/10 | [👨‍🏫] Special seminar on [NDIF and interpretability](https://www.youtube.com/watch?v=y6DZloFMZT4) with David Bau ([notes](https://docs.google.com/document/d/1gCCvDQN54xjcgXu8X5BHSIqvEIkXrVDPe-UaiQwLO4g/edit?tab=t.0#heading=h.wfmyqqtj62dr))
